@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">GameSourceHub</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121c2e"/>
+      <stop offset="1" stop-color="#0a1220"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5ef2c4"/>
+      <stop offset=".55" stop-color="#4aa8ff"/>
+      <stop offset="1" stop-color="#8b7cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="256" cy="256" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4aa8ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4aa8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect x="3" y="3" width="506" height="506" rx="113" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="6"/>
+  <circle cx="256" cy="256" r="190" fill="url(#glow)"/>
+  <path d="M363.1 148.9 A151.5 151.5 0 1 0 407.5 256 H262" fill="none" stroke="url(#ring)" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#5ef2c4" stroke-width="12" stroke-linecap="round" opacity=".9">
+    <path d="M412 168 L366 214"/>
+  </g>
+  <circle cx="420" cy="160" r="20" fill="#5ef2c4"/>
+  <circle cx="256" cy="256" r="34" fill="#eaf6ff"/>
+  <circle cx="256" cy="256" r="34" fill="none" stroke="url(#ring)" stroke-width="10"/>
+</svg>

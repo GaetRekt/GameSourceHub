@@ -1,0 +1,17 @@
+[Unit]
+Description=GameSourceHub multi-scraper
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/gamesourcehub
+EnvironmentFile=-/opt/gamesourcehub/.env
+Environment=PATH=/opt/gamesourcehub/.venv/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/bash /opt/gamesourcehub/deployment/run.sh
+Restart=on-failure
+User=gamesourcehub
+Group=gamesourcehub
+
+[Install]
+WantedBy=multi-user.target

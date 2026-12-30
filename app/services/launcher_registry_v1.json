@@ -1,0 +1,1585 @@
+{
+  "contract_version": 1,
+  "updated_at": "2026-11-14",
+  "items": [
+    {
+      "launcher_id": "northstar",
+      "profile_key": "northstar",
+      "names": {
+        "en": "Northstar",
+        "fr": "Northstar"
+      },
+      "maintainer": null,
+      "official_url": "https://northstar.tf/",
+      "documentation_url": "https://docs.northstar.tf/Wiki/steamdeck-and-linux/",
+      "license": {
+        "spdx": null,
+        "url": null,
+        "verified": false
+      },
+      "asset_redistribution": "not_granted_by_catalog",
+      "base_game_refs": [
+        {
+          "canonical_game_id": "pc:steam:1237970",
+          "steam_app_id": "1237970",
+          "name": "Titanfall® 2",
+          "provenance": {
+            "url": "https://store.steampowered.com/api/appdetails?appids=1237970",
+            "checked_at": "2026-11-13"
+          },
+          "edition": null,
+          "supported_versions": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        }
+      ],
+      "base_game_refs_complete": false,
+      "linux_support": {
+        "kind": "proton_documented",
+        "documented": true,
+        "evidence_url": "https://docs.northstar.tf/Wiki/steamdeck-and-linux/",
+        "runtime": "proton",
+        "runtime_version": null,
+        "gamedeck_validated": false,
+        "checked_at": "2026-11-13"
+      },
+      "requirements": {
+        "base_game_required": true,
+        "base_game_acquired_separately": true,
+        "existing_game_mutation_requires_consent": true,
+        "account_required": null,
+        "interactive_steps": [
+          "base_game_setup",
+          "local_recipe_selection"
+        ],
+        "runtime_install_policy": "check_usable_before_optional_install",
+        "automatic_bootstrap": false
+      },
+      "release": {
+        "version": "v1.31.15",
+        "channel": "stable",
+        "published_at": "2026-11-07T01:51:47Z",
+        "url": "https://github.com/R2Northstar/Northstar/releases/tag/v1.31.15"
+      },
+      "artifacts": [
+        {
+          "artifact_id": "northstar:github:719245432",
+          "version": "v1.31.15",
+          "name": "Northstar.release.v1.31.15.zip",
+          "url": "https://github.com/R2Northstar/Northstar/releases/download/v1.31.15/Northstar.release.v1.31.15.zip",
+          "origin": "official_github_release",
+          "os": "windows",
+          "architecture": null,
+          "package_type": "zip",
+          "download_size_bytes": 107270914,
+          "extracted_size_bytes": null,
+          "sha256": "65580b0962899fae3710c73d3a4dd46b73badd14bb1d20ffd15d7c3f8f0040cf",
+          "hash_provenance": "publisher_github_release_digest",
+          "payload_verified": false,
+          "signature": null,
+          "download_ready": false,
+          "requires_fresh_preflight": true
+        }
+      ],
+      "media": [],
+      "maintenance": {
+        "status": "upstream_page_observed",
+        "checked_at": "2026-11-13",
+        "artifact_monitoring": "snapshot_not_live"
+      },
+      "modes": [],
+      "controller_support": null,
+      "automatic_install_supported": false,
+      "download_ready": false,
+      "blockers": [
+        "audited_local_recipe_required",
+        "base_game_edition_verification_required",
+        "installed_runtime_not_validated"
+      ],
+      "provenance": [
+        {
+          "url": "https://docs.northstar.tf/Wiki/steamdeck-and-linux/",
+          "checked_at": "2026-11-13",
+          "kind": "upstream_documentation"
+        },
+        {
+          "url": "https://github.com/R2Northstar/Northstar/releases/tag/v1.31.15",
+          "checked_at": "2026-11-13",
+          "kind": "publisher_release_metadata"
+        }
+      ],
+      "base_selection_policy": "explicit_one_or_more_never_all_by_default",
+      "base_game_availability": "query_exact_canonical_id_separately_no_title_guess",
+      "base_game_presence_is_compatibility": false,
+      "base_game_preserved_on_client_uninstall": true
+    },
+    {
+      "launcher_id": "cb-launcher",
+      "profile_key": "cb-launcher",
+      "names": {
+        "en": "CB Launcher",
+        "fr": "CB Launcher"
+      },
+      "maintainer": null,
+      "official_url": "https://github.com/CBServers/cb-launcher",
+      "documentation_url": "https://docs.cbservers.xyz/launcher/linux",
+      "license": {
+        "spdx": "GPL-3.0",
+        "url": "https://github.com/CBServers/cb-launcher/blob/main/LICENSE",
+        "verified": false
+      },
+      "asset_redistribution": "not_granted_by_catalog",
+      "base_game_refs": [
+        {
+          "base_game_key": "cb-launcher:cod1",
+          "launcher_game_code": "cod1",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "documented",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": [
+              {
+                "id": "cb-launcher:cod1:singleplayer",
+                "base_game_key": "cb-launcher:cod1",
+                "mode_id": "singleplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "CoDSP.exe",
+                "client_name": null,
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              },
+              {
+                "id": "cb-launcher:cod1:multiplayer",
+                "base_game_key": "cb-launcher:cod1",
+                "mode_id": "multiplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "CoDMP.exe",
+                "client_name": null,
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              }
+            ]
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:coduo",
+          "launcher_game_code": "coduo",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: United Offensive",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "documented",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": [
+              {
+                "id": "cb-launcher:coduo:singleplayer",
+                "base_game_key": "cb-launcher:coduo",
+                "mode_id": "singleplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "CoDUOSP.exe",
+                "client_name": null,
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              },
+              {
+                "id": "cb-launcher:coduo:multiplayer",
+                "base_game_key": "cb-launcher:coduo",
+                "mode_id": "multiplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "CoDUOMP.exe",
+                "client_name": null,
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              }
+            ]
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:cod2",
+          "launcher_game_code": "cod2",
+          "canonical_game_id": "pc:steam:2630",
+          "steam_app_id": "2630",
+          "name": "Call of Duty® 2",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "verified_store_identity_edition_compatibility_unknown",
+          "provenance": {
+            "url": "https://store.steampowered.com/api/appdetails?appids=2630",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "documented",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": [
+              {
+                "id": "cb-launcher:cod2:singleplayer",
+                "base_game_key": "cb-launcher:cod2",
+                "mode_id": "singleplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "CoD2SP_s.exe",
+                "client_name": null,
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              },
+              {
+                "id": "cb-launcher:cod2:multiplayer",
+                "base_game_key": "cb-launcher:cod2",
+                "mode_id": "multiplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "CoD2MP_s.exe",
+                "client_name": null,
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              }
+            ]
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "documented",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [
+              {
+                "client_version": "3.6.2",
+                "launcher_game_key": "cod2x",
+                "base_game_key": "cb-launcher:cod2",
+                "modes": [
+                  "singleplayer",
+                  "multiplayer"
+                ],
+                "required_groups": [
+                  {
+                    "id": "vcr2005",
+                    "label": "Visual C++ 2005 SP1",
+                    "architecture_variants": [
+                      "x86",
+                      "x64"
+                    ],
+                    "architecture_selection_owner": "audited_client_adapter"
+                  },
+                  {
+                    "id": "dx_jun2010",
+                    "label": "DirectX June 2010",
+                    "architecture_variants": null
+                  }
+                ],
+                "detection_scope": "actual_client_prefix_not_base_game_prefix",
+                "explicit_cli_mode_skips_prerequisite_check": false,
+                "requires_client_version_validation": true,
+                "installed_status": "unknown",
+                "runtime_verified": false,
+                "applies_to_base_game_alone": false,
+                "provenance": {
+                  "kind": "publisher_source_code",
+                  "commit": "3e359f95ef1ad1b63dc4860496f89acc76829af3",
+                  "checked_at": "2026-11-14",
+                  "sources": [
+                    {
+                      "url": "https://raw.githubusercontent.com/CBServers/cb-launcher/3e359f95ef1ad1b63dc4860496f89acc76829af3/src/launcher/game_config.cpp",
+                      "sha256": "8409dd6f81fdc0a5e4a38e4e7437468a3b8269cd8b15604dc1115bb59b74407a",
+                      "bytes": 53367
+                    },
+                    {
+                      "url": "https://raw.githubusercontent.com/CBServers/cb-launcher/3e359f95ef1ad1b63dc4860496f89acc76829af3/src/launcher/redist/redist_packages.cpp",
+                      "sha256": "6eab0f6f410dd0397c245f00496f68d1bdb1bba4a076406ccda613b8372f379e",
+                      "bytes": 13601
+                    },
+                    {
+                      "url": "https://raw.githubusercontent.com/CBServers/cb-launcher/3e359f95ef1ad1b63dc4860496f89acc76829af3/src/launcher-ui/assets/js/core/utils.js",
+                      "sha256": "3f4b904e52936429b7812aa071af3309b0519064d01db0a5f7327a71edb51f09",
+                      "bytes": 57020
+                    }
+                  ]
+                }
+              }
+            ],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:cod4",
+          "launcher_game_code": "cod4",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty 4: Modern Warfare / CoD4x",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "documented",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": [
+              {
+                "id": "cb-launcher:cod4:singleplayer",
+                "base_game_key": "cb-launcher:cod4",
+                "mode_id": "singleplayer",
+                "input_scheme": "native_gamepad",
+                "relative_executable_hint": null,
+                "client_name": null,
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              },
+              {
+                "id": "cb-launcher:cod4:multiplayer",
+                "base_game_key": "cb-launcher:cod4",
+                "mode_id": "multiplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "iw3mp.exe",
+                "client_name": "CoD4x",
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              }
+            ]
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:waw",
+          "launcher_game_code": "waw",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: World at War / T4",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:mw2",
+          "launcher_game_code": "mw2",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Modern Warfare 2 / IW4x",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:bo1",
+          "launcher_game_code": "bo1",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Black Ops / T5",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:bo2",
+          "launcher_game_code": "bo2",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Black Ops II / T6",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:mw3",
+          "launcher_game_code": "mw3",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Modern Warfare 3 / IW5",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "documented",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": [
+              {
+                "id": "cb-launcher:mw3:singleplayer",
+                "base_game_key": "cb-launcher:mw3",
+                "mode_id": "singleplayer",
+                "input_scheme": "keyboard_mouse_emulation",
+                "relative_executable_hint": "iw5-mod.exe",
+                "client_name": "IW5-Mod",
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              },
+              {
+                "id": "cb-launcher:mw3:multiplayer",
+                "base_game_key": "cb-launcher:mw3",
+                "mode_id": "multiplayer",
+                "input_scheme": "native_gamepad",
+                "relative_executable_hint": null,
+                "client_name": "IW5",
+                "client_version": null,
+                "platform": null,
+                "runtime": null,
+                "version_scope": "not_specified_by_controller_documentation",
+                "scope": "documented_cb_game_clients_only",
+                "provenance": {
+                  "url": "https://docs.cbservers.xyz/guides/controllers",
+                  "checked_at": "2026-11-14",
+                  "kind": "publisher_documentation"
+                },
+                "verification": "documented_not_runtime_verified",
+                "compatibility_verified": false,
+                "menus_verified": false,
+                "gameplay_verified": false,
+                "network_session_verified": false,
+                "mapping_recipe": null,
+                "apply_automatically": false,
+                "requires_client_version_validation": true
+              }
+            ]
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:ghosts",
+          "launcher_game_code": "ghosts",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Ghosts / IW6x",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:aw",
+          "launcher_game_code": "aw",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Advanced Warfare / S1x",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:bo3",
+          "launcher_game_code": "bo3",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Black Ops III / BOIII",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:iw",
+          "launcher_game_code": "iw",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Infinite Warfare / IW7-Mod",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:mwr",
+          "launcher_game_code": "mwr",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Modern Warfare Remastered / H1-Mod",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:bo4",
+          "launcher_game_code": "bo4",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Black Ops 4 / Project BO4",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:mw2r",
+          "launcher_game_code": "mw2r",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Call of Duty: Modern Warfare 2 Campaign Remastered / H2-Mod",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "base_game_key": "cb-launcher:hmw",
+          "launcher_game_code": "hmw",
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "HorizonMW",
+          "edition": null,
+          "supported_versions": null,
+          "supported_modes": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "identity_status": "unresolved",
+          "provenance": {
+            "url": "https://github.com/CBServers/cb-launcher",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        }
+      ],
+      "base_game_refs_complete": true,
+      "linux_support": {
+        "kind": "proton_documented",
+        "documented": true,
+        "evidence_url": "https://docs.cbservers.xyz/launcher/linux",
+        "runtime": "proton",
+        "runtime_version": null,
+        "gamedeck_validated": false,
+        "checked_at": "2026-11-13"
+      },
+      "requirements": {
+        "base_game_required": true,
+        "base_game_acquired_separately": true,
+        "existing_game_mutation_requires_consent": true,
+        "account_required": null,
+        "interactive_steps": [],
+        "runtime_install_policy": "check_usable_before_optional_install",
+        "automatic_bootstrap": false,
+        "setup_flow_may_modify_base_game": true
+      },
+      "release": {
+        "version": "v3.6.2",
+        "channel": "stable",
+        "published_at": "2026-11-08T20:44:59Z",
+        "url": "https://github.com/CBServers/cb-launcher/releases/tag/v3.6.2"
+      },
+      "artifacts": [
+        {
+          "artifact_id": "cb-launcher:github:725144602",
+          "version": "v3.6.2",
+          "name": "cb-launcher.exe",
+          "url": "https://github.com/CBServers/cb-launcher/releases/download/v3.6.2/cb-launcher.exe",
+          "origin": "official_github_release",
+          "os": "windows",
+          "architecture": null,
+          "package_type": "exe",
+          "download_size_bytes": 3968816,
+          "extracted_size_bytes": null,
+          "sha256": "2458437bed02cc9e26c789c98521be0a7392e9b421ff7b95da1dc3002c407c37",
+          "hash_provenance": "publisher_github_release_digest",
+          "payload_verified": false,
+          "signature": null,
+          "download_ready": false,
+          "requires_fresh_preflight": true
+        }
+      ],
+      "media": [],
+      "maintenance": {
+        "status": "upstream_page_observed",
+        "checked_at": "2026-11-13",
+        "artifact_monitoring": "snapshot_not_live"
+      },
+      "modes": [],
+      "controller_support": null,
+      "automatic_install_supported": false,
+      "download_ready": false,
+      "blockers": [
+        "audited_local_recipe_required",
+        "base_game_edition_verification_required",
+        "installed_runtime_not_validated"
+      ],
+      "provenance": [
+        {
+          "url": "https://docs.cbservers.xyz/launcher/linux",
+          "checked_at": "2026-11-13",
+          "kind": "upstream_documentation"
+        },
+        {
+          "url": "https://github.com/CBServers/cb-launcher/releases/tag/v3.6.2",
+          "checked_at": "2026-11-13",
+          "kind": "publisher_release_metadata"
+        }
+      ],
+      "base_game_identities_complete": false,
+      "base_selection_policy": "explicit_one_or_more_never_all_by_default",
+      "base_game_availability": "query_exact_canonical_id_separately_no_title_guess",
+      "base_game_presence_is_compatibility": false,
+      "base_game_preserved_on_client_uninstall": true
+    },
+    {
+      "launcher_id": "plutonium",
+      "profile_key": "plutonium",
+      "names": {
+        "en": "Plutonium",
+        "fr": "Plutonium"
+      },
+      "maintainer": null,
+      "official_url": "https://plutonium.pw/",
+      "documentation_url": "https://plutonium.pw/docs/install/",
+      "license": {
+        "spdx": null,
+        "url": null,
+        "verified": false
+      },
+      "asset_redistribution": "not_granted_by_catalog",
+      "base_game_refs": [
+        {
+          "canonical_game_id": "pc:steam:10090",
+          "steam_app_id": "10090",
+          "name": "Call of Duty: World at War",
+          "provenance": {
+            "url": "https://store.steampowered.com/api/appdetails?appids=10090",
+            "checked_at": "2026-11-13"
+          },
+          "edition": null,
+          "supported_versions": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "base_game_key": "plutonium:t4",
+          "launcher_game_code": "t4",
+          "supported_modes": null,
+          "reference_scope": "game_identity_not_supported_edition_or_source",
+          "identity_status": "verified_store_identity_edition_compatibility_unknown",
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "canonical_game_id": "pc:steam:42700",
+          "steam_app_id": "42700",
+          "name": "Call of Duty®: Black Ops",
+          "provenance": {
+            "url": "https://store.steampowered.com/api/appdetails?appids=42700",
+            "checked_at": "2026-11-13"
+          },
+          "edition": null,
+          "supported_versions": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "base_game_key": "plutonium:t5",
+          "launcher_game_code": "t5",
+          "supported_modes": null,
+          "reference_scope": "game_identity_not_supported_edition_or_source",
+          "identity_status": "verified_store_identity_edition_compatibility_unknown",
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "canonical_game_id": "pc:steam:202970",
+          "steam_app_id": "202970",
+          "name": "Call of Duty®: Black Ops II",
+          "provenance": {
+            "url": "https://store.steampowered.com/api/appdetails?appids=202970",
+            "checked_at": "2026-11-13"
+          },
+          "edition": null,
+          "supported_versions": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "base_game_key": "plutonium:t6",
+          "launcher_game_code": "t6",
+          "supported_modes": null,
+          "reference_scope": "game_identity_not_supported_edition_or_source",
+          "identity_status": "verified_store_identity_edition_compatibility_unknown",
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        },
+        {
+          "canonical_game_id": "pc:steam:42680",
+          "steam_app_id": "42680",
+          "name": "Call of Duty®: Modern Warfare® 3 (2011)",
+          "provenance": {
+            "url": "https://store.steampowered.com/api/appdetails?appids=42680",
+            "checked_at": "2026-11-13"
+          },
+          "edition": null,
+          "supported_versions": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "base_game_key": "plutonium:iw5",
+          "launcher_game_code": "iw5",
+          "supported_modes": null,
+          "reference_scope": "game_identity_not_supported_edition_or_source",
+          "identity_status": "verified_store_identity_edition_compatibility_unknown",
+          "source_compatibility": {
+            "required_edition": "Steam MW3 Multiplayer or MW3 Dedicated Server files",
+            "dedicated_server_steam_app_id": "42750",
+            "third_party_repacks_supported": false,
+            "source": "https://plutonium.pw/docs/repair/",
+            "verified_in_gamedeck": false,
+            "language_constraint_for_dedicated_server": "English"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        }
+      ],
+      "base_game_refs_complete": true,
+      "linux_support": {
+        "kind": "unknown",
+        "documented": false,
+        "evidence_url": null,
+        "runtime": null,
+        "runtime_version": null,
+        "gamedeck_validated": false,
+        "checked_at": "2026-11-13"
+      },
+      "requirements": {
+        "base_game_required": true,
+        "base_game_acquired_separately": true,
+        "existing_game_mutation_requires_consent": true,
+        "account_required": true,
+        "interactive_steps": [
+          "account_sign_in"
+        ],
+        "runtime_install_policy": "check_usable_before_optional_install",
+        "automatic_bootstrap": false
+      },
+      "release": null,
+      "artifacts": [],
+      "media": [],
+      "maintenance": {
+        "status": "upstream_page_observed",
+        "checked_at": "2026-11-13",
+        "artifact_monitoring": "snapshot_not_live"
+      },
+      "modes": [],
+      "controller_support": null,
+      "automatic_install_supported": false,
+      "download_ready": false,
+      "blockers": [
+        "audited_local_recipe_required",
+        "base_game_edition_verification_required",
+        "installed_runtime_not_validated",
+        "release_artifact_unqualified"
+      ],
+      "provenance": [
+        {
+          "url": "https://plutonium.pw/docs/install/",
+          "checked_at": "2026-11-13",
+          "kind": "upstream_documentation"
+        }
+      ],
+      "base_game_identities_complete": false,
+      "base_selection_policy": "explicit_one_or_more_never_all_by_default",
+      "base_game_availability": "query_exact_canonical_id_separately_no_title_guess",
+      "base_game_presence_is_compatibility": false,
+      "base_game_preserved_on_client_uninstall": true
+    },
+    {
+      "launcher_id": "venice-unleashed",
+      "profile_key": "venice-unleashed",
+      "names": {
+        "en": "Venice Unleashed",
+        "fr": "Venice Unleashed"
+      },
+      "maintainer": null,
+      "official_url": "https://veniceunleashed.net/",
+      "documentation_url": "https://veniceunleashed.net/about",
+      "license": {
+        "spdx": null,
+        "url": null,
+        "verified": false
+      },
+      "asset_redistribution": "not_granted_by_catalog",
+      "base_game_refs": [
+        {
+          "canonical_game_id": "pc:steam:1238820",
+          "steam_app_id": "1238820",
+          "name": "Battlefield 3™",
+          "provenance": {
+            "url": "https://store.steampowered.com/api/appdetails?appids=1238820",
+            "checked_at": "2026-11-13"
+          },
+          "edition": null,
+          "supported_versions": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        }
+      ],
+      "base_game_refs_complete": false,
+      "linux_support": {
+        "kind": "unknown",
+        "documented": false,
+        "evidence_url": null,
+        "runtime": null,
+        "runtime_version": null,
+        "gamedeck_validated": false,
+        "checked_at": "2026-11-13"
+      },
+      "requirements": {
+        "base_game_required": true,
+        "base_game_acquired_separately": true,
+        "existing_game_mutation_requires_consent": true,
+        "account_required": null,
+        "interactive_steps": [
+          "upstream_game_activation"
+        ],
+        "runtime_install_policy": "check_usable_before_optional_install",
+        "automatic_bootstrap": false
+      },
+      "release": null,
+      "artifacts": [],
+      "media": [],
+      "maintenance": {
+        "status": "upstream_page_observed",
+        "checked_at": "2026-11-13",
+        "artifact_monitoring": "snapshot_not_live"
+      },
+      "modes": [],
+      "controller_support": null,
+      "automatic_install_supported": false,
+      "download_ready": false,
+      "blockers": [
+        "audited_local_recipe_required",
+        "base_game_edition_verification_required",
+        "installed_runtime_not_validated",
+        "release_artifact_unqualified"
+      ],
+      "provenance": [
+        {
+          "url": "https://veniceunleashed.net/about",
+          "checked_at": "2026-11-13",
+          "kind": "upstream_documentation"
+        }
+      ],
+      "base_selection_policy": "explicit_one_or_more_never_all_by_default",
+      "base_game_availability": "query_exact_canonical_id_separately_no_title_guess",
+      "base_game_presence_is_compatibility": false,
+      "base_game_preserved_on_client_uninstall": true
+    },
+    {
+      "launcher_id": "warsaw-revamped",
+      "profile_key": "warsaw-revamped",
+      "names": {
+        "en": "Warsaw Revamped",
+        "fr": "Warsaw Revamped"
+      },
+      "maintainer": null,
+      "official_url": "https://warsaw.gg/",
+      "documentation_url": "https://warsaw.gg/",
+      "license": {
+        "spdx": null,
+        "url": null,
+        "verified": false
+      },
+      "asset_redistribution": "not_granted_by_catalog",
+      "base_game_refs": [],
+      "base_game_refs_complete": false,
+      "linux_support": {
+        "kind": "unknown",
+        "documented": false,
+        "evidence_url": null,
+        "runtime": null,
+        "runtime_version": null,
+        "gamedeck_validated": false,
+        "checked_at": "2026-11-13"
+      },
+      "requirements": {
+        "base_game_required": true,
+        "base_game_acquired_separately": true,
+        "existing_game_mutation_requires_consent": true,
+        "account_required": null,
+        "interactive_steps": [],
+        "runtime_install_policy": "check_usable_before_optional_install",
+        "automatic_bootstrap": false
+      },
+      "release": null,
+      "artifacts": [],
+      "media": [],
+      "maintenance": {
+        "status": "upstream_page_observed",
+        "checked_at": "2026-11-13",
+        "artifact_monitoring": "snapshot_not_live"
+      },
+      "modes": [],
+      "controller_support": null,
+      "automatic_install_supported": false,
+      "download_ready": false,
+      "blockers": [
+        "audited_local_recipe_required",
+        "base_game_edition_verification_required",
+        "installed_runtime_not_validated",
+        "release_artifact_unqualified",
+        "base_game_reference_unqualified"
+      ],
+      "provenance": [
+        {
+          "url": "https://warsaw.gg/",
+          "checked_at": "2026-11-13",
+          "kind": "upstream_documentation"
+        }
+      ],
+      "base_selection_policy": "explicit_one_or_more_never_all_by_default",
+      "base_game_availability": "query_exact_canonical_id_separately_no_title_guess",
+      "base_game_presence_is_compatibility": false,
+      "base_game_preserved_on_client_uninstall": true
+    },
+    {
+      "launcher_id": "eldewrito",
+      "profile_key": "eldewrito",
+      "names": {
+        "en": "ElDewrito",
+        "fr": "ElDewrito"
+      },
+      "maintainer": null,
+      "official_url": "https://eldewrito.fr/",
+      "documentation_url": "https://eldewrito.fr/guide/",
+      "license": {
+        "spdx": null,
+        "url": null,
+        "verified": false
+      },
+      "asset_redistribution": "not_granted_by_catalog",
+      "base_game_refs": [
+        {
+          "canonical_game_id": null,
+          "steam_app_id": null,
+          "name": "Halo Online",
+          "edition": null,
+          "supported_versions": null,
+          "markers": [],
+          "compatibility_verified": false,
+          "provenance": {
+            "url": "https://eldewrito.fr/guide/",
+            "checked_at": "2026-11-13"
+          },
+          "input_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "default_input_scheme": "unknown",
+            "coverage": "curated_partial_documentation",
+            "facts": []
+          },
+          "prerequisite_metadata": {
+            "contract_version": 1,
+            "status": "unknown",
+            "scope": "community_client_and_base_mode_in_client_prefix",
+            "facts": [],
+            "contains_commands": false,
+            "automatic_install_supported": false,
+            "runtime_verified": false
+          }
+        }
+      ],
+      "base_game_refs_complete": false,
+      "linux_support": {
+        "kind": "unknown",
+        "documented": false,
+        "evidence_url": null,
+        "runtime": null,
+        "runtime_version": null,
+        "gamedeck_validated": false,
+        "checked_at": "2026-11-13"
+      },
+      "requirements": {
+        "base_game_required": true,
+        "base_game_acquired_separately": true,
+        "existing_game_mutation_requires_consent": true,
+        "account_required": null,
+        "interactive_steps": [],
+        "runtime_install_policy": "check_usable_before_optional_install",
+        "automatic_bootstrap": false
+      },
+      "release": null,
+      "artifacts": [],
+      "media": [],
+      "maintenance": {
+        "status": "upstream_page_observed",
+        "checked_at": "2026-11-13",
+        "artifact_monitoring": "snapshot_not_live"
+      },
+      "modes": [],
+      "controller_support": null,
+      "automatic_install_supported": false,
+      "download_ready": false,
+      "blockers": [
+        "audited_local_recipe_required",
+        "base_game_edition_verification_required",
+        "installed_runtime_not_validated",
+        "release_artifact_unqualified"
+      ],
+      "provenance": [
+        {
+          "url": "https://eldewrito.fr/guide/",
+          "checked_at": "2026-11-13",
+          "kind": "upstream_documentation"
+        }
+      ],
+      "base_selection_policy": "explicit_one_or_more_never_all_by_default",
+      "base_game_availability": "query_exact_canonical_id_separately_no_title_guess",
+      "base_game_presence_is_compatibility": false,
+      "base_game_preserved_on_client_uninstall": true
+    }
+  ]
+}

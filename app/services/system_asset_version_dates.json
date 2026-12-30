@@ -1,0 +1,2245 @@
+{
+  "contractVersion": 1,
+  "source": "https://api.github.com/repos/THZoria/NX_Firmware/releases?per_page=10",
+  "items": {
+    "sys:2c16c4aa190a0113265475e3": {
+      "sha256": "b54b3cb28d36acfd6f5a09c3ec9fa7043fcfab7d459738f2efcc1062ea1c14bd",
+      "sourcePublishedAt": "2026-11-10T01:55:37Z",
+      "sourceUpdatedAt": "2026-11-10T01:55:36Z",
+      "fileUploadedAt": "2026-11-10T01:55:25Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/23.5.0"
+    },
+    "sys:0c2c810755cccd04a811bdc8": {
+      "sha256": "5337647d78584d046b6c8f46792a07c3701d7ee68473620d5008f18fc7604781",
+      "sourcePublishedAt": "2026-10-01T01:54:25Z",
+      "sourceUpdatedAt": "2026-10-01T01:54:24Z",
+      "fileUploadedAt": "2026-10-01T01:54:16Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/23.0.1"
+    },
+    "sys:4d9acaad5937d8a444ec7344": {
+      "sha256": "0d60b48630352b6b83cf48b49a5a063d6b1334cd14d2170028df602992e31755",
+      "sourcePublishedAt": "2026-09-10T05:23:47Z",
+      "sourceUpdatedAt": "2026-09-10T05:23:47Z",
+      "fileUploadedAt": "2026-09-10T05:23:38Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/23.0.0"
+    },
+    "sys:4cf51d4b1d49a7fb7d2d46c1": {
+      "sha256": "19095be81a871f09c821ce3b37fd688572dbe0e73709f8343bb7f0eee0aac31b",
+      "sourcePublishedAt": "2026-06-16T04:49:19Z",
+      "sourceUpdatedAt": "2026-06-16T04:49:19Z",
+      "fileUploadedAt": "2026-06-16T04:49:06Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/22.5.0"
+    },
+    "sys:085ddf67f25f331d4f6eb632": {
+      "sha256": "d8cd72869a93cbf7b8e9ceaf135d8760f1ff8aaa001a2c0293210dc958d2fb34",
+      "sourcePublishedAt": "2026-04-07T02:49:02Z",
+      "sourceUpdatedAt": "2026-04-07T02:49:02Z",
+      "fileUploadedAt": "2026-04-07T02:48:48Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/22.1.0"
+    },
+    "sys:012bb8adb58dbe8fd6bbaa3e": {
+      "sha256": "fbc1cdc4e1b677268ec4e5f9ae1d925cad0aea9d94e10f7e67e0acfa2d6f580d",
+      "sourcePublishedAt": "2026-03-17T06:08:11Z",
+      "sourceUpdatedAt": "2026-03-17T06:09:15Z",
+      "fileUploadedAt": "2026-03-17T06:09:03Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/22.0.0"
+    },
+    "sys:15186919aaf8d212a6b1f18d": {
+      "sha256": "6b3a9afbd04101e60818064d353276fa19232324039d8854aa6f21a90cad007a",
+      "sourcePublishedAt": "2026-01-13T02:09:10Z",
+      "sourceUpdatedAt": "2026-02-28T12:36:39Z",
+      "fileUploadedAt": "2026-02-21T23:26:52Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/21.2.0"
+    },
+    "sys:128f58ade3e86017122d9e8e": {
+      "sha256": "4431ea0d31cd2decbbf14cc00d325611a4563feed9bec1dfaed9ef34ed773d31",
+      "sourcePublishedAt": "2025-12-09T02:04:24Z",
+      "sourceUpdatedAt": "2025-12-09T02:04:23Z",
+      "fileUploadedAt": "2025-12-09T02:04:14Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/21.1.0"
+    },
+    "sys:414de1d41f83b67fd0d239fa": {
+      "sha256": "bf79bbd10a34a6963ca399316712eedbfb4367cee826ef0905be4c4815661dda",
+      "sourcePublishedAt": "2025-11-25T05:01:09Z",
+      "sourceUpdatedAt": "2025-12-07T15:57:40Z",
+      "fileUploadedAt": "2025-12-07T15:57:32Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/21.0.1"
+    },
+    "sys:c5610455bb995d27b3eee1fd": {
+      "sha256": "1c552d38cb57acee9769fdcc67079ef150779593a8951cf8592978f1df7394a1",
+      "sourcePublishedAt": "2025-11-11T08:22:27Z",
+      "sourceUpdatedAt": "2025-11-11T08:22:26Z",
+      "fileUploadedAt": "2025-11-11T08:22:13Z",
+      "metadataUrl": "https://github.com/THZoria/NX_Firmware/releases/tag/21.0.0"
+    }
+  },
+  "biosBySha256": {
+    "4162ec1bc0f0f449c0457413e8ae8d1e8e351e67e0ccca20d0ac86813e7cfe9b": [
+      {
+        "sha256": "4162ec1bc0f0f449c0457413e8ae8d1e8e351e67e0ccca20d0ac86813e7cfe9b",
+        "sizeBytes": 1048576,
+        "version": "1.59",
+        "catalogDate": "1994-05-10",
+        "catalog": "tosec",
+        "description": "GoldStar GDO-101M 3DO Interactive Multiplayer BIOS v1.59 (1994-05-10)(3DO Company)(NTSC)",
+        "sourcePath": "bios/3DO Company/3DO/goldstar.bin"
+      }
+    ],
+    "303cd0812f2d2f3e703fe901c5d54e1e94c5c78f7e6c9321c2ca66fafa4f9bc6": [
+      {
+        "sha256": "303cd0812f2d2f3e703fe901c5d54e1e94c5c78f7e6c9321c2ca66fafa4f9bc6",
+        "sizeBytes": 933636,
+        "version": null,
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "Kanji 16.4 ROM (1994)(Panasonic)(JP)[Japanese Font]",
+        "sourcePath": "bios/3DO Company/3DO/panafz1-kanji.bin"
+      }
+    ],
+    "41b5b8e7c44e55eaf5cfd4f2a58df42f4a1bbc776723368fb25bf118dd631b1b": [
+      {
+        "sha256": "41b5b8e7c44e55eaf5cfd4f2a58df42f4a1bbc776723368fb25bf118dd631b1b",
+        "sizeBytes": 1048576,
+        "version": null,
+        "catalogDate": "1993-08-03",
+        "catalog": "tosec",
+        "description": "Panasonic FZ-1 REAL 3DO Interactive Multiplayer BIOS (1993-08-03)(3DO Company)(NTSC)",
+        "sourcePath": "bios/3DO Company/3DO/panafz1.bin"
+      }
+    ],
+    "6f01a5679334b879c11adffb92d04b216a7437c588881d276880d1a6fd97aa3a": [
+      {
+        "sha256": "6f01a5679334b879c11adffb92d04b216a7437c588881d276880d1a6fd97aa3a",
+        "sizeBytes": 1048576,
+        "version": "1.59.1.1",
+        "catalogDate": "1994-08-25",
+        "catalog": "tosec",
+        "description": "Panasonic FZ-10 REAL 3DO Interactive Multiplayer BIOS v1.59.1.1 (1994-08-25)(3DO Company)(NTSC)[cr][RSA disabled]",
+        "sourcePath": "bios/3DO Company/3DO/panafz10-norsa.bin"
+      }
+    ],
+    "8d72334395cfc98e44c89804eabf036cf95a23645353e7fe8ab886445a3b6354": [
+      {
+        "sha256": "8d72334395cfc98e44c89804eabf036cf95a23645353e7fe8ab886445a3b6354",
+        "sizeBytes": 1048576,
+        "version": "1.59.1.1",
+        "catalogDate": "1994-08-25",
+        "catalog": "tosec",
+        "description": "Panasonic FZ-10 REAL 3DO Interactive Multiplayer BIOS v1.59.1.1 (1994-08-25)(3DO Company)(NTSC)",
+        "sourcePath": "bios/3DO Company/3DO/panafz10.bin"
+      }
+    ],
+    "bf83957563970804fa90d0fee02e25c3befe054209d9df488c019715a80b455a": [
+      {
+        "sha256": "bf83957563970804fa90d0fee02e25c3befe054209d9df488c019715a80b455a",
+        "sizeBytes": 1048576,
+        "version": "1.66.1.1",
+        "catalogDate": "1994-09-22",
+        "catalog": "tosec",
+        "description": "Panasonic FZ-10 REAL 3DO Interactive Multiplayer BIOS v1.66.1.1 (1994-09-22)(3DO Company)(PAL)",
+        "sourcePath": "bios/3DO Company/3DO/panafz10e-anvil.bin"
+      }
+    ],
+    "c1e6bf926afd48d5ea408871a23ba6b4a9b07da411246185ab3d7bb5e435b039": [
+      {
+        "sha256": "c1e6bf926afd48d5ea408871a23ba6b4a9b07da411246185ab3d7bb5e435b039",
+        "sizeBytes": 1048576,
+        "version": "1.59",
+        "catalogDate": "1994-05-10",
+        "catalog": "tosec",
+        "description": "Sanyo TRY 3DO Interactive Multiplayer BIOS v1.59 (1994-05-10)(3DO Company)(NTSC)",
+        "sourcePath": "bios/3DO Company/3DO/sanyotry.bin"
+      }
+    ],
+    "06b250f18983d058c0f156ce7ee88ae48b6eaf11e6f10f21dccf6ac7ffb6a6af": [
+      {
+        "sha256": "06b250f18983d058c0f156ce7ee88ae48b6eaf11e6f10f21dccf6ac7ffb6a6af",
+        "sizeBytes": 2048,
+        "version": null,
+        "catalogDate": "1982",
+        "catalog": "tosec",
+        "description": "Atari 5200 BIOS (1982)(Atari)",
+        "sourcePath": "bios/Atari/5200/5200.rom"
+      }
+    ],
+    "7d94551defcd8e7b045a34255654d6d169a683f63062d51dee3eedabf2042db0": [
+      {
+        "sha256": "7d94551defcd8e7b045a34255654d6d169a683f63062d51dee3eedabf2042db0",
+        "sizeBytes": 4096,
+        "version": null,
+        "catalogDate": "1984",
+        "catalog": "tosec",
+        "description": "Atari 7800 BIOS (1984)(Atari)(NTSC)",
+        "sourcePath": "bios/Atari/7800/7800 BIOS (U).rom"
+      }
+    ],
+    "368a5b43b9ab18c7108341e7da5cb3c65dbe5ca1d8334eb8654bf3d73b6f6308": [
+      {
+        "sha256": "368a5b43b9ab18c7108341e7da5cb3c65dbe5ca1d8334eb8654bf3d73b6f6308",
+        "sizeBytes": 4096,
+        "version": null,
+        "catalogDate": "2000",
+        "catalog": "tosec",
+        "description": "Atari 7800 High Score Cartridge BIOS (2000)(Atari - GCC - Gary Rubio)",
+        "sourcePath": "bios/Atari/7800/A78_highscore.bin"
+      }
+    ],
+    "f0bd29599b3dfca7f5620c011256c1dc45c9d82c428a318f965c2ba3ded2e9f9": [
+      {
+        "sha256": "f0bd29599b3dfca7f5620c011256c1dc45c9d82c428a318f965c2ba3ded2e9f9",
+        "sizeBytes": 131072,
+        "version": null,
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "Atari Jaguar BIOS (1994)(Atari)",
+        "sourcePath": "bios/Atari/Jaguar/boot.rom"
+      }
+    ],
+    "c26a36c1990bcf841155e5a6fea4d2ee1a4d53b3cc772e70f257a962ad43b383": [
+      {
+        "sha256": "c26a36c1990bcf841155e5a6fea4d2ee1a4d53b3cc772e70f257a962ad43b383",
+        "sizeBytes": 512,
+        "version": null,
+        "catalogDate": "1989",
+        "catalog": "tosec",
+        "description": "Atari Lynx BIOS (1989)(Atari)[a]",
+        "sourcePath": "bios/Atari/Lynx/Atari_LYNX_boot.img"
+      }
+    ],
+    "d78ab119983d6960e3ae1accaf42c5d5c3ca4c7e7c7e00479afb3ff5ba0ab03d": [
+      {
+        "sha256": "d78ab119983d6960e3ae1accaf42c5d5c3ca4c7e7c7e00479afb3ff5ba0ab03d",
+        "sizeBytes": 262144,
+        "version": "2.7",
+        "catalogDate": "1992",
+        "catalog": "tosec",
+        "description": "CDTV Extended-ROM v2.7 (1992)(Commodore)(CDTV)",
+        "sourcePath": "bios/Commodore/Amiga/.variants/kick34005.CDTV.ceae68d2"
+      }
+    ],
+    "f0ecb1b000bc0317c886e6d4d4b3665aac0a26c9388bb1874eff51c6470dc03f": [
+      {
+        "sha256": "f0ecb1b000bc0317c886e6d4d4b3665aac0a26c9388bb1874eff51c6470dc03f",
+        "sizeBytes": 262144,
+        "version": "1.0",
+        "catalogDate": "1985-09",
+        "catalog": "tosec",
+        "description": "Kickstart v1.0 r30 (1985-09)(Commodore)(A1000)(NTSC)[!]",
+        "sourcePath": "bios/Commodore/Amiga/KS ROM v1.0 (A1000)(NTSC).rom"
+      }
+    ],
+    "fafb349f6137eaac97aa54cef2251247d1770b8da90b41266682cf6a82fbe3ec": [
+      {
+        "sha256": "fafb349f6137eaac97aa54cef2251247d1770b8da90b41266682cf6a82fbe3ec",
+        "sizeBytes": 262144,
+        "version": "1.3",
+        "catalogDate": "1987-12",
+        "catalog": "tosec",
+        "description": "Kickstart v1.3 r34.005 (1987-12)(Commodore)(A3000)[!]",
+        "sourcePath": "bios/Commodore/Amiga/KS ROM v1.3 (A3000)(SK).rom"
+      }
+    ],
+    "563f948af19c09daed1f06b8760221ff4b2789c1690cdcfbce2c941157af23d1": [
+      {
+        "sha256": "563f948af19c09daed1f06b8760221ff4b2789c1690cdcfbce2c941157af23d1",
+        "sizeBytes": 524288,
+        "version": "2.04",
+        "catalogDate": "1991-05",
+        "catalog": "tosec",
+        "description": "Kickstart v2.04 r37.175 (1991-05)(Commodore)(A3000)",
+        "sourcePath": "bios/Commodore/Amiga/KS ROM v2.04 (A3000).rom"
+      }
+    ],
+    "86a0de3a6e390fe0804e8d8e3d39091552f3f5020d8bd4989a77bb996bbc50b7": [
+      {
+        "sha256": "86a0de3a6e390fe0804e8d8e3d39091552f3f5020d8bd4989a77bb996bbc50b7",
+        "sizeBytes": 262144,
+        "version": "1.2",
+        "catalogDate": "1986-09",
+        "catalog": "tosec",
+        "description": "Kickstart v1.2 r33.166 (1986-09)(Commodore)(A1000)[!]",
+        "sourcePath": "bios/Commodore/Amiga/Kickstart v1.2 rev 33.166 (1986)(Commodore)(A1000).rom"
+      }
+    ],
+    "ee05862d8102a08436ac4056da7d549db31625c7d47b24dfb7b3c9a5c113ca53": [
+      {
+        "sha256": "ee05862d8102a08436ac4056da7d549db31625c7d47b24dfb7b3c9a5c113ca53",
+        "sizeBytes": 262144,
+        "version": "1.3",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Kickstart (USA, Europe) (v1.3) (Rev 34.005) (A500, A2000)",
+        "sourcePath": "bios/Commodore/Amiga/Kickstart-v1.3-rev34.5-1987-Commodore-A500-A1000-A2000-CDTV.rom"
+      },
+      {
+        "sha256": "ee05862d8102a08436ac4056da7d549db31625c7d47b24dfb7b3c9a5c113ca53",
+        "sizeBytes": 262144,
+        "version": "1.3",
+        "catalogDate": "1987-12",
+        "catalog": "tosec",
+        "description": "Kickstart v1.3 r34.005 (1987-12)(Commodore)(A500-A1000-A2000-CDTV)[!]",
+        "sourcePath": "bios/Commodore/Amiga/Kickstart-v1.3-rev34.5-1987-Commodore-A500-A1000-A2000-CDTV.rom"
+      }
+    ],
+    "6e48bb768539e8dae352553e5fdfa860682edaf9e26b105fadd8e26103171765": [
+      {
+        "sha256": "6e48bb768539e8dae352553e5fdfa860682edaf9e26b105fadd8e26103171765",
+        "sizeBytes": 262144,
+        "version": "1.0",
+        "catalogDate": "1991",
+        "catalog": "tosec",
+        "description": "CDTV Extended-ROM v1.0 (1991)(Commodore)(CDTV)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-ext-130-cdtv.rom"
+      }
+    ],
+    "d964826432559994ffe329f643fd4e42dbbff313362d9434945725d7119cae87": [
+      {
+        "sha256": "d964826432559994ffe329f643fd4e42dbbff313362d9434945725d7119cae87",
+        "sizeBytes": 524288,
+        "version": null,
+        "catalogDate": "1993",
+        "catalog": "tosec",
+        "description": "CD32 Extended-ROM r40.60 (1993)(Commodore)(CD32)",
+        "sourcePath": "bios/Commodore/Amiga/amiga-ext-310-cd32.rom"
+      }
+    ],
+    "87cddb1f499e32758de20145e73031a84bab299e3f6e5c8487e76d02b2ee9d16": [
+      {
+        "sha256": "87cddb1f499e32758de20145e73031a84bab299e3f6e5c8487e76d02b2ee9d16",
+        "sizeBytes": 262144,
+        "version": "1.2",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Kickstart (USA, Europe) (v1.2) (Rev 33.180) (A500, A2000)",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-120.rom"
+      },
+      {
+        "sha256": "87cddb1f499e32758de20145e73031a84bab299e3f6e5c8487e76d02b2ee9d16",
+        "sizeBytes": 262144,
+        "version": "1.2",
+        "catalogDate": "1986-10",
+        "catalog": "tosec",
+        "description": "Kickstart v1.2 r33.180 (1986-10)(Commodore)(A500-A1000-A2000)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-120.rom"
+      }
+    ],
+    "d0b70e8a1772614b897f92c33cb299bed3fc8e3de488fc12f67f97fc2486eb79": [
+      {
+        "sha256": "d0b70e8a1772614b897f92c33cb299bed3fc8e3de488fc12f67f97fc2486eb79",
+        "sizeBytes": 524288,
+        "version": "2.04",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Kickstart (USA, Europe) (v2.04) (Rev 37.175) (A500 Plus, A2000)",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-204.rom"
+      },
+      {
+        "sha256": "d0b70e8a1772614b897f92c33cb299bed3fc8e3de488fc12f67f97fc2486eb79",
+        "sizeBytes": 524288,
+        "version": "2.04",
+        "catalogDate": "1991-05",
+        "catalog": "tosec",
+        "description": "Kickstart v2.04 r37.175 (1991-05)(Commodore)(A500+)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-204.rom"
+      }
+    ],
+    "8d57d6e9d976df42d91ff9d10a5eedaede1a00e3b4b34cad750ca5ff7229f28a": [
+      {
+        "sha256": "8d57d6e9d976df42d91ff9d10a5eedaede1a00e3b4b34cad750ca5ff7229f28a",
+        "sizeBytes": 524288,
+        "version": "2.05",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Kickstart (USA, Europe) (v2.05) (Rev 37.350) (A600HD)",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-205-a600.rom"
+      },
+      {
+        "sha256": "8d57d6e9d976df42d91ff9d10a5eedaede1a00e3b4b34cad750ca5ff7229f28a",
+        "sizeBytes": 524288,
+        "version": "2.05",
+        "catalogDate": "1992-04",
+        "catalog": "tosec",
+        "description": "Kickstart v2.05 r37.350 (1992-04)(Commodore)(A600HD)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-205-a600.rom"
+      }
+    ],
+    "6d43840d4099a74170ea0f0425b6257c3891ebcaa39c4d1840075a9ab22b5707": [
+      {
+        "sha256": "6d43840d4099a74170ea0f0425b6257c3891ebcaa39c4d1840075a9ab22b5707",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": "1993-12",
+        "catalog": "tosec",
+        "description": "Kickstart v3.1 r40.068 (1993-12)(Commodore)(A1200)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-310-a1200.rom"
+      }
+    ],
+    "f2c9307aacb92b203a3135a35185deffad6c66cfa8d79920b235d7cf9a5222c4": [
+      {
+        "sha256": "f2c9307aacb92b203a3135a35185deffad6c66cfa8d79920b235d7cf9a5222c4",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": "1993-12",
+        "catalog": "tosec",
+        "description": "Kickstart v3.1 r40.068 (1993-12)(Commodore)(A3000)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-310-a3000.rom"
+      }
+    ],
+    "71236ed62c85394a3ad7d0d8d65405bac7a10083e06ba6b82120dacc7a00fe9a": [
+      {
+        "sha256": "71236ed62c85394a3ad7d0d8d65405bac7a10083e06ba6b82120dacc7a00fe9a",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": "1993-12",
+        "catalog": "tosec",
+        "description": "Kickstart v3.1 r40.068 (1993-12)(Commodore)(A4000)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-310-a4000.rom"
+      }
+    ],
+    "e5f87ea8953d840db0e05d097362ad1be98a1bf3292cf7f359190af61556d036": [
+      {
+        "sha256": "e5f87ea8953d840db0e05d097362ad1be98a1bf3292cf7f359190af61556d036",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": "1994-02",
+        "catalog": "tosec",
+        "description": "Kickstart v3.1 r40.070 (1994-02)(Commodore)(A4000T)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-310-a4000t.rom"
+      }
+    ],
+    "3586355514947b5ab48c8755dc004fab94f188b19e7bce491c8f9693499e830b": [
+      {
+        "sha256": "3586355514947b5ab48c8755dc004fab94f188b19e7bce491c8f9693499e830b",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": "1993-05",
+        "catalog": "tosec",
+        "description": "Kickstart v3.1 r40.060 (1993-05)(Commodore)(CD32)[!]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-310-cd32.rom"
+      }
+    ],
+    "a591a46f69d02875e4ff6e8efe8c7e90b63e3ca41ca7cf5715bf7b3b9a25e241": [
+      {
+        "sha256": "a591a46f69d02875e4ff6e8efe8c7e90b63e3ca41ca7cf5715bf7b3b9a25e241",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": "1993-12",
+        "catalog": "tosec",
+        "description": "Kickstart v3.1 r40.068 (1993-12)(Commodore)(A4000)[h Cloanto]",
+        "sourcePath": "bios/Commodore/Amiga/amiga-os-310.rom"
+      }
+    ],
+    "7427447b7d699bbfc226217d7cc89d9a3f5f56e814890796b5988e39069f1452": [
+      {
+        "sha256": "7427447b7d699bbfc226217d7cc89d9a3f5f56e814890796b5988e39069f1452",
+        "sizeBytes": 170368,
+        "version": "4.3",
+        "catalogDate": "1992",
+        "catalog": "tosec",
+        "description": "Action Cartridge Super IV Pro v4.3 (1992)(GameWorks)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/action-cartridge-super-iv-pro-rom-v4.3.rom"
+      }
+    ],
+    "90429ea1a9d9ec710639f3546536d7fa3f8513c9320dda60c4d962588052155f": [
+      {
+        "sha256": "90429ea1a9d9ec710639f3546536d7fa3f8513c9320dda60c4d962588052155f",
+        "sizeBytes": 65536,
+        "version": "1.0",
+        "catalogDate": "1989",
+        "catalog": "tosec",
+        "description": "Action Replay Mk I v1.0 (1989)(Datel Electronics)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/action-replay-mk-i-v1.00.rom"
+      }
+    ],
+    "7eab96f4ee5f7a0f8ec6c86eda5b42f18ad27032da60d88c2bb0c8a43bb670f2": [
+      {
+        "sha256": "7eab96f4ee5f7a0f8ec6c86eda5b42f18ad27032da60d88c2bb0c8a43bb670f2",
+        "sizeBytes": 65536,
+        "version": "1.5",
+        "catalogDate": "1989",
+        "catalog": "tosec",
+        "description": "Action Replay Mk I v1.5 (1989)(Datel Electronics)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/action-replay-mk-i-v1.50.rom"
+      }
+    ],
+    "ec20b624c2625dbd61be245724570ac64b5d106ed0b97998b0355e1b4dc1188d": [
+      {
+        "sha256": "ec20b624c2625dbd61be245724570ac64b5d106ed0b97998b0355e1b4dc1188d",
+        "sizeBytes": 262144,
+        "version": "2.30",
+        "catalogDate": "1992",
+        "catalog": "tosec",
+        "description": "CDTV Extended-ROM v2.30 (1992)(Commodore)(A570)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/cdtv-a570-extended-rom-v2.30.rom"
+      }
+    ],
+    "894cb875e8c51b9f5d5a2b8f118aaf8fc2f7ca1ec226b53e04c9f92b16c92a87": [
+      {
+        "sha256": "894cb875e8c51b9f5d5a2b8f118aaf8fc2f7ca1ec226b53e04c9f92b16c92a87",
+        "sizeBytes": 65536,
+        "version": "1.5",
+        "catalogDate": "1989",
+        "catalog": "tosec",
+        "description": "Nordic Power v1.5 (1989)(Data & Electronics)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/nordic-power-v1.5.rom"
+      }
+    ],
+    "1bcd54bb5339cdcd360199ea2d08d4abc947dee5b0b3824b9d062a8e77884adf": [
+      {
+        "sha256": "1bcd54bb5339cdcd360199ea2d08d4abc947dee5b0b3824b9d062a8e77884adf",
+        "sizeBytes": 65536,
+        "version": "2.0",
+        "catalogDate": "1990",
+        "catalog": "tosec",
+        "description": "Nordic Power v2.0 (1990)(Data & Electronics)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/nordic-power-v2.0.rom"
+      }
+    ],
+    "46c95c907ef1aafc619f3a4df68b5a327a28335518785b33a3adf99e7711eec8": [
+      {
+        "sha256": "46c95c907ef1aafc619f3a4df68b5a327a28335518785b33a3adf99e7711eec8",
+        "sizeBytes": 65536,
+        "version": "3.0",
+        "catalogDate": "1990",
+        "catalog": "tosec",
+        "description": "Nordic Power v3.0 (1990)(Data & Electronics)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/nordic-power-v3.0.rom"
+      }
+    ],
+    "16f782d63b99012a40746b2afb17d30fb4dbd080581ff5b2f4ed1561c75497b1": [
+      {
+        "sha256": "16f782d63b99012a40746b2afb17d30fb4dbd080581ff5b2f4ed1561c75497b1",
+        "sizeBytes": 131072,
+        "version": "1.2",
+        "catalogDate": "1991",
+        "catalog": "tosec",
+        "description": "X-Power Professional 500 v1.2 (1991)(Design & Engineering)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/x-power-professional-500-v1.2.rom"
+      }
+    ],
+    "591656344633c4515068ed0537545c97f66b226be4c6194facedffb1af1f23e3": [
+      {
+        "sha256": "591656344633c4515068ed0537545c97f66b226be4c6194facedffb1af1f23e3",
+        "sizeBytes": 131072,
+        "version": "1.3",
+        "catalogDate": "1991",
+        "catalog": "tosec",
+        "description": "X-Power Professional 500 v1.3 (1991)(Design & Engineering)",
+        "sourcePath": "bios/Commodore/Amiga/expansion/x-power-professional-500-v1.3.rom"
+      }
+    ],
+    "8c8a0cf04f91b88eaf0c4f1126041987067e2286a8ee590bdbae447a8000c5ee": [
+      {
+        "sha256": "8c8a0cf04f91b88eaf0c4f1126041987067e2286a8ee590bdbae447a8000c5ee",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Kickstart (USA, Europe) (v3.1) (Rev 40.063) (A500, A600, A2000)",
+        "sourcePath": "bios/Commodore/Amiga/kick31.rom"
+      },
+      {
+        "sha256": "8c8a0cf04f91b88eaf0c4f1126041987067e2286a8ee590bdbae447a8000c5ee",
+        "sizeBytes": 524288,
+        "version": "3.1",
+        "catalogDate": "1993-07",
+        "catalog": "tosec",
+        "description": "Kickstart v3.1 r40.063 (1993-07)(Commodore)(A500-A600-A2000)[!]",
+        "sourcePath": "bios/Commodore/Amiga/kick31.rom"
+      }
+    ],
+    "879a7b2dc9735fd628dc0c52e8d97fb30713fa52a6d90856113610c2ea936e14": [
+      {
+        "sha256": "879a7b2dc9735fd628dc0c52e8d97fb30713fa52a6d90856113610c2ea936e14",
+        "sizeBytes": 262144,
+        "version": "1.1",
+        "catalogDate": "1985-11",
+        "catalog": "tosec",
+        "description": "Kickstart v1.1 r31.034 (1985-11)(Commodore)(A1000)(NTSC)[!]",
+        "sourcePath": "bios/Commodore/Amiga/kick31034.A1000"
+      }
+    ],
+    "6a892043597fa2e22e57f3777d3fad46b6662c9206bcb715579971da09f920f2": [
+      {
+        "sha256": "6a892043597fa2e22e57f3777d3fad46b6662c9206bcb715579971da09f920f2",
+        "sizeBytes": 262144,
+        "version": "1.1",
+        "catalogDate": "1986-02",
+        "catalog": "tosec",
+        "description": "Kickstart v1.1 r32.034 (1986-02)(Commodore)(A1000)(PAL)[!]",
+        "sourcePath": "bios/Commodore/Amiga/kick32034.A1000"
+      }
+    ],
+    "293beea59d7de4caab3e07223d66e844ad5268eb06a04f405b523a0a1543d64c": [
+      {
+        "sha256": "293beea59d7de4caab3e07223d66e844ad5268eb06a04f405b523a0a1543d64c",
+        "sizeBytes": 524288,
+        "version": "3.0",
+        "catalogDate": "1992-09",
+        "catalog": "tosec",
+        "description": "Kickstart v3.0 r39.106 (1992-09)(Commodore)(A1200)[!]",
+        "sourcePath": "bios/Commodore/Amiga/kick39106.A1200"
+      }
+    ],
+    "b859d9fb3d868a8328a4a363d44934eb1ee1c73955aa98576c7ffe3feed3d3ff": [
+      {
+        "sha256": "b859d9fb3d868a8328a4a363d44934eb1ee1c73955aa98576c7ffe3feed3d3ff",
+        "sizeBytes": 524288,
+        "version": "3.0",
+        "catalogDate": "1992-09",
+        "catalog": "tosec",
+        "description": "Kickstart v3.0 r39.106 (1992-09)(Commodore)(A4000)[!]",
+        "sourcePath": "bios/Commodore/Amiga/kick39106.A4000"
+      }
+    ],
+    "83c60d47047d7beab8e5b7bf6f67f80daa088b7a6a27de0d7e016f6484042721": [
+      {
+        "sha256": "83c60d47047d7beab8e5b7bf6f67f80daa088b7a6a27de0d7e016f6484042721",
+        "sizeBytes": 8192,
+        "version": null,
+        "catalogDate": "1983",
+        "catalog": "tosec",
+        "description": "Kernal 901227-03 (1983)(Commodore)[!]",
+        "sourcePath": "bios/Commodore/C128/vice/C128/kernal-901227-03.bin"
+      }
+    ],
+    "f585600a2e47d0224459e878184d3f4cce2665bfcce65e61732530c6d89c4269": [
+      {
+        "sha256": "f585600a2e47d0224459e878184d3f4cce2665bfcce65e61732530c6d89c4269",
+        "sizeBytes": 8192,
+        "version": null,
+        "catalogDate": "1982",
+        "catalog": "tosec",
+        "description": "Kernal 901227-01 (1982)(Commodore)",
+        "sourcePath": "bios/Commodore/C128/vice/C64/kernal-901227-01.bin"
+      }
+    ],
+    "675cf19a3e04bf68e41cc7a9010b353e51845ed9069db65496c52b79f1e1385f": [
+      {
+        "sha256": "675cf19a3e04bf68e41cc7a9010b353e51845ed9069db65496c52b79f1e1385f",
+        "sizeBytes": 8192,
+        "version": null,
+        "catalogDate": "1982",
+        "catalog": "tosec",
+        "description": "Kernal 901227-02 (1982)(Commodore)",
+        "sourcePath": "bios/Commodore/C128/vice/C64/kernal-901227-02.bin"
+      }
+    ],
+    "d1d45afb46fd4e2b48d93ca367b889d75654a3b7acf73044e51f6d880c09369e": [
+      {
+        "sha256": "d1d45afb46fd4e2b48d93ca367b889d75654a3b7acf73044e51f6d880c09369e",
+        "sizeBytes": 16384,
+        "version": null,
+        "catalogDate": "1987",
+        "catalog": "tosec",
+        "description": "1541-II 355640-01 (1987)(Commodore)[!]",
+        "sourcePath": "bios/Commodore/C128/vice/DRIVES/dos1541-325302-01+901229-05.bin"
+      }
+    ],
+    "326c289c38753323d7e8167897447cf61ef35189d82eb8d75210ece949adda7c": [
+      {
+        "sha256": "326c289c38753323d7e8167897447cf61ef35189d82eb8d75210ece949adda7c",
+        "sizeBytes": 16384,
+        "version": null,
+        "catalogDate": "1987",
+        "catalog": "tosec",
+        "description": "1541-II 251968-03 (1987)(Commodore)[!]",
+        "sourcePath": "bios/Commodore/C128/vice/DRIVES/dos1541ii-251968-03.bin"
+      }
+    ],
+    "948e042a17578446124f8982857e9a77d9de86fd5f8d939ba5785e62faef6870": [
+      {
+        "sha256": "948e042a17578446124f8982857e9a77d9de86fd5f8d939ba5785e62faef6870",
+        "sizeBytes": 32768,
+        "version": null,
+        "catalogDate": "1985",
+        "catalog": "tosec",
+        "description": "1570 315090-01 (1985)(Commodore)[!]",
+        "sourcePath": "bios/Commodore/C128/vice/DRIVES/dos1570-315090-01.bin"
+      }
+    ],
+    "1fd73459b54a72a737609a879c283645acc37835de2c121633153db9fac81d45": [
+      {
+        "sha256": "1fd73459b54a72a737609a879c283645acc37835de2c121633153db9fac81d45",
+        "sizeBytes": 32768,
+        "version": null,
+        "catalogDate": "1985",
+        "catalog": "tosec",
+        "description": "1571 310654-05 (1985)(Commodore)[!]",
+        "sourcePath": "bios/Commodore/C128/vice/DRIVES/dos1571-310654-05.bin"
+      }
+    ],
+    "8f689277f36be357f5f105e6e606c35c42e73c581cdeec14b58f31850dfbcfcb": [
+      {
+        "sha256": "8f689277f36be357f5f105e6e606c35c42e73c581cdeec14b58f31850dfbcfcb",
+        "sizeBytes": 32768,
+        "version": null,
+        "catalogDate": "1987",
+        "catalog": "tosec",
+        "description": "1581 318045-02 (1987)(Commodore)[!]",
+        "sourcePath": "bios/Commodore/C128/vice/DRIVES/dos1581-318045-02.bin"
+      }
+    ],
+    "3b33130d959337be63182c4eae217797774b52322f8eb9e35ab20747412ed417": [
+      {
+        "sha256": "3b33130d959337be63182c4eae217797774b52322f8eb9e35ab20747412ed417",
+        "sizeBytes": 32768,
+        "version": "1.0",
+        "catalogDate": "1983",
+        "catalog": "tosec",
+        "description": "MSX System v1.0 + MSX BASIC (1983)(Microsoft)(US)[MSX.ROM]",
+        "sourcePath": "bios/Microsoft/MSX/CLK/msx-american.rom"
+      }
+    ],
+    "413a2b601a94b3792e054be2439cc77a1819cceadbfa9542f88d51c7480f2ef0": [
+      {
+        "sha256": "413a2b601a94b3792e054be2439cc77a1819cceadbfa9542f88d51c7480f2ef0",
+        "sizeBytes": 32768,
+        "version": "1.0",
+        "catalogDate": "1983",
+        "catalog": "tosec",
+        "description": "MSX System v1.0 + MSX BASIC Japanese (1983)(Microsoft)(US)[JAPMSX1.ROM]",
+        "sourcePath": "bios/Microsoft/MSX/CLK/msx-japanese.rom"
+      }
+    ],
+    "999564a371dd2fdf7fbe8d853e82a68d557c27b7d87417639b2fa17704b83f78": [
+      {
+        "sha256": "999564a371dd2fdf7fbe8d853e82a68d557c27b7d87417639b2fa17704b83f78",
+        "sizeBytes": 32768,
+        "version": "1.0",
+        "catalogDate": "1983",
+        "catalog": "tosec",
+        "description": "MSX System v1.0 + MSX BASIC (1983)(Microsoft)(US)[a][MSX.ROM]",
+        "sourcePath": "bios/Microsoft/MSX/MSX.ROM"
+      }
+    ],
+    "4bc4ae85ca5f28246cd3e7b7e017d298ddd375603657f84ef2c7954bc2d9b919": [
+      {
+        "sha256": "4bc4ae85ca5f28246cd3e7b7e017d298ddd375603657f84ef2c7954bc2d9b919",
+        "sizeBytes": 32768,
+        "version": "2.1",
+        "catalogDate": "1986",
+        "catalog": "tosec",
+        "description": "MSX System v2.1 + MSX BASIC (1986)(Microsoft)(US)[a][MSX2.ROM]",
+        "sourcePath": "bios/Microsoft/MSX/MSX2.ROM"
+      }
+    ],
+    "6c6f421a10c428d960b7ecc990f99af1c638147f747bddca7b0bf0e2ab738300": [
+      {
+        "sha256": "6c6f421a10c428d960b7ecc990f99af1c638147f747bddca7b0bf0e2ab738300",
+        "sizeBytes": 16384,
+        "version": "2.0",
+        "catalogDate": null,
+        "catalog": "tosec",
+        "description": "MSX2 System Extension v2.0 (19xx)(-)[MSX2EXT.ROM]",
+        "sourcePath": "bios/Microsoft/MSX/MSX2EXT.ROM"
+      }
+    ],
+    "e11527b3b96ce112a037138988ca72fd117a6b0779c2480d9e03eaebece3d9ce": [
+      {
+        "sha256": "e11527b3b96ce112a037138988ca72fd117a6b0779c2480d9e03eaebece3d9ce",
+        "sizeBytes": 262144,
+        "version": "3.0",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Super CD-ROM System (Japan) (En) (v3.0)",
+        "sourcePath": "bios/NEC/PC Engine/syscard3.pce"
+      }
+    ],
+    "4b44ccf5d84cc83daa2e6a2bee00fdafa14eb58bdf5859e96d8861a891675417": [
+      {
+        "sha256": "4b44ccf5d84cc83daa2e6a2bee00fdafa14eb58bdf5859e96d8861a891675417",
+        "sizeBytes": 1048576,
+        "version": "1.00",
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "NEC PC-FX BIOS v1.00 (1994)(NEC)(JP)",
+        "sourcePath": "bios/NEC/PC-FX/PCFX_bios.bin"
+      }
+    ],
+    "285b247298aa42b411ad67555e9f591b851c25d26c69ffdf6906786b8c99df18": [
+      {
+        "sha256": "285b247298aa42b411ad67555e9f591b851c25d26c69ffdf6906786b8c99df18",
+        "sizeBytes": 1048576,
+        "version": "1.01",
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "NEC PC-FX BIOS v1.01 (1994)(NEC)(JP)",
+        "sourcePath": "bios/NEC/PC-FX/pcfxv101.bin"
+      }
+    ],
+    "cf053eccb4ccafff9e67339d4e78e98dce7d1ed59be819d2a1ba2232c6fce1c7": [
+      {
+        "sha256": "cf053eccb4ccafff9e67339d4e78e98dce7d1ed59be819d2a1ba2232c6fce1c7",
+        "sizeBytes": 256,
+        "version": null,
+        "catalogDate": "1989",
+        "catalog": "tosec",
+        "description": "Nintendo Game Boy BIOS (1989)(Nintendo)",
+        "sourcePath": "bios/Nintendo/Game Boy/GB_dmg.bin"
+      }
+    ],
+    "a8cb5f4f1f16f2573ed2ecd8daedb9c5d1dd2c30a481f9b179b5d725d95eafe2": [
+      {
+        "sha256": "a8cb5f4f1f16f2573ed2ecd8daedb9c5d1dd2c30a481f9b179b5d725d95eafe2",
+        "sizeBytes": 256,
+        "version": null,
+        "catalogDate": "1996-06-21",
+        "catalog": "tosec",
+        "description": "Nintendo Game Boy Pocket Boot ROM (1996-06-21)(Nintendo)",
+        "sourcePath": "bios/Nintendo/Game Boy/GB_mgb.bin"
+      }
+    ],
+    "b4f2e416a35eef52cba161b159c7c8523a92594facb924b3ede0d722867c50c7": [
+      {
+        "sha256": "b4f2e416a35eef52cba161b159c7c8523a92594facb924b3ede0d722867c50c7",
+        "sizeBytes": 2304,
+        "version": null,
+        "catalogDate": "1998",
+        "catalog": "tosec",
+        "description": "Nintendo Game Boy Color BIOS (1998)(Nintendo)",
+        "sourcePath": "bios/Nintendo/Game Boy Color/GBC_cgb.bin"
+      }
+    ],
+    "c56299bedd56debdbf36442238636bf5887a65c5173b33995682052353804da9": [
+      {
+        "sha256": "c56299bedd56debdbf36442238636bf5887a65c5173b33995682052353804da9",
+        "sizeBytes": 2304,
+        "version": null,
+        "catalogDate": "2007",
+        "catalog": "tosec",
+        "description": "Nintendo Game Boy Color BIOS (2007)(Nintendo)(beta)[Virtual Console]",
+        "sourcePath": "bios/Nintendo/Game Boy Color/GBC_cgbE.bin"
+      }
+    ],
+    "806400ec0df94b0755de6c5b8249d6b6a9866124c5ddbdac198bde22499bfb8b": [
+      {
+        "sha256": "806400ec0df94b0755de6c5b8249d6b6a9866124c5ddbdac198bde22499bfb8b",
+        "sizeBytes": 4194304,
+        "version": "1.2",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Nintendo 64DD IPL (Japan) (v1.2)",
+        "sourcePath": "bios/Nintendo/Nintendo 64DD/64DD_IPL.bin"
+      },
+      {
+        "sha256": "806400ec0df94b0755de6c5b8249d6b6a9866124c5ddbdac198bde22499bfb8b",
+        "sizeBytes": 4194304,
+        "version": null,
+        "catalogDate": "1999",
+        "catalog": "tosec",
+        "description": "Nintendo 64DD IPL (1999)(Nintendo)(JP)",
+        "sourcePath": "bios/Nintendo/Nintendo 64DD/64DD_IPL.bin"
+      }
+    ],
+    "0c672d86ead61a97f49a583b88b7c1905da120645cd44f0c9f2baf4f4631e0b1": [
+      {
+        "sha256": "0c672d86ead61a97f49a583b88b7c1905da120645cd44f0c9f2baf4f4631e0b1",
+        "sizeBytes": 32768,
+        "version": "2.0",
+        "catalogDate": "1985",
+        "catalog": "tosec",
+        "description": "MSX System v2.0 + MSX BASIC Japanese (1985)(Microsoft)(US)[MSX2.ROM]",
+        "sourcePath": "bios/Other/msx-emu/Machines/Shared Roms/MSX2J.rom"
+      }
+    ],
+    "0293555b21c4fac516d25199df7809b26beeae150e1d4504a050db32264a6ad7": [
+      {
+        "sha256": "0293555b21c4fac516d25199df7809b26beeae150e1d4504a050db32264a6ad7",
+        "sizeBytes": 65536,
+        "version": null,
+        "catalogDate": "1998",
+        "catalog": "tosec",
+        "description": "SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja)",
+        "sourcePath": "bios/SNK/Neo Geo Pocket/SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin"
+      }
+    ],
+    "8fb845a2f71514cec20728e2f0fecfade69444f8d50898b92c2259f1ba63e10d": [
+      {
+        "sha256": "8fb845a2f71514cec20728e2f0fecfade69444f8d50898b92c2259f1ba63e10d",
+        "sizeBytes": 65536,
+        "version": null,
+        "catalogDate": "1999",
+        "catalog": "tosec",
+        "description": "SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja)",
+        "sourcePath": "bios/SNK/Neo Geo Pocket/SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin"
+      }
+    ],
+    "a2d6b6e1544467e27d404634de6e6b0a54ed4b3babb6b71739a260e1be04ebfc": [
+      {
+        "sha256": "a2d6b6e1544467e27d404634de6e6b0a54ed4b3babb6b71739a260e1be04ebfc",
+        "sizeBytes": 256,
+        "version": null,
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "Sega 32X Motorola 68000 ROM (1994)(Sega)",
+        "sourcePath": "bios/Sega/32X/32X_G_BIOS.BIN"
+      }
+    ],
+    "4c6128229bd24dae5f11d3f569ca592665f141bef26cef937e2ce4d9b548cc3b": [
+      {
+        "sha256": "4c6128229bd24dae5f11d3f569ca592665f141bef26cef937e2ce4d9b548cc3b",
+        "sizeBytes": 2048,
+        "version": null,
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "Sega 32X Master Hitachi SH-2 ROM (1994)(Sega)",
+        "sourcePath": "bios/Sega/32X/32X_M_BIOS.BIN"
+      }
+    ],
+    "7bde4245ce00c51a23a1ce73a881752e7b14dc12416e175352a3807338e04745": [
+      {
+        "sha256": "7bde4245ce00c51a23a1ce73a881752e7b14dc12416e175352a3807338e04745",
+        "sizeBytes": 1024,
+        "version": null,
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "Sega 32X Slave Hitachi SH-2 ROM (1994)(Sega)",
+        "sourcePath": "bios/Sega/32X/32X_S_BIOS.BIN"
+      }
+    ],
+    "88d6a666495ad14ab5988d8cb730533cfc94ec2cfd53a7eeda14642ab0d4abf9": [
+      {
+        "sha256": "88d6a666495ad14ab5988d8cb730533cfc94ec2cfd53a7eeda14642ab0d4abf9",
+        "sizeBytes": 2097152,
+        "version": "1.01d",
+        "catalogDate": "1999",
+        "catalog": "tosec",
+        "description": "Sega Dreamcast BIOS v1.01d (1999)(Sega)(EU-JP-US)(M6)[MPR-21931, MPR-21933]",
+        "sourcePath": "bios/Sega/Dreamcast/dc_bios.bin"
+      }
+    ],
+    "8c8a21335038285cfa03dc076100c1f0bfadf3e4ff70796f11f3dfaaab60eee2": [
+      {
+        "sha256": "8c8a21335038285cfa03dc076100c1f0bfadf3e4ff70796f11f3dfaaab60eee2",
+        "sizeBytes": 1024,
+        "version": null,
+        "catalogDate": "1993",
+        "catalog": "tosec",
+        "description": "Sega Game Gear BIOS (1993)(Sega)",
+        "sourcePath": "bios/Sega/Game Gear/GG_majesco.gg"
+      }
+    ],
+    "67846e26764bd862f19179294347f7353a4166b62ac4198a5ec32933b7da486e": [
+      {
+        "sha256": "67846e26764bd862f19179294347f7353a4166b62ac4198a5ec32933b7da486e",
+        "sizeBytes": 8192,
+        "version": "2.1",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Sega Master System (Japan) (v2.1)",
+        "sourcePath": "bios/Sega/Master System/MasterSystem/japanese-bios.sms"
+      },
+      {
+        "sha256": "67846e26764bd862f19179294347f7353a4166b62ac4198a5ec32933b7da486e",
+        "sizeBytes": 8192,
+        "version": "2.1",
+        "catalogDate": "1987",
+        "catalog": "tosec",
+        "description": "Sega Master System BIOS v2.1 (1987)(Sega)(JP-KR)",
+        "sourcePath": "bios/Sega/Master System/MasterSystem/japanese-bios.sms"
+      }
+    ],
+    "57abf3c00c82a8e042ebeb2bfe412adac9ba005e9009845236390de3ee645248": [
+      {
+        "sha256": "57abf3c00c82a8e042ebeb2bfe412adac9ba005e9009845236390de3ee645248",
+        "sizeBytes": 131072,
+        "version": null,
+        "catalogDate": "1986",
+        "catalog": "tosec",
+        "description": "Samsung Gam-Boy II BIOS (1986)(Samsung - Sega)(KR)",
+        "sourcePath": "bios/Sega/Master System/SMS_kr.sms"
+      }
+    ],
+    "2a4371fadb9da65037ccd622adb77fc4c6e9a993ed2034e0e08bc320b4e9b41f": [
+      {
+        "sha256": "2a4371fadb9da65037ccd622adb77fc4c6e9a993ed2034e0e08bc320b4e9b41f",
+        "sizeBytes": 8192,
+        "version": null,
+        "catalogDate": "1986",
+        "catalog": "tosec",
+        "description": "Sega Master System BIOS vm404 (1986)(Sega)(US)(beta)",
+        "sourcePath": "bios/Sega/Master System/SMS_m404.sms"
+      }
+    ],
+    "cb01de3464797a77b52e82f5f9b05398540df8c1151d31128d49584028589062": [
+      {
+        "sha256": "cb01de3464797a77b52e82f5f9b05398540df8c1151d31128d49584028589062",
+        "sizeBytes": 8192,
+        "version": "1.0",
+        "catalogDate": "1986",
+        "catalog": "tosec",
+        "description": "Sega Master System BIOS v1.0 (1986)(Sega)(US)(beta)",
+        "sourcePath": "bios/Sega/Master System/SMS_us_1.0b.sms"
+      }
+    ],
+    "477617917a12a30f9f43844909dc2de6e6a617430f5c9a36306c86414a670d50": [
+      {
+        "sha256": "477617917a12a30f9f43844909dc2de6e6a617430f5c9a36306c86414a670d50",
+        "sizeBytes": 8192,
+        "version": "1.3",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Sega Master System (USA, Europe) (v1.3)",
+        "sourcePath": "bios/Sega/Master System/SMS_us_1.3.sms"
+      },
+      {
+        "sha256": "477617917a12a30f9f43844909dc2de6e6a617430f5c9a36306c86414a670d50",
+        "sizeBytes": 8192,
+        "version": "1.3",
+        "catalogDate": "1986",
+        "catalog": "tosec",
+        "description": "Sega Master System BIOS v1.3 (1986)(Sega)(EU-US)(en)",
+        "sourcePath": "bios/Sega/Master System/SMS_us_1.3.sms"
+      }
+    ],
+    "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f": [
+      {
+        "sha256": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+        "sizeBytes": 524288,
+        "version": "1.01a",
+        "catalogDate": "1995",
+        "catalog": "tosec",
+        "description": "Sega Saturn BIOS v1.01a (1995)(Sega)(EU)(M6)",
+        "sourcePath": "bios/Sega/Saturn/SAT_1.00-(U+E).bin"
+      }
+    ],
+    "dcfef4b99605f872b6c3b6d05c045385cdea3d1b702906a0ed930df7bcb7deac": [
+      {
+        "sha256": "dcfef4b99605f872b6c3b6d05c045385cdea3d1b702906a0ed930df7bcb7deac",
+        "sizeBytes": 524288,
+        "version": "1.01",
+        "catalogDate": "1995",
+        "catalog": "tosec",
+        "description": "Sega Saturn BIOS v1.01 (1995)(Sega)(JP)(M6)",
+        "sourcePath": "bios/Sega/Saturn/SAT_1.01-(J).bin"
+      }
+    ],
+    "feb733e0a1578eb8a6ff9c7f32b0b7319336bcf98f461a5f608e73159f672f4e": [
+      {
+        "sha256": "feb733e0a1578eb8a6ff9c7f32b0b7319336bcf98f461a5f608e73159f672f4e",
+        "sizeBytes": 524288,
+        "version": "1.01",
+        "catalogDate": "1995",
+        "catalog": "tosec",
+        "description": "Hitachi Hi-Saturn BIOS v1.01 (1995)(Hitachi - Sega)(JP)(M6)",
+        "sourcePath": "bios/Sega/Saturn/hisaturn.bin"
+      }
+    ],
+    "1d964171c979f87ca120d77fdb0d98063bb75bfa219bb180aeb650c528ce054e": [
+      {
+        "sha256": "1d964171c979f87ca120d77fdb0d98063bb75bfa219bb180aeb650c528ce054e",
+        "sizeBytes": 524288,
+        "version": "1.02",
+        "catalogDate": "1995",
+        "catalog": "tosec",
+        "description": "Hitachi Hi-Saturn BIOS v1.02 (1995)(Hitachi - Sega)(JP)(M6)",
+        "sourcePath": "bios/Sega/Saturn/mpr-18100.bin"
+      }
+    ],
+    "cc1e1b7f88f1c6e6fc35994bae2c2292e06fdae258c79eb26a1f1391e72914a8": [
+      {
+        "sha256": "cc1e1b7f88f1c6e6fc35994bae2c2292e06fdae258c79eb26a1f1391e72914a8",
+        "sizeBytes": 524288,
+        "version": "1.003",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] Sega Saturn (Japan) (v1.003) (Dev)",
+        "sourcePath": "bios/Sega/Saturn/sega1003.bin"
+      },
+      {
+        "sha256": "cc1e1b7f88f1c6e6fc35994bae2c2292e06fdae258c79eb26a1f1391e72914a8",
+        "sizeBytes": 524288,
+        "version": "1.003",
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "Sega Saturn BIOS v1.003 (1994)(Sega)(JP)(M6)",
+        "sourcePath": "bios/Sega/Saturn/sega1003.bin"
+      }
+    ],
+    "ae4058627bb5db9be6d8d83c6be95a4aa981acc8a89042e517e73317886c8bc2": [
+      {
+        "sha256": "ae4058627bb5db9be6d8d83c6be95a4aa981acc8a89042e517e73317886c8bc2",
+        "sizeBytes": 524288,
+        "version": "1.00",
+        "catalogDate": "1994",
+        "catalog": "tosec",
+        "description": "Sega Saturn BIOS v1.00 (1994)(Sega)(JP)(M6)",
+        "sourcePath": "bios/Sega/Saturn/sega_100.bin"
+      }
+    ],
+    "87293093fad802fcff31fcab427a16caff1acbc5184899b8383b360fd58efb73": [
+      {
+        "sha256": "87293093fad802fcff31fcab427a16caff1acbc5184899b8383b360fd58efb73",
+        "sizeBytes": 524288,
+        "version": "1.00a",
+        "catalogDate": "1995",
+        "catalog": "tosec",
+        "description": "Sega Saturn BIOS v1.00a (1995)(Sega)(US)(M6)",
+        "sourcePath": "bios/Sega/Saturn/sega_100a.bin"
+      }
+    ],
+    "53b303bb5965e4c6aa4310b389e761401f45d71f1459f3a46cf50b588aceddd5": [
+      {
+        "sha256": "53b303bb5965e4c6aa4310b389e761401f45d71f1459f3a46cf50b588aceddd5",
+        "sizeBytes": 524288,
+        "version": "1.01",
+        "catalogDate": "1995",
+        "catalog": "tosec",
+        "description": "Victor V-Saturn BIOS v1.01 (1995)(JVC - Sega)(JP)(M6)",
+        "sourcePath": "bios/Sega/Saturn/vsaturn.bin"
+      }
+    ],
+    "8ead1d0f4ebb9c59a7fa118596f819e191c310442a00c56ab5ec5e9e7a189677": [
+      {
+        "sha256": "8ead1d0f4ebb9c59a7fa118596f819e191c310442a00c56ab5ec5e9e7a189677",
+        "sizeBytes": 131072,
+        "version": null,
+        "catalogDate": "1987",
+        "catalog": "tosec",
+        "description": "Sharp X68000 Boot ROM (1987)(Sharp)",
+        "sourcePath": "bios/Sharp/X68000/iplrom.dat"
+      }
+    ],
+    "1a029b414f474dfa80dfa4272338e1dd23b7d08615be9db127a2404e2b5e5acf": [
+      {
+        "sha256": "1a029b414f474dfa80dfa4272338e1dd23b7d08615be9db127a2404e2b5e5acf",
+        "sizeBytes": 16384,
+        "version": "6.04",
+        "catalogDate": "1987",
+        "catalog": "tosec",
+        "description": "Beta 128 Disk Interface v6.04 (1987)(Technology Research)",
+        "sourcePath": "bios/Sinclair/ZX Spectrum/ZX_trdos.rom"
+      }
+    ],
+    "8e0383171e67b33e60d5df6394c58843f3b11c7a0b97f3bfcc4319ac2d1f9d18": [
+      {
+        "sha256": "8e0383171e67b33e60d5df6394c58843f3b11c7a0b97f3bfcc4319ac2d1f9d18",
+        "sizeBytes": 524288,
+        "version": "2.2",
+        "catalogDate": "1995-12-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1200, DTL-H3000 & SCPH-5000 BIOS v2.2 (1995-12-04)(Sony)(JP)[b]",
+        "sourcePath": "bios/Sony/PlayStation/.variants/scph5000.bin.eb201d2d"
+      }
+    ],
+    "9e1f8fb4fa356a5ac29d7c7209626dcc1b3038c0e5a85b0e99d1db96926647ca": [
+      {
+        "sha256": "9e1f8fb4fa356a5ac29d7c7209626dcc1b3038c0e5a85b0e99d1db96926647ca",
+        "sizeBytes": 524288,
+        "version": "3.0",
+        "catalogDate": "1997-01-06",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-5502 & SCPH-5552 BIOS v3.0 (1997-01-06)(Sony)[b]",
+        "sourcePath": "bios/Sony/PlayStation/.variants/scph5502.bin.e56ec1b0"
+      }
+    ],
+    "4018749b3698b8694387beebcbabfb48470513066840f9441459ee4c9f0f39bc": [
+      {
+        "sha256": "4018749b3698b8694387beebcbabfb48470513066840f9441459ee4c9f0f39bc",
+        "sizeBytes": 524288,
+        "version": "2.2",
+        "catalogDate": "1996-03-06",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1100 BIOS v2.2 (1996-03-06)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/dtlh1100.bin"
+      }
+    ],
+    "ab05d7bed4980fe1ddde6828b10b4968ab63d3f75dee3ef1deda16391ec29fb5": [
+      {
+        "sha256": "ab05d7bed4980fe1ddde6828b10b4968ab63d3f75dee3ef1deda16391ec29fb5",
+        "sizeBytes": 524288,
+        "version": "5.0",
+        "catalogDate": "2003-06-23",
+        "catalog": "tosec",
+        "description": "Sony PlayStation BIOS v5.0 (2003-06-23)(Sony)[PlayStation Bios found in PS3]",
+        "sourcePath": "bios/Sony/PlayStation/ps1_rom.bin"
+      }
+    ],
+    "51019af1a7928c90470bb9cbc724a5679873af85dc897c07ec27d4e8c0478b03": [
+      {
+        "sha256": "51019af1a7928c90470bb9cbc724a5679873af85dc897c07ec27d4e8c0478b03",
+        "sizeBytes": 524288,
+        "version": "5.0",
+        "catalogDate": "2000-10-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation BIOS v5.0 (2000-10-27)(Sony)(JP)[PlayStation Bios found in PS2]",
+        "sourcePath": "bios/Sony/PlayStation/ps2-50j.bin"
+      }
+    ],
+    "a42c16a9be754f8f665c56611bd3a83eabb231c818b8de64744d0ea1a1d0e74d": [
+      {
+        "sha256": "a42c16a9be754f8f665c56611bd3a83eabb231c818b8de64744d0ea1a1d0e74d",
+        "sizeBytes": 524288,
+        "version": "5.0",
+        "catalogDate": "2000-09-02",
+        "catalog": "tosec",
+        "description": "Sony PlayStation BIOS v5.0 (2000-09-02)(Sony)(EU)[PlayStation Bios found in PS2]",
+        "sourcePath": "bios/Sony/PlayStation/ps2_scph30003.bin"
+      }
+    ],
+    "cbe758e1c8ece593c8e14ce1e8b3436428a01c608032a02613b3a4b442b4d712": [
+      {
+        "sha256": "cbe758e1c8ece593c8e14ce1e8b3436428a01c608032a02613b3a4b442b4d712",
+        "sizeBytes": 524288,
+        "version": "4.5",
+        "catalogDate": "2000-05-25",
+        "catalog": "tosec",
+        "description": "Sony PSone SCPH-102 BIOS v4.5 (2000-05-25)(Sony)[h][PlayStation Bios found in PSP firmware 6.6]",
+        "sourcePath": "bios/Sony/PlayStation/psxonpsp660.bin"
+      }
+    ],
+    "b29b4b5fcddef369bd6640acacda0865e0366fcf7ea54e40b2f1a8178004f89a": [
+      {
+        "sha256": "b29b4b5fcddef369bd6640acacda0865e0366fcf7ea54e40b2f1a8178004f89a",
+        "sizeBytes": 524288,
+        "version": "4.3",
+        "catalogDate": "2000-03-11",
+        "catalog": "tosec",
+        "description": "Sony PSone SCPH-100 BIOS v4.3 (2000-03-11)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/scph100.bin"
+      }
+    ],
+    "cfc1fc38eb442f6f80781452119e931bcae28100c1c97e7e6c5f2725bbb0f8bb": [
+      {
+        "sha256": "cfc1fc38eb442f6f80781452119e931bcae28100c1c97e7e6c5f2725bbb0f8bb",
+        "sizeBytes": 524288,
+        "version": "1.0",
+        "catalogDate": "1994-09-22",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1000 & SCPH-1000 BIOS v1.0 (1994-09-22)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/scph1000.bin"
+      }
+    ],
+    "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3": [
+      {
+        "sha256": "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3",
+        "sizeBytes": 524288,
+        "version": "2.2",
+        "catalogDate": "1995-12-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1201, DTL-H3001 & SCPH-1001 BIOS v2.2 (1995-12-04)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation/scph1001.bin"
+      }
+    ],
+    "42e4124be7623e2e28b1db0d8d426539646faee49d74b71166d8ba5bd7c472ed": [
+      {
+        "sha256": "42e4124be7623e2e28b1db0d8d426539646faee49d74b71166d8ba5bd7c472ed",
+        "sizeBytes": 524288,
+        "version": "2.0",
+        "catalogDate": "1995-05-07",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1001 BIOS v2.0 (1995-05-07)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation/scph1001_v20.bin"
+      }
+    ],
+    "6ad5521d105a6b86741f1af8da2e6ea1c732d34459940618c70305a105e8ec10": [
+      {
+        "sha256": "6ad5521d105a6b86741f1af8da2e6ea1c732d34459940618c70305a105e8ec10",
+        "sizeBytes": 524288,
+        "version": "2.1",
+        "catalogDate": "1995-07-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1101 BIOS v2.1 (1995-07-17)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation/scph1001_v21.bin"
+      }
+    ],
+    "0af2be3468d30b6018b3c3b0d98b8b64347e255e16d874d55f0363648973dbf0": [
+      {
+        "sha256": "0af2be3468d30b6018b3c3b0d98b8b64347e255e16d874d55f0363648973dbf0",
+        "sizeBytes": 524288,
+        "version": "2.0",
+        "catalogDate": "1995-05-10",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1002 & SCPH-1002 BIOS v2.0 (1995-05-10)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph1002.bin"
+      }
+    ],
+    "1efb0cfc5db8a8751a884c5312e9c6265ca1bc580dc0c2663eb2dea3bde9fcf7": [
+      {
+        "sha256": "1efb0cfc5db8a8751a884c5312e9c6265ca1bc580dc0c2663eb2dea3bde9fcf7",
+        "sizeBytes": 524288,
+        "version": "2.1",
+        "catalogDate": "1995-07-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1102 & SCPH-1002 BIOS v2.1 (1995-07-17)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph1002b.bin"
+      }
+    ],
+    "3d06d2c469313c2a2128d24fe2e0c71ff99bc2032be89a829a62337187f500b7": [
+      {
+        "sha256": "3d06d2c469313c2a2128d24fe2e0c71ff99bc2032be89a829a62337187f500b7",
+        "sizeBytes": 524288,
+        "version": "2.2",
+        "catalogDate": "1995-12-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1202, DTL-H3002 & SCPH-1002 BIOS v2.2 (1995-12-04)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph1002c.bin"
+      }
+    ],
+    "aca9cbfa974b933646baad6556a867eca9b81ce65d8af343a7843f7775b9ffc8": [
+      {
+        "sha256": "aca9cbfa974b933646baad6556a867eca9b81ce65d8af343a7843f7775b9ffc8",
+        "sizeBytes": 524288,
+        "version": "4.5",
+        "catalogDate": "2000-05-25",
+        "catalog": "tosec",
+        "description": "Sony PSone SCPH-101 BIOS v4.5 (2000-05-25)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation/scph101.bin"
+      }
+    ],
+    "8434528690df0d444dfe4e931eb5501be53df70497e63f4c9a21184631cdbb87": [
+      {
+        "sha256": "8434528690df0d444dfe4e931eb5501be53df70497e63f4c9a21184631cdbb87",
+        "sizeBytes": 524288,
+        "version": "4.4",
+        "catalogDate": "2000-03-24",
+        "catalog": "tosec",
+        "description": "Sony PSone SCPH-102 BIOS v4.4 (2000-03-24)(Sony)[a]",
+        "sourcePath": "bios/Sony/PlayStation/scph101_v44.bin"
+      }
+    ],
+    "5c0166da24e27deaa82246de8ff0108267fe4bb59f6df0fdec50e05e62448ca4": [
+      {
+        "sha256": "5c0166da24e27deaa82246de8ff0108267fe4bb59f6df0fdec50e05e62448ca4",
+        "sizeBytes": 524288,
+        "version": "4.4",
+        "catalogDate": "2000-03-24",
+        "catalog": "tosec",
+        "description": "Sony PSone SCPH-102 BIOS v4.4 (2000-03-24)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph102.bin"
+      }
+    ],
+    "42244b0c650821519751b7e77ad1d3222a0125e75586df2b4e84ba693b9809dc": [
+      {
+        "sha256": "42244b0c650821519751b7e77ad1d3222a0125e75586df2b4e84ba693b9809dc",
+        "sizeBytes": 524288,
+        "version": "4.5",
+        "catalogDate": "2000-05-25",
+        "catalog": "tosec",
+        "description": "Sony PSone SCPH-102 BIOS v4.5 (2000-05-25)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph102B.bin"
+      }
+    ],
+    "5eb3aee495937558312b83b54323d76a4a015190decd4051214f1b6df06ac34b": [
+      {
+        "sha256": "5eb3aee495937558312b83b54323d76a4a015190decd4051214f1b6df06ac34b",
+        "sizeBytes": 524288,
+        "version": "1.1",
+        "catalogDate": "1995-01-22",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1000H & SCPH-3000 BIOS v1.1 (1995-01-22)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/scph3000.bin"
+      }
+    ],
+    "6f71ca1e716da761dc53187bd39e00c213f566e55090708fd3e2b4b425c8c989": [
+      {
+        "sha256": "6f71ca1e716da761dc53187bd39e00c213f566e55090708fd3e2b4b425c8c989",
+        "sizeBytes": 524288,
+        "version": "2.1",
+        "catalogDate": "1995-07-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-3500 BIOS v2.1 (1995-07-17)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/scph3500.bin"
+      }
+    ],
+    "0c8359870cbac0ea091f1c87f188cd332dcc709753b91cafd9fd44a4a6188197": [
+      {
+        "sha256": "0c8359870cbac0ea091f1c87f188cd332dcc709753b91cafd9fd44a4a6188197",
+        "sizeBytes": 524288,
+        "version": "2.2",
+        "catalogDate": "1995-12-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1200, DTL-H3000 & SCPH-5000 BIOS v2.2 (1995-12-04)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/scph5000.bin"
+      }
+    ],
+    "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb": [
+      {
+        "sha256": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb",
+        "sizeBytes": 524288,
+        "version": "3.0",
+        "catalogDate": "1996-09-09",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-5500 BIOS v3.0 (1996-09-09)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/scph5500.bin"
+      }
+    ],
+    "11052b6499e466bbf0a709b1f9cb6834a9418e66680387912451e971cf8a1fef": [
+      {
+        "sha256": "11052b6499e466bbf0a709b1f9cb6834a9418e66680387912451e971cf8a1fef",
+        "sizeBytes": 524288,
+        "version": "3.0",
+        "catalogDate": "1996-11-18",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-5501, SCPH-5503 & SCPH-7003 BIOS v3.0 (1996-11-18)(Sony)(AS-US)",
+        "sourcePath": "bios/Sony/PlayStation/scph5501.bin"
+      }
+    ],
+    "1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09": [
+      {
+        "sha256": "1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09",
+        "sizeBytes": 524288,
+        "version": "3.0",
+        "catalogDate": "1997-01-06",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-5502 & SCPH-5552 BIOS v3.0 (1997-01-06)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph5502.bin"
+      }
+    ],
+    "6ac8348c8dcd1e34882d5df2f4ba453e4de69847a88bb845ddda3915fa042df0": [
+      {
+        "sha256": "6ac8348c8dcd1e34882d5df2f4ba453e4de69847a88bb845ddda3915fa042df0",
+        "sizeBytes": 1048576,
+        "version": "2.2",
+        "catalogDate": "1995-12-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation DTL-H1202, DTL-H3002 & SCPH-1002 BIOS v2.2 (1995-12-04)(Sony)[o][b]",
+        "sourcePath": "bios/Sony/PlayStation/scph5903.bin"
+      }
+    ],
+    "e900504d1755f021f861b82c8258c5e6658c7b592f800cccd91f5d32ea380d28": [
+      {
+        "sha256": "e900504d1755f021f861b82c8258c5e6658c7b592f800cccd91f5d32ea380d28",
+        "sizeBytes": 524288,
+        "version": "4.0",
+        "catalogDate": "1997-08-18",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-7000, SCPH-7500 & SCPH-9000 BIOS v4.0 (1997-08-18)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation/scph7000.bin"
+      }
+    ],
+    "b3aa63cf30c81e0a40641740f4a43e25fda0b21b792fa9aaef60ce1675761479": [
+      {
+        "sha256": "b3aa63cf30c81e0a40641740f4a43e25fda0b21b792fa9aaef60ce1675761479",
+        "sizeBytes": 524288,
+        "version": "4.1",
+        "catalogDate": "1997-11-14",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-7000, SCPH-7500 & SCPH-9000 BIOS v4.1 (1997-11-14)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph7000w.bin"
+      }
+    ],
+    "39dcc1a0717036c9b6ac52fefd1ee7a57d3808e8cfbc755879fa685a0a738278": [
+      {
+        "sha256": "39dcc1a0717036c9b6ac52fefd1ee7a57d3808e8cfbc755879fa685a0a738278",
+        "sizeBytes": 524288,
+        "version": "4.1",
+        "catalogDate": "1997-12-16",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-7001, SCPH-7501, SCPH-7503, SCPH-9001 & SCPH-9003 BIOS v4.1 (1997-12-16)(Sony)(AS-US)",
+        "sourcePath": "bios/Sony/PlayStation/scph7001.bin"
+      }
+    ],
+    "5e84a94818cf5282f4217591fefd88be36b9b174b3cc7cb0bcd75199beb450f1": [
+      {
+        "sha256": "5e84a94818cf5282f4217591fefd88be36b9b174b3cc7cb0bcd75199beb450f1",
+        "sizeBytes": 524288,
+        "version": "4.1",
+        "catalogDate": "1997-12-16",
+        "catalog": "tosec",
+        "description": "Sony PlayStation SCPH-7002, SCPH-7502 & SCPH-9002 BIOS v4.1 (1997-12-16)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation/scph7002.bin"
+      }
+    ],
+    "c4dad3b5c6ad58bce70a47fc332602880f041c0338ac6be89061c928f6919ab1": [
+      {
+        "sha256": "c4dad3b5c6ad58bce70a47fc332602880f041c0338ac6be89061c928f6919ab1",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-01-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-10000 System ROM v5.0-01.00 (2000-01-17)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/SCPH-10000.bin"
+      }
+    ],
+    "f4c948e61a291d4b3f92a141e550cf8357204287a31ff784caccbedaef910c9d": [
+      {
+        "sha256": "f4c948e61a291d4b3f92a141e550cf8357204287a31ff784caccbedaef910c9d",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2002-02-07",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-39001 System ROM v5.0-01.60 (2002-02-07)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/SCPH-39001.bin"
+      }
+    ],
+    "d6653f4e93be2f6f9e9d690a934f26cf0f6ad4e348b69f41ef736732c3a6685b": [
+      {
+        "sha256": "d6653f4e93be2f6f9e9d690a934f26cf0f6ad4e348b69f41ef736732c3a6685b",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2004-06-14",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-70002, SCPH-70003 & SCPH-70004 System ROM v5.0-02.00 (2004-06-14)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation 2/SCPH-70004.BIN"
+      }
+    ],
+    "76f465dc8961c3b905ac2882351c5c86bf5ff9ff03e7349775c65924e73fa3f0": [
+      {
+        "sha256": "76f465dc8961c3b905ac2882351c5c86bf5ff9ff03e7349775c65924e73fa3f0",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-01-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H10000 System ROM v5.0-01.00 (2000-01-17)(Sony)(JP)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0100jd-20000117.bin"
+      }
+    ],
+    "4aa33132cfc93d785c5b3f0541ef67725e02d9ded66ae1b6beb25f8c97736b84": [
+      {
+        "sha256": "4aa33132cfc93d785c5b3f0541ef67725e02d9ded66ae1b6beb25f8c97736b84",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-02-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-10000 & SCPH-15000 System ROM v5.0-01.01 (2000-02-17)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0101j-20000217.bin"
+      }
+    ],
+    "a15fe29628a94b38efc8989bddd17ae243e510da080e711bb52e7d3b3ef34b55": [
+      {
+        "sha256": "a15fe29628a94b38efc8989bddd17ae243e510da080e711bb52e7d3b3ef34b55",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-02-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H10000 System ROM v5.0-01.01 (2000-02-17)(Sony)(JP)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0101jd-20000217.bin"
+      }
+    ],
+    "4737c76a87ff738aeeeb65096c39ce9d164dcaa1b48497bbf451cade3310e753": [
+      {
+        "sha256": "4737c76a87ff738aeeeb65096c39ce9d164dcaa1b48497bbf451cade3310e753",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-02-24",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H10000 System ROM v5.0-01.01 (2000-02-24)(Sony)[Test]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0101xd-20000224.bin"
+      }
+    ],
+    "b0bf7184d50a209cf7ceb1ab0eb3a0c9b8c583f5f6b3c819e6536f282b93063b": [
+      {
+        "sha256": "b0bf7184d50a209cf7ceb1ab0eb3a0c9b8c583f5f6b3c819e6536f282b93063b",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-07-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30001 System ROM v5.0-01.10 (2000-07-27)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0110a-20000727.bin"
+      }
+    ],
+    "62d372752c6362883e1734fac06dd947af9bf3db2d626d379a89dace5434e9e3": [
+      {
+        "sha256": "62d372752c6362883e1734fac06dd947af9bf3db2d626d379a89dace5434e9e3",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-07-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H30001 System ROM v5.0-01.10 (2000-07-27)(Sony)(US)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0110ad-20000727.bin"
+      }
+    ],
+    "87f6b61cf51876f676f4962e94cf68c250b90a93b09d28a9b5d54d0a531f439f": [
+      {
+        "sha256": "87f6b61cf51876f676f4962e94cf68c250b90a93b09d28a9b5d54d0a531f439f",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-09-02",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30001 System ROM v5.0-01.20 (2000-09-02)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0120a-20000902.bin"
+      }
+    ],
+    "5a9e4aab4af2fa94ed0c1ac7ba9aa0544125b1792ca375a702437d850b5096d0": [
+      {
+        "sha256": "5a9e4aab4af2fa94ed0c1ac7ba9aa0544125b1792ca375a702437d850b5096d0",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-09-02",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30002, SCPH-30003 & SCPH-30004 System ROM v5.0-01.20 (2000-09-02)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0120e-20000902.bin"
+      }
+    ],
+    "936d408dc91230fe9715aedd7339c4d4aff279ef56ab4e2a2031d5c466e9f4af": [
+      {
+        "sha256": "936d408dc91230fe9715aedd7339c4d4aff279ef56ab4e2a2031d5c466e9f4af",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-09-02",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H30102 System ROM v5.0-01.20 (2000-09-02)(Sony)(EU)[Devel][20000902-20030110]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0120ed-20000902-20030110.bin"
+      }
+    ],
+    "97362769363ad65f0432eb97f661a6912d51497f915f3fe312718bae470bc141": [
+      {
+        "sha256": "97362769363ad65f0432eb97f661a6912d51497f915f3fe312718bae470bc141",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-09-02",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H30002 System ROM v5.0-01.20 (2000-09-02)(Sony)(EU)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0120ed-20000902.bin"
+      }
+    ],
+    "fb05637eaa8f9528c6424780d7f603c847434e5c77d1f0ce7058c8cd8785d9d5": [
+      {
+        "sha256": "fb05637eaa8f9528c6424780d7f603c847434e5c77d1f0ce7058c8cd8785d9d5",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-10-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-18000 System ROM v5.0-01.20 (2000-10-27)(Sony)(JP)[GH-003]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0120j-20001027-185015.bin"
+      }
+    ],
+    "5d6157bab61b40de134d5796af03284211eaab5120705b88e8bb4978d6387e71": [
+      {
+        "sha256": "5d6157bab61b40de134d5796af03284211eaab5120705b88e8bb4978d6387e71",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-10-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-18000 System ROM v5.0-01.20 (2000-10-27)(Sony)(JP)[GH-008]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0120j-20001027-191435.bin"
+      }
+    ],
+    "c641edbd8fcc1ef363639710795a670850b4549efa0de7dbadabc2b6eb363c4a": [
+      {
+        "sha256": "c641edbd8fcc1ef363639710795a670850b4549efa0de7dbadabc2b6eb363c4a",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-12-28",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30001 & SCPH-35001 System ROM v5.0-01.50 (2000-12-28)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0150a-20001228.bin"
+      }
+    ],
+    "79c55576524ee8aae590d85d7581b1b725e6519c427071392e36b3b1f7662856": [
+      {
+        "sha256": "79c55576524ee8aae590d85d7581b1b725e6519c427071392e36b3b1f7662856",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-12-28",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H30101 System ROM v5.0-01.50 (2000-12-28)(Sony)(US)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0150ad-20001228-20030520.bin"
+      }
+    ],
+    "ea635b3dad3eb90fedd8113134819d0af2a2f4d4797d1fb5d99b9c9062f41efd": [
+      {
+        "sha256": "ea635b3dad3eb90fedd8113134819d0af2a2f4d4797d1fb5d99b9c9062f41efd",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-12-28",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30002, SCPH-30003, SCPH-30004, SCPH-35002, SCPH-35003 & SCPH-35004 System ROM v5.0-01.50 (2000-12-28)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0150e-20001228.bin"
+      }
+    ],
+    "e25227b01cda1f0ef4b56e8f85596f0e50cfc303026a23c3d55e161d9e346d8b": [
+      {
+        "sha256": "e25227b01cda1f0ef4b56e8f85596f0e50cfc303026a23c3d55e161d9e346d8b",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2000-12-28",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H30102 System ROM v5.0-01.50 (2000-12-28)(Sony)(EU)[Devel][20001228-20030520]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0150ed-20001228-20030520.bin"
+      }
+    ],
+    "6943d96a246f61ebc3d1af2b9dc4f4435283244c1d1d3334ed74065c0cd30947": [
+      {
+        "sha256": "6943d96a246f61ebc3d1af2b9dc4f4435283244c1d1d3334ed74065c0cd30947",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-01-18",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30000 System ROM v5.0-01.50 (2001-01-18)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0150j-20010118.bin"
+      }
+    ],
+    "01f0f761aaa69029e3509ed3404acfb529376e8a1830550f8ce7ed534813ffdd": [
+      {
+        "sha256": "01f0f761aaa69029e3509ed3404acfb529376e8a1830550f8ce7ed534813ffdd",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-01-18",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30000 System ROM v5.0-01.50 (2001-01-18)(Sony)(JP)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0150jd-20010118.bin"
+      }
+    ],
+    "868545167e795e7975628d0c5f41614cbe79e53ba5c2b2d2c7e6750208268482": [
+      {
+        "sha256": "868545167e795e7975628d0c5f41614cbe79e53ba5c2b2d2c7e6750208268482",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-04-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30001 R System ROM v5.0-01.60 (2001-04-27)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160a-20010427.bin"
+      }
+    ],
+    "02211f5a70f9b8c29c87925a27c1daf1ad6607adb94d64c73a37c606d6b55ac1": [
+      {
+        "sha256": "02211f5a70f9b8c29c87925a27c1daf1ad6607adb94d64c73a37c606d6b55ac1",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-07-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30001 R System ROM v5.0-01.60 (2001-07-04)(Sony)(AU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160a-20010704.bin"
+      }
+    ],
+    "089c73b4dea8a181ba3ef7eaa5057a2ce3cd5521f036b713d3bd08937a8b2790": [
+      {
+        "sha256": "089c73b4dea8a181ba3ef7eaa5057a2ce3cd5521f036b713d3bd08937a8b2790",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-10-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30001 R System ROM v5.0-01.60 (2001-10-04)(Sony)(AU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160a-20011004.bin"
+      }
+    ],
+    "9c076c04c345229d7f4150fd295193719a620a97d3e32ea9752ff951597cc96e": [
+      {
+        "sha256": "9c076c04c345229d7f4150fd295193719a620a97d3e32ea9752ff951597cc96e",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-07-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30002 R, SCPH-30003 R & SCPH-30004 R System ROM v5.0-01.60 (2001-07-04)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160e-20010704.bin"
+      }
+    ],
+    "b6e08640bce5ad6f75c5f503ad969e6c416dc0eb7393d203c4cbdf708938bae9": [
+      {
+        "sha256": "b6e08640bce5ad6f75c5f503ad969e6c416dc0eb7393d203c4cbdf708938bae9",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-10-04",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30002 R, SCPH-30003 R & SCPH-30004 R System ROM v5.0-01.60 (2001-10-04)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160e-20011004.bin"
+      }
+    ],
+    "5b7cfc4dfdcf556d70ea975b754da6ec26542f6a0e3dfa43a6fcef2902e8f60d": [
+      {
+        "sha256": "5b7cfc4dfdcf556d70ea975b754da6ec26542f6a0e3dfa43a6fcef2902e8f60d",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2002-03-19",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-39002, SCPH-39003 & SCPH-39004 System ROM v5.0-01.60 (2002-03-19)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160e-20020319.bin"
+      }
+    ],
+    "7b5fdb035668e7241aad447dfaae6484865de923dc75192c9f3d837569a6cb30": [
+      {
+        "sha256": "7b5fdb035668e7241aad447dfaae6484865de923dc75192c9f3d837569a6cb30",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2002-04-26",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-39002, SCPH-39003 & SCPH-39004 System ROM v5.0-01.60 (2002-04-26)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160e-20020426.bin"
+      }
+    ],
+    "8f3a9759d10cd75521af5631e7b89c3f57fd25d60d26ac835b79c2397f797f03": [
+      {
+        "sha256": "8f3a9759d10cd75521af5631e7b89c3f57fd25d60d26ac835b79c2397f797f03",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-07-30",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30006 R System ROM v5.0-01.60 (2001-07-30)(Sony)(HK)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160h-20010730.bin"
+      }
+    ],
+    "9ea2c64c0d1df4208208e0aeb7aefbd5d24e9540029e7f4cf703b3d9b5662257": [
+      {
+        "sha256": "9ea2c64c0d1df4208208e0aeb7aefbd5d24e9540029e7f4cf703b3d9b5662257",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2002-04-26",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-39006 System ROM v5.0-01.60 (2002-04-26)(Sony)(HK)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160h-20020426.bin"
+      }
+    ],
+    "630a1ea45e214535d5dcd6db425ebd68c3e5ec11aa0e95b44782a5de3d4a74ca": [
+      {
+        "sha256": "630a1ea45e214535d5dcd6db425ebd68c3e5ec11aa0e95b44782a5de3d4a74ca",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2001-04-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-30000 System ROM v5.0-01.60 (2001-04-27)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160j-20010427.bin"
+      }
+    ],
+    "51ed0afe0d806871e7fa7b9c87cc3f87cb0271915484832a3a8114c30f00b8f3": [
+      {
+        "sha256": "51ed0afe0d806871e7fa7b9c87cc3f87cb0271915484832a3a8114c30f00b8f3",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2002-04-26",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-39000 System ROM v5.0-01.60 (2002-04-26)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0160j-20020426.bin"
+      }
+    ],
+    "5b3832b97baa0886e7ceddd542bacef3237896eb9bd3f270581e274c2337fb2e": [
+      {
+        "sha256": "5b3832b97baa0886e7ceddd542bacef3237896eb9bd3f270581e274c2337fb2e",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-03-25",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50001 System ROM v5.0-01.70 (2003-03-25)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0170a-20030325.bin"
+      }
+    ],
+    "4844a181b51032b772624f8d38eb0307645175f579d697a255ba27b63c62a4bf": [
+      {
+        "sha256": "4844a181b51032b772624f8d38eb0307645175f579d697a255ba27b63c62a4bf",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-03-25",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H50001 System ROM v5.0-01.70 (2003-03-25)(Sony)(AU)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0170ad-20030325.bin"
+      }
+    ],
+    "3e5b57d30d703245edec4b9b504574f849139c61c497725e837427b5f3404647": [
+      {
+        "sha256": "3e5b57d30d703245edec4b9b504574f849139c61c497725e837427b5f3404647",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-02-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50002, SCPH-50003 & SCPH-50004 System ROM v5.0-01.70 (2003-02-27)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0170e-20030227.bin"
+      }
+    ],
+    "a9f7262f4ba8ac2523cdcf2765c40b326954b99c51b0c2d29f19296c5cf08277": [
+      {
+        "sha256": "a9f7262f4ba8ac2523cdcf2765c40b326954b99c51b0c2d29f19296c5cf08277",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-02-27",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H50002 System ROM v5.0-01.70 (2003-02-27)(Sony)(EU)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0170ed-20030227.bin"
+      }
+    ],
+    "6c003a0ca1beb501fba2063b12573521c9b3ec8cdcfb7f5e6a310771ebf166da": [
+      {
+        "sha256": "6c003a0ca1beb501fba2063b12573521c9b3ec8cdcfb7f5e6a310771ebf166da",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-02-06",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50000 System ROM v5.0-01.70 (2003-02-06)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0170j-20030206.bin"
+      }
+    ],
+    "6dafc33b4376f8da0c9865ffd4ace6ca90f522666b13f73f67c805b9406123e2": [
+      {
+        "sha256": "6dafc33b4376f8da0c9865ffd4ace6ca90f522666b13f73f67c805b9406123e2",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-02-24",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H50009 System ROM v5.0-01.80 (2003-02-24)(Sony)(CN)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0180cd-20030224.bin"
+      }
+    ],
+    "c6b51566ae5f2004c779f62bd5bf88ba837be6a47d3bced28a94471e760738b9": [
+      {
+        "sha256": "c6b51566ae5f2004c779f62bd5bf88ba837be6a47d3bced28a94471e760738b9",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-10-28",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DESR-5000, DESR-5100, DESR-7000 & DESR-7100 System ROM v5.0-01.80 (2003-10-28)(Sony)(JP)[PSX]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0180j-20031028.bin"
+      }
+    ],
+    "3eebdc1250c9737b8c9d5ed4c4ad3db7e454e5c69024b6b2bc5f783230cba517": [
+      {
+        "sha256": "3eebdc1250c9737b8c9d5ed4c4ad3db7e454e5c69024b6b2bc5f783230cba517",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-06-23",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50001 System ROM v5.0-01.90 (2003-06-23)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0190a-20030623.bin"
+      }
+    ],
+    "e6fe40f5add81143af683e767c0e9694b651bded2fbd25c6676321dd82fb0108": [
+      {
+        "sha256": "e6fe40f5add81143af683e767c0e9694b651bded2fbd25c6676321dd82fb0108",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2004-03-29",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50011 System ROM v5.0-01.90 (2004-03-29)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0190a-20040329.bin"
+      }
+    ],
+    "a7af55393f114b2f7ee4eacfb4a9689224b2163bf28e89a76e8c7375daec6f3e": [
+      {
+        "sha256": "a7af55393f114b2f7ee4eacfb4a9689224b2163bf28e89a76e8c7375daec6f3e",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-06-23",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50009 System ROM v5.0-01.90 (2003-06-23)(Sony)(CN)[a]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0190c-20030623.bin"
+      }
+    ],
+    "0fcb0bd98a33e77a99f30d3b4095f43a219ea36f3506589dbba5189ff2b4c337": [
+      {
+        "sha256": "0fcb0bd98a33e77a99f30d3b4095f43a219ea36f3506589dbba5189ff2b4c337",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-06-23",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50002, SCPH-50003 & SCPH-50004 System ROM v5.0-01.90 (2003-06-23)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0190e-20030623.bin"
+      }
+    ],
+    "cc7b333bf7dc7c77a7c8818b1d34be715bc85bd1c5ecd89d785cc879a935bc4e": [
+      {
+        "sha256": "cc7b333bf7dc7c77a7c8818b1d34be715bc85bd1c5ecd89d785cc879a935bc4e",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-08-22",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50004 System ROM v5.0-01.90 (2003-08-22)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0190e-20030822.bin"
+      }
+    ],
+    "a8837d7aa51481593e6bd87b6ffe37682d33c017a3618793a69310b1ff21ee64": [
+      {
+        "sha256": "a8837d7aa51481593e6bd87b6ffe37682d33c017a3618793a69310b1ff21ee64",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-06-23",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-55000 System ROM v5.0-01.90 (2003-06-23)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0190j-20030623.bin"
+      }
+    ],
+    "8876e0d1f81edb0378b0e744d15a884f75cdf38969190499257ad7ae35d2a664": [
+      {
+        "sha256": "8876e0d1f81edb0378b0e744d15a884f75cdf38969190499257ad7ae35d2a664",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-08-22",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50000 System ROM v5.0-01.90 (2003-08-22)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0190j-20030822.bin"
+      }
+    ],
+    "6d23d001daf2a0fa8b381a5d49f51753c36e3622d0f04be46af1a0c548be4744": [
+      {
+        "sha256": "6d23d001daf2a0fa8b381a5d49f51753c36e3622d0f04be46af1a0c548be4744",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2004-06-14",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-70001 & SCPH-70012 System ROM v5.0-02.00 (2004-06-14)(Sony)(AU-US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0200a-20040614.bin"
+      }
+    ],
+    "79b89a771d6f36fd96a0c4267df2559d034e5c96cd140e536a20f3c0c97efe16": [
+      {
+        "sha256": "79b89a771d6f36fd96a0c4267df2559d034e5c96cd140e536a20f3c0c97efe16",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2004-06-14",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-70006 System ROM v5.0-02.00 (2004-06-14)(Sony)(AS)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0200h-20040614.bin"
+      }
+    ],
+    "3b377ce5f7bb8d880260851867a5452b59149aeb8bb189c5df41e3bace7b8e09": [
+      {
+        "sha256": "3b377ce5f7bb8d880260851867a5452b59149aeb8bb189c5df41e3bace7b8e09",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2004-06-14",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-70000 System ROM v5.0-02.00 (2004-06-14)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0200j-20040614.bin"
+      }
+    ],
+    "1065ca6d4b3d9753ec206f4f66ec411137c108b0bee86fe20be8007c8cb95a81": [
+      {
+        "sha256": "1065ca6d4b3d9753ec206f4f66ec411137c108b0bee86fe20be8007c8cb95a81",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2004-09-17",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DESR-5500, DESR-5700, DESR-7500 & DESR-7700 System ROM v5.0-02.10 (2004-09-17)(Sony)(JP)[PSX]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0210j-20040917.bin"
+      }
+    ],
+    "040cadcc57760082fcd42bcaa9c7cfb627f6d40660b0986dcea133f5700f65b6": [
+      {
+        "sha256": "040cadcc57760082fcd42bcaa9c7cfb627f6d40660b0986dcea133f5700f65b6",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2005-06-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-75001 System ROM v5.0-02.20 (2005-06-20)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220a-20050620.bin"
+      }
+    ],
+    "c7628a01da23d7d38851aec8403e535581d0f2a781fee5b86b1c648b13a9970d": [
+      {
+        "sha256": "c7628a01da23d7d38851aec8403e535581d0f2a781fee5b86b1c648b13a9970d",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-02-10",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-77001 System ROM v5.0-02.20 (2006-02-10)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220a-20060210.bin"
+      }
+    ],
+    "e76d9c8f4019041fb17f41fff25d57d608c1a3f205c99bda9eb47402c43e8c93": [
+      {
+        "sha256": "e76d9c8f4019041fb17f41fff25d57d608c1a3f205c99bda9eb47402c43e8c93",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-09-05",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-79001 & SCPH-90001 System ROM v5.0-02.20 (2006-09-05)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220a-20060905.bin"
+      }
+    ],
+    "0e216b4e1a9985452db34ba933eef9422a6138205a79b9fdc1eed7da06b39953": [
+      {
+        "sha256": "0e216b4e1a9985452db34ba933eef9422a6138205a79b9fdc1eed7da06b39953",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2005-06-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H75000 A System ROM v5.0-02.20 (2005-06-20)(Sony)(AU)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220ad-20050620.bin"
+      }
+    ],
+    "55c1380236cad07a6018784a1b3ba4ef1d073cc0a4de89826d9cda59000013fc": [
+      {
+        "sha256": "55c1380236cad07a6018784a1b3ba4ef1d073cc0a4de89826d9cda59000013fc",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2005-06-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 DTL-H90000 System ROM v5.0-02.20 (2005-06-20)(Sony)(US)[Devel]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220ad-20060905.bin"
+      }
+    ],
+    "d8c41bc3b26a015840f10abaced57806bfa1e602dff166d929e961af12346321": [
+      {
+        "sha256": "d8c41bc3b26a015840f10abaced57806bfa1e602dff166d929e961af12346321",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2005-06-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-75002, SCPH-75003, SCPH-75004 & SCPH-75008 System ROM v5.0-02.20 (2005-06-20)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220e-20050620.bin"
+      }
+    ],
+    "8921e73006ac2c01922fcc7b76da6b9caed6b20fbd4e69f165635e18542de6ab": [
+      {
+        "sha256": "8921e73006ac2c01922fcc7b76da6b9caed6b20fbd4e69f165635e18542de6ab",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-02-10",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-77002, SCPH-77003, SCPH-77004 & SCPH-77008 System ROM v5.0-02.20 (2006-02-10)(Sony)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220e-20060210.bin"
+      }
+    ],
+    "a4c762498379a722398efc9a7d392f1d5464bd6dc23601070548e91282c783f3": [
+      {
+        "sha256": "a4c762498379a722398efc9a7d392f1d5464bd6dc23601070548e91282c783f3",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-09-05",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-79002, SCPH-79003, SCPH-79004, SCPH-79008, SCPH-90002, SCPH-90003 & SCPH-90004 System ROM v5.0-02.20 (2006-09-05)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220e-20060905.bin"
+      }
+    ],
+    "76c6c82491f9d123b254df0cd31d5515818e113205070ecbaf1c96cf0df28dc6": [
+      {
+        "sha256": "76c6c82491f9d123b254df0cd31d5515818e113205070ecbaf1c96cf0df28dc6",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2005-06-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-75006 System ROM v5.0-02.20 (2005-06-20)(Sony)(HK)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220h-20050620.bin"
+      }
+    ],
+    "d1382662830786dd8b7e3f3931be7ad73420e5c2e7be0fd832d2ccf104f4be9f": [
+      {
+        "sha256": "d1382662830786dd8b7e3f3931be7ad73420e5c2e7be0fd832d2ccf104f4be9f",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-02-10",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-77006 & SCPH-77007 System ROM v5.0-02.20 (2006-02-10)(Sony)(HK)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220h-20060210.bin"
+      }
+    ],
+    "7d280652ed921d455a48fe9e4f6134a2c30e7bda1ee4af83ae24433efa3fd219": [
+      {
+        "sha256": "7d280652ed921d455a48fe9e4f6134a2c30e7bda1ee4af83ae24433efa3fd219",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-09-05",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-79006, SCPH-79007, SCPH-90006 & SCPH-90007 System ROM v5.0-02.20 (2006-09-05)(Sony)(HK)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220h-20060905.bin"
+      }
+    ],
+    "5aff52ae270a519b52e3c7c50f780c63b771da4634d565c4f954b37ce250b620": [
+      {
+        "sha256": "5aff52ae270a519b52e3c7c50f780c63b771da4634d565c4f954b37ce250b620",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2005-06-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-75000 System ROM v5.0-02.20 (2005-06-20)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220j-20050620.bin"
+      }
+    ],
+    "ae5e5d6b9301d9c097fb693cabd1abb1b8e93a110f49c7046c35ae7cd19051a5": [
+      {
+        "sha256": "ae5e5d6b9301d9c097fb693cabd1abb1b8e93a110f49c7046c35ae7cd19051a5",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-02-10",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-77000 System ROM v5.0-02.20 (2006-02-10)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220j-20060210.bin"
+      }
+    ],
+    "e093ef89810ed826a86c0fdb9ccef5761bd69b48fdc8480c96cbf33cdaa970a3": [
+      {
+        "sha256": "e093ef89810ed826a86c0fdb9ccef5761bd69b48fdc8480c96cbf33cdaa970a3",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2006-09-05",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-79000 & SCPH-90000 System ROM v5.0-02.20 (2006-09-05)(Sony)(JP)[a]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0220j-20060905.bin"
+      }
+    ],
+    "f609ed1ca62437519828cdd824b5ea79417fd756e71a4178443483e3781fedd2": [
+      {
+        "sha256": "f609ed1ca62437519828cdd824b5ea79417fd756e71a4178443483e3781fedd2",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2008-02-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-90001 & SCPH-90010 System ROM v5.0-02.30 (2008-02-20)(Sony)(US)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0230a-20080220.bin"
+      }
+    ],
+    "cb5a91fda0e8e2b2a012c0b4d7db5831281c32a89cd659c6e8f64df1fe204e69": [
+      {
+        "sha256": "cb5a91fda0e8e2b2a012c0b4d7db5831281c32a89cd659c6e8f64df1fe204e69",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2008-02-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-90002, SCPH-90003 & SCPH-90004 System ROM v5.0-02.30 (2008-02-20)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0230e-20080220.bin"
+      }
+    ],
+    "ae052523f69be651770e21b700e2c195c4e97c41e5ed08580deaa5feaf4247c4": [
+      {
+        "sha256": "ae052523f69be651770e21b700e2c195c4e97c41e5ed08580deaa5feaf4247c4",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2008-02-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-90005, SCPH-90006 & SCPH-90007 System ROM v5.0-02.30 (2008-02-20)(Sony)(HK)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0230h-20080220.bin"
+      }
+    ],
+    "9e9540f7ace6651a029942c1d29b6694a9b55a80becf40b92e2033d00da9de3b": [
+      {
+        "sha256": "9e9540f7ace6651a029942c1d29b6694a9b55a80becf40b92e2033d00da9de3b",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2008-02-20",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-90000 System ROM v5.0-02.30 (2008-02-20)(Sony)(JP)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0230j-20080220.bin"
+      }
+    ],
+    "b384f663c0202794207659d5a4767e317a904bbbea63c93ed17f5ef205d33995": [
+      {
+        "sha256": "b384f663c0202794207659d5a4767e317a904bbbea63c93ed17f5ef205d33995",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2010-04-15",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 KDL-22PX300 System ROM v5.0-02.50 (2010-04-15)(Sony)(EU)[TV Sony Bravia]",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2-0250e-20100415.bin"
+      }
+    ],
+    "6b61e27861c288a99ee9b4878862ed824173a037ebaca2bef0581017a85241e1": [
+      {
+        "sha256": "6b61e27861c288a99ee9b4878862ed824173a037ebaca2bef0581017a85241e1",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-06-23",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50006 System ROM v5.0-01.90 (2003-06-23)(Sony)(HK)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2_scph50006.bin"
+      }
+    ],
+    "e8eed9831c39fc298be087ba11d620673134bc683b97ccc909c555d29cc1b207": [
+      {
+        "sha256": "e8eed9831c39fc298be087ba11d620673134bc683b97ccc909c555d29cc1b207",
+        "sizeBytes": 4194304,
+        "version": "5.0",
+        "catalogDate": "2003-06-23",
+        "catalog": "tosec",
+        "description": "Sony PlayStation 2 SCPH-50008 System ROM v5.0-01.90 (2003-06-23)(Sony)(EU)",
+        "sourcePath": "bios/Sony/PlayStation 2/ps2_scph50008.bin"
+      }
+    ],
+    "6ef6dc8da6db026f28647713e473486d770087a605c52a8d751bfca7478386cf": [
+      {
+        "sha256": "6ef6dc8da6db026f28647713e473486d770087a605c52a8d751bfca7478386cf",
+        "sizeBytes": 133834240,
+        "version": "3.74",
+        "catalogDate": null,
+        "catalog": "no-intro",
+        "description": "[BIOS] PS Vita System Software Update (World) (v3.74)",
+        "sourcePath": "bios/Sony/PlayStation Vita/PSVUPDAT.PUP"
+      }
+    ]
+  },
+  "biosMetadata": {
+    "url": "https://abdess.github.io/retrobios/api/v1/database.json",
+    "sha256": "2db26d5a8ba7d4b379f9945ad3c8c8611835f22bae95c8ce5a00441c96b2cf25",
+    "bytes": 28829142,
+    "metadataLicense": "MIT",
+    "attribution": "Abdess / RetroBIOS — metadata only, existing RetroBIOS attribution applies; binary licences separate"
+  }
+}

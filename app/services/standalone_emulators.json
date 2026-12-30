@@ -1,0 +1,13 @@
+{"schema":"gamesourcehub-standalone-emulators-v1","items":[
+{"emulatorId":"vita3k","name":"Vita3K","systems":["psvita"],"buildTag":"4360","sourceCommitShort":"9f3d27c2",
+ "publishedAt":"2026-11-16T13:32:53Z","releaseUrl":"https://github.com/Vita3K/Vita3K-builds/releases/tag/4360",
+ "url":"https://github.com/Vita3K/Vita3K-builds/releases/download/4360/Vita3K-x86_64.AppImage",
+ "filename":"Vita3K-x86_64.AppImage","sizeBytes":89785528,
+ "sha256":"f9df4c1832aca6145770cddfe4d329b4ac067629512f7854a42d4715ff242bbb",
+ "sha256Provenance":"downloaded_and_hashed_by_gamesourcehub_2026-11-17_and_equal_to_github_asset_digest",
+ "format":"appimage_type2","os":"linux","architecture":"x86_64","elfClass":64,
+ "license":"GPL-2.0","sourceRepository":"https://github.com/Vita3K/Vita3K",
+ "versionScheme":"numbered_build_release","floatingChannelNotUsed":"continuous",
+ "payloadVerified":true,"executed":false,"runtimeCompatibilityVerified":false,"checkedAt":"2026-11-17",
+ "basis":"ROMDeck GSH-ROM-20261117-75"}
+]}

@@ -1,0 +1,112 @@
+{
+ "contractVersion": 1,
+ "meaning": "client_reported_payload_observation_not_server_verification",
+ "items": [
+  {
+   "releaseId": "rel:d086cd3c86d0bf6f1c82",
+   "kind": "declared_version_contradicted",
+   "declaredVersion": "1.7",
+   "declaredVersionProvenance": "source_page_title",
+   "observed": "Installed payload is the original release: no patch.ff / patch_mp.ff in zone/english, 13 original multiplayer maps, one Zombies map, main/iw_00..iw_20 only; Plutonium refuses it (missing patch fastfiles).",
+   "observedPayloadBytes": 5918006963,
+   "observedBy": "GameDeck rc578",
+   "observedAt": "2026-11-16T23:00:00+01:00",
+   "report": "GD-GSH-WAW-20261116",
+   "effect": "do_not_present_declared_version_as_verified"
+  },
+  {
+   "releaseId": "rel:cb09262c9233a5115957",
+   "kind": "payload_incomplete",
+   "observed": "Updated game but common_mp.ff absent: multiplayer maps missing.",
+   "observedBy": "GameDeck rc578",
+   "observedAt": "2026-11-16T23:00:00+01:00",
+   "report": "GD-GSH-WAW-20261116",
+   "effect": "multiplayer_content_missing"
+  },
+  {
+   "releaseId": "rel:d086cd3c86d0bf6f1c82",
+   "kind": "payload_incomplete",
+   "observed": "Complete install of this « 1.7 » release has no zone/english/patch.ff; among Zombies maps only nazi_zombie_prototype; both Plutonium clients refuse to load it. The game alone reaches its menu.",
+   "observedBy": "GameDeck 2.2.0-rc781",
+   "observedAt": "2026-12-03T02:25:00Z",
+   "report": "GD-GSH-WAW-STEAMRIP-INCOMPLETE-20261203",
+   "effect": "base_game_data_missing"
+  },
+  {
+   "releaseId": "rel:9ee1906f6ea9137908f8",
+   "kind": "online_version_mismatch",
+   "observed": "Online play refused: VersionMismatch « 1.2.6 installed / 1.8.0 expected »; the host creates a session, the guest sees an empty server list.",
+   "observedVersion": "1.2.6",
+   "expectedOnlineVersion": "1.8.0",
+   "observedBy": "GameDeck 2.2.0-rc781",
+   "observedAt": "2026-12-03T02:33:00Z",
+   "report": "GD-GSH-WITCH-IT-VERSION-20261203",
+   "effect": "online_play_requires_newer_version"
+  },
+  {
+   "releaseId": "rel:65901c33322933ec8e4d",
+   "kind": "payload_size_observed",
+   "observed": "The torrent holds 28.275 GB (eleven languages, multiplayer and Zombies packs); English base with every multiplayer and Zombies pack: 16.506 GB. The source announces « from 8.4 GB ».",
+   "observedTorrentBytes": 28275000000,
+   "observedSelectionBytes": 16506000000,
+   "observedSelection": "english_base_with_all_multiplayer_and_zombies_packs",
+   "observedBy": "GameDeck 2.2.0-rc781",
+   "observedAt": "2026-12-03T02:38:00Z",
+   "report": "GD-GSH-SIZE-SCOPE-20261203",
+   "effect": "minimum_size_is_not_a_disk_budget"
+  },
+  {
+   "releaseId": "rel:9a15cb21b924b7e3057c",
+   "kind": "online_play_failed",
+   "observed": "Online play refused by the game's online service (CustomAuthenticationFailed), launched from GameDeck and with two players.",
+   "error": "CustomAuthenticationFailed",
+   "observedBy": "GameDeck",
+   "observedAt": "2026-12-05",
+   "report": "GD-GSH-COOP-SINCE-VERSION-20261203",
+   "effect": "game_online_modes_not_usable_with_this_release"
+  }
+ ],
+ "hosts": [
+  {
+   "host": "lolroms.com",
+   "kind": "slow_or_stalled_transfers",
+   "observed": "Downloads started at 137-360 KiB/s then received no data for more than 30 s (TimeoutError), alone or in parallel.",
+   "observedBy": "ROMDeck 0.10.0-alpha.185",
+   "observedAt": "2026-11-17T00:00:00Z",
+   "expiresAt": "2026-11-24T00:00:00Z",
+   "report": "GSH-ROM-20261117-69",
+   "effect": "prefer_other_artifacts_when_available"
+  }
+ ],
+ "games": [
+  {
+   "gameId": "pc:steam:559650",
+   "kind": "online_version_observed",
+   "expectedOnlineVersion": "1.8.0",
+   "observedOnRelease": "rel:9ee1906f6ea9137908f8",
+   "observedBy": "GameDeck 2.2.0-rc781",
+   "observedAt": "2026-12-03T02:33:00Z",
+   "report": "GD-GSH-WITCH-IT-VERSION-20261203"
+  },
+  {
+   "gameId": "pc:steam:3089130",
+   "kind": "game_modes_since_version",
+   "modes": [
+    "coop",
+    "multiplayer"
+   ],
+   "sinceVersion": "1.1.001",
+   "announcementAt": "2025-03-03",
+   "announcement": "v[1.1.001] New Version (Online co-op mode, thieves, cleaning, online orders)",
+   "publisherLatestVersion": "1.1.010",
+   "publisherLatestVersionAt": "2026-05-08",
+   "source": "steam_news_app_3089130",
+   "observed": "FitGirl 1.0.55 reaches the world and the tutorial; its main and pause menus have no Host, Join or Invite.",
+   "observedOnRelease": "rel:6a5351f2c32361ba60ad",
+   "observedBy": "GameDeck 2.2.0-rc794",
+   "observedAt": "2026-12-03T22:40:00Z",
+   "checkedAgainst": "Steam news of app 3089130, read by GameSourceHub's maintainer on 2026-12-03",
+   "report": "GD-GSH-COOP-SINCE-VERSION-20261203"
+  }
+ ]
+}

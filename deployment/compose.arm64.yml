@@ -1,0 +1,11 @@
+# Optional low-resource ARM64 profile (single-board computers, small machines).
+# Usage: docker compose -f docker-compose.yml -f deployment/compose.arm64.yml up -d --build
+services:
+  gamesourcehub:
+    environment:
+      GSH_SCRAPER_WORKERS: ${GSH_SCRAPER_WORKERS:-2}
+      GSH_MEDIA_CACHE_MAX_GIB: ${GSH_MEDIA_CACHE_MAX_GIB:-8}
+      GSH_MEDIA_PREFETCH_WORKERS: ${GSH_MEDIA_PREFETCH_WORKERS:-2}
+      GSH_MEDIA_OPTIMIZE: ${GSH_MEDIA_OPTIMIZE:-1}
+      GSH_MEDIA_WEBP_QUALITY: ${GSH_MEDIA_WEBP_QUALITY:-80}
+      GSH_LOW_MEMORY_EXPORT_MIN_ITEMS: ${GSH_LOW_MEMORY_EXPORT_MIN_ITEMS:-4000}

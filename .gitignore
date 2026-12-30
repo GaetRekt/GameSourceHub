@@ -1,0 +1,31 @@
+# Runtime state (catalogues, database, caches, extensions)
+data/
+exports/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Local databases
+*.db
+*.db-*
+*.sqlite*
+
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.local-state/
+backups/
+logs/
+dist/
+.DS_Store

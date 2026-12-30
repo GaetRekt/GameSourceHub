@@ -1,0 +1,13 @@
+{
+  "format": "gamesourcehub-source-package",
+  "formatVersion": 1,
+  "id": "example-json-feed",
+  "name": "Exemple : flux JSON",
+  "version": "1.0.0",
+  "description": "Source d’exemple : lit un fichier JSON public listant des jeux et leurs liens.",
+  "author": "GameSourceHub",
+  "license": "MIT",
+  "python": "example_json_feed",
+  "sources": ["example-json-feed"],
+  "requires": {"sdk": 1, "gamesourcehub": ">=0.1.407"}
+}

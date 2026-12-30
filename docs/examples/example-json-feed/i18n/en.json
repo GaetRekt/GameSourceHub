@@ -1,0 +1,11 @@
+{
+ "strings": {
+  "Exemple : flux JSON": "Example: JSON feed",
+  "Source d’exemple : lit un fichier JSON public listant des jeux et leurs liens.": "Example source: reads a public JSON file listing games and their links.",
+  "Lit un fichier JSON public de jeux et de liens (format décrit dans docs/SOURCES.md).": "Reads a public JSON file of games and links (format described in docs/SOURCES.md).",
+  "URL du flux JSON": "JSON feed URL",
+  "Adresse HTTPS publique du fichier.": "Public HTTPS address of the file.",
+  "Limite de test (0 = tout)": "Test limit (0 = everything)",
+  "Actualiser": "Refresh"
+ }
+}

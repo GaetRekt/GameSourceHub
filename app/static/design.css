@@ -1,0 +1,594 @@
+/* GameSourceHub design system (0.1.308).
+   Loaded last: one palette, one type scale, one button/card/notice/form language for every
+   page. Earlier layers (style.css … workspace_268.css) still provide layout; this file only
+   unifies how things look. */
+
+:root{
+  color-scheme:dark;
+  --ds-bg:#0a0e13;
+  --ds-surface:#10151c;
+  --ds-surface-2:#151b24;
+  --ds-surface-3:#1b2330;
+  --ds-border:#222b37;
+  --ds-border-strong:#2f3a49;
+  --ds-text:#e7ecf2;
+  --ds-text-2:#b7c1ce;
+  --ds-muted:#8592a3;
+  --ds-accent:#3fd0b6;
+  --ds-accent-strong:#5fe3cb;
+  --ds-accent-ink:#06231e;
+  --ds-accent-soft:#3fd0b61a;
+  --ds-ok:#4cc38a;--ds-ok-soft:#4cc38a1a;
+  --ds-warn:#e9b45b;--ds-warn-soft:#e9b45b17;
+  --ds-bad:#f07272;--ds-bad-soft:#f0727217;
+  --ds-info:#6ea8fe;--ds-info-soft:#6ea8fe14;
+  --ds-radius:8px;--ds-radius-lg:12px;--ds-radius-sm:8px;--ds-radius-xs:4px;
+  --ds-ease:cubic-bezier(.22,1,.36,1);
+  --ds-font:"Inter","Segoe UI Variable","Segoe UI",system-ui,-apple-system,"Noto Sans",Roboto,sans-serif;
+  --ds-mono:"JetBrains Mono","Cascadia Code","SFMono-Regular",ui-monospace,Menlo,Consolas,monospace;
+  --ds-focus:0 0 0 2px var(--ds-bg),0 0 0 4px #3fd0b680;
+  /* keep older layers on the same palette */
+  --bg:var(--ds-bg);--panel:var(--ds-surface);--panel2:var(--ds-surface-2);--text:var(--ds-text);
+  --muted:var(--ds-muted);--accent:var(--ds-accent);--ok:var(--ds-ok);--bad:var(--ds-bad);--line:var(--ds-border);
+  --ui-focus:var(--ds-accent);
+}
+
+/* ---------- Base ---------- */
+html,body{background:var(--ds-bg)!important;color:var(--ds-text)}
+body{font:14px/1.55 var(--ds-font)!important;-webkit-font-smoothing:antialiased;font-feature-settings:"cv11","ss01";font-variant-numeric:tabular-nums!important;letter-spacing:0}
+h1,h2,h3,h4{color:var(--ds-text);letter-spacing:0!important;font-weight:600!important}
+p{color:var(--ds-text-2)}
+.muted,.gsh-ca-muted,small.muted{color:var(--ds-muted)!important}
+a{color:var(--ds-accent)}a:hover{color:var(--ds-accent-strong)}
+code,kbd{font-family:var(--ds-mono);font-size:12px;background:var(--ds-surface-3);border:1px solid var(--ds-border);border-radius:var(--ds-radius-xs);padding:0 4px;color:var(--ds-text-2)}
+::selection{background:#3fd0b640}
+*{scrollbar-width:thin;scrollbar-color:#2f3a49 transparent}
+:focus-visible{outline:2px solid transparent!important;outline-offset:2px;box-shadow:var(--ds-focus)!important}
+
+/* ---------- Shell ---------- */
+.app-sidebar{background:#0c1117!important;border-right:1px solid var(--ds-border)!important}
+.side-brand{border-bottom:1px solid var(--ds-border)!important}
+.side-brand strong{font-size:16px!important;font-weight:600!important;letter-spacing:0!important}
+.side-brand span{color:var(--ds-muted)!important}
+.nav-group-label{color:var(--ds-muted)!important;font-size:12px!important;font-weight:500!important;letter-spacing:0!important}
+#primary-navigation .nav-group button{color:var(--ds-text-2)!important;font-weight:500!important;font-size:14px!important;border:1px solid transparent!important;background:transparent!important;box-shadow:none!important;min-height:36px}
+#primary-navigation .nav-group button .shell-icon{color:var(--ds-muted)!important}
+#primary-navigation .nav-group button:hover{background:var(--ds-surface-2)!important;color:var(--ds-text)!important}
+#primary-navigation .nav-group button.active,#primary-navigation .nav-group button[aria-current=page]{background:var(--ds-accent-soft)!important;color:var(--ds-text)!important;border-color:transparent!important;box-shadow:inset 2px 0 0 var(--ds-accent)!important}
+#primary-navigation .nav-group button.active .shell-icon,#primary-navigation .nav-group button[aria-current=page] .shell-icon{color:var(--ds-accent)!important}
+.sidebar-footer{border-top:1px solid var(--ds-border)!important;color:var(--ds-muted)!important}
+.workspace-header{background:var(--ds-bg)!important;border-bottom:1px solid var(--ds-border)!important;min-height:60px!important}
+.workspace-breadcrumb{color:var(--ds-muted)!important;font-weight:500!important;font-size:12px!important}
+.workspace-titles h1{font-size:18px!important;font-weight:600!important;letter-spacing:0!important;color:var(--ds-text)!important}
+.command-trigger{background:var(--ds-surface)!important;border:1px solid var(--ds-border)!important;color:var(--ds-muted)!important;border-radius:var(--ds-radius)!important;font-weight:500!important}
+.command-trigger:hover{border-color:var(--ds-border-strong)!important;color:var(--ds-text-2)!important}
+.command-trigger kbd{background:var(--ds-surface-3)!important}
+#app-main{padding-top:24px!important}
+
+/* One title per page: the header already names the page; the in-page intro keeps its lead line. */
+.section-intro{border-bottom:0!important;margin-bottom:20px!important;padding-bottom:0!important}
+.section-intro .eyebrow,.section-intro h2{display:none!important}
+.section-intro p{margin:0!important;color:var(--ds-muted)!important;font-size:14px!important;max-width:80ch}
+.eyebrow{color:var(--ds-accent)!important;font-size:12px!important;font-weight:500!important;letter-spacing:0!important}
+
+/* ---------- Surfaces ---------- */
+.card,.gd-panel,.gsh-ca-info-card,.provider-card,.welcome-panel,.loading-card,.publisher,.rom-system-panel,
+.schedule-editor,.source-filter-bar,.system-asset-toolbar,.quick-actions,.ops-stat,.gd-highlight,.job,.export,.snapshot-item{
+  background:var(--ds-surface)!important;border:1px solid var(--ds-border)!important;border-radius:var(--ds-radius-lg)!important;box-shadow:none!important}
+.card:hover{border-color:var(--ds-border-strong)!important}
+.card h2,#sources .card[data-plugin] h4,.gd-panel h2,.gd-panel-heading h2{font-size:16px!important;font-weight:600!important;color:var(--ds-text)!important}
+.card .card,.card .info-box,.card details.settings-disclosure,.gd-panel .card{background:var(--ds-surface-2)!important;border-radius:var(--ds-radius)!important}
+.welcome-panel{background:var(--ds-surface)!important;padding:24px!important}
+.welcome-panel h2{font-size:20px!important;margin:4px 0 8px!important}
+.welcome-panel p{color:var(--ds-text-2)!important;max-width:70ch}
+
+/* Stat tiles */
+.ops-stat,.gd-highlight{padding:16px 20px!important}
+.ops-stat span,.gd-highlight span{color:var(--ds-muted)!important;font-size:13px!important;font-weight:500!important;letter-spacing:0!important;text-transform:none!important}
+.ops-stat strong,.gd-highlight strong{font-size:28px!important;line-height:1.15!important;font-weight:500!important;letter-spacing:0!important;color:var(--ds-text)!important;font-variant-numeric:tabular-nums}
+.ops-stat small,.gd-highlight small{color:var(--ds-muted)!important;font-size:12px!important}
+.ops-stat.attention{border-color:#e9b45b40!important}
+.ops-stat.attention strong{color:var(--ds-warn)!important}
+.ops-stat.good strong{color:var(--ds-text)!important}
+
+/* Jobs list */
+.job{padding:12px 16px!important;border-left-width:1px!important;position:relative}
+.job:hover{background:var(--ds-surface-2)!important}
+.job.success,.job.failed,.job.running,.job.interrupted,.job.cancelled{border-left:1px solid var(--ds-border)!important}
+.job::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:2px;border-radius:0 2px 2px 0;background:var(--ds-border-strong)}
+.job.success::before{background:var(--ds-ok)}.job.failed::before{background:var(--ds-bad)}.job.running::before{background:var(--ds-accent)}
+.job.selected,.job.active{border-color:var(--ds-accent)!important;background:var(--ds-surface-2)!important}
+
+/* Logs and raw output keep a monospace face; plain result messages do not. */
+pre,#job-log{font-family:var(--ds-mono)!important;font-size:12px!important;background:#080b10!important;border:1px solid var(--ds-border)!important;border-radius:var(--ds-radius)!important;color:var(--ds-text-2)!important}
+pre:empty::before{content:"—";color:var(--ds-muted)}
+pre[id$="-result"]{font-family:var(--ds-font)!important;font-size:13px!important;min-height:0!important;padding:12px!important;background:var(--ds-surface-2)!important;white-space:pre-wrap}
+
+/* ---------- Buttons ---------- */
+button,.button-link,.gsh-ca-btn,a.button,input[type=submit]{
+  font:500 13px/1 var(--ds-font)!important;letter-spacing:0!important;min-height:36px;padding:0 16px!important;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:var(--ds-radius-sm)!important;
+  background:var(--ds-surface-3)!important;border:1px solid var(--ds-border-strong)!important;color:var(--ds-text)!important;
+  box-shadow:none!important;filter:none!important;transform:none!important;text-decoration:none!important;transition:background-color .14s var(--ds-ease),border-color .14s var(--ds-ease),color .14s var(--ds-ease),transform .14s var(--ds-ease)}
+button:hover,.button-link:hover,.gsh-ca-btn:hover{background:#223040!important;border-color:#3b4a5c!important}
+button:active:not(:disabled),.button-link:active{transform:scale(.98)!important}
+button.primary,button.good,.gsh-ca-btn.primary,.button-link.primary{background:var(--ds-accent)!important;border-color:var(--ds-accent)!important;color:var(--ds-accent-ink)!important}
+button.primary:hover,button.good:hover,.gsh-ca-btn.primary:hover{background:var(--ds-accent-strong)!important;border-color:var(--ds-accent-strong)!important}
+button.secondary,.gsh-ca-btn.secondary{background:transparent!important;border-color:var(--ds-border-strong)!important;color:var(--ds-text-2)!important}
+button.secondary:hover{background:var(--ds-surface-2)!important;color:var(--ds-text)!important}
+button.danger,.gsh-ca-btn.danger,button.bad{background:transparent!important;border-color:#f0727259!important;color:var(--ds-bad)!important}
+button.danger:hover,button.bad:hover{background:var(--ds-bad-soft)!important;border-color:var(--ds-bad)!important}
+button.small,button.mini,.gsh-ca-btn.small,button.compact{min-height:28px;padding:0 12px!important;font-size:12px!important}
+button:disabled,button[disabled]{opacity:.45!important;cursor:not-allowed!important}
+#primary-navigation .nav-group button,.nav-menu-button,.command-trigger{min-height:0}
+.actions,.welcome-actions,.gsh-ca-actions,.toolbar{gap:8px!important;align-items:center}
+
+/* ---------- Forms ---------- */
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),select,textarea{
+  font:14px/1.4 var(--ds-font)!important;background:#0c1118!important;border:1px solid var(--ds-border-strong)!important;
+  border-radius:var(--ds-radius-sm)!important;color:var(--ds-text)!important;min-height:36px;padding:8px 12px!important;box-shadow:none!important}
+input::placeholder,textarea::placeholder{color:var(--ds-muted)!important}
+input:hover,select:hover,textarea:hover{border-color:#3b4a5c!important}
+input:focus,select:focus,textarea:focus{border-color:var(--ds-accent)!important;outline:2px solid transparent!important;outline-offset:2px;box-shadow:0 0 0 2px #3fd0b680!important}
+select{appearance:none;-webkit-appearance:none;padding-right:32px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238592a3' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 12px center!important}
+label,.field span{color:var(--ds-text-2)!important;font-size:13px!important;font-weight:500!important}
+input[type=checkbox],input[type=radio]{accent-color:var(--ds-accent);width:16px;height:16px}
+.check-row{color:var(--ds-text-2)!important;font-weight:500!important}
+textarea{min-height:90px}
+
+/* File inputs: native control hidden behind a French button (see ui_polish.js). */
+.ds-file{position:relative;display:flex;align-items:center;gap:8px;min-height:36px;padding:4px;border:1px dashed var(--ds-border-strong);border-radius:var(--ds-radius-sm);background:#0c1118}
+/* The real file input stays in the tab order but takes no room: later rules gave it
+   « width:100% » and, placed against the page, it widened Sources on a phone. */
+.ds-file input[type=file]{position:absolute!important;inset:0 auto auto 0;width:1px!important;height:1px!important;min-width:0!important;min-height:0!important;padding:0!important;border:0!important;margin:0!important;opacity:0;clip-path:inset(50%);pointer-events:none}
+.ds-file .ds-file-button{min-height:28px;padding:0 12px!important;font-size:13px!important;cursor:pointer}
+.ds-file .ds-file-name{color:var(--ds-muted);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ds-file.has-file .ds-file-name{color:var(--ds-text)}
+
+/* ---------- Notices ---------- */
+.info-box,.compact-info,.warn,.warning,.warn-card,.error,.error-card,.provider-trust,#overview-security,.gsh-ca-sync{
+  border:1px solid var(--ds-border)!important;border-left:3px solid var(--ds-info)!important;background:var(--ds-info-soft)!important;
+  border-radius:var(--ds-radius)!important;color:var(--ds-text-2)!important;padding:12px 16px!important;box-shadow:none!important}
+.info-box b,.info-box strong,.compact-info strong{color:var(--ds-text)!important}
+.warn,.warning,.warn-card,#overview-security{border-left-color:var(--ds-warn)!important;background:var(--ds-warn-soft)!important;color:var(--ds-text-2)!important}
+.error,.error-card{border-left-color:var(--ds-bad)!important;background:var(--ds-bad-soft)!important;color:var(--ds-text-2)!important}
+
+/* ---------- States and tags ---------- */
+/* 0.1.397: a state is a dot and its words; a tag is quiet text. No outlined pill. */
+.status-pill,.gsh-ca-badge{display:inline-flex!important;align-items:center;gap:8px;font:500 12px/16px var(--ds-font)!important;letter-spacing:0!important;border:0!important;border-radius:0!important;padding:0!important;background:transparent!important;color:var(--ds-text-2)!important;box-shadow:none!important;text-transform:none!important;white-space:nowrap}
+.status-pill::before,.gsh-ca-badge::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--ds-muted)}
+.status-pill:is(.ok,.success,.good,.published,.unchanged)::before,.gsh-ca-badge.auto::before{background:var(--ds-ok)}
+.status-pill:is(.warning,.warn,.deferred_busy,.busy_retry_running,.interrupted)::before,.gsh-ca-badge.unmatched::before{background:var(--ds-warn)}
+.status-pill:is(.error,.failed,.bad,.publish_failed)::before{background:var(--ds-bad)}
+.status-pill:is(.running,.info,.queued,.retry_running,.retry_pending)::before,.gsh-ca-badge.composite::before{background:var(--ds-accent)}
+.badge,.gsh-ca-meta .pill,.pill{font:400 12px/16px var(--ds-mono)!important;letter-spacing:0!important;border:0!important;border-radius:0!important;padding:0!important;background:transparent!important;color:var(--ds-muted)!important;box-shadow:none!important;text-transform:none!important}
+
+/* ---------- Disclosures ---------- */
+details.settings-disclosure,details.help-disclosure,details.update-disclosure,details.source-config-details,details.system-source-details,details.source-advanced{
+  border:1px solid var(--ds-border)!important;border-radius:var(--ds-radius)!important;background:var(--ds-surface)!important;box-shadow:none!important}
+details>summary{cursor:pointer;color:var(--ds-text)!important;font-weight:500!important;font-size:14px!important;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary:hover{color:var(--ds-accent)!important}
+.settings-summary small,.settings-summary .muted{font-weight:500!important}
+
+/* ---------- Status messages from ui_polish.js ---------- */
+[data-ds-state]{position:relative}
+[data-ds-state]::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px;background:var(--ds-muted)}
+[data-ds-state=ok]::before{background:var(--ds-ok)}
+[data-ds-state=error]::before{background:var(--ds-bad)}
+[data-ds-state=warn]::before{background:var(--ds-warn)}
+[data-ds-state=busy]::before{background:var(--ds-accent);animation:ds-pulse 1.2s ease-in-out infinite}
+@keyframes ds-pulse{50%{opacity:.35}}
+
+/* ---------- Tables ---------- */
+table{border-collapse:collapse;width:100%}
+th{color:var(--ds-muted);font-size:12px;font-weight:500;text-align:left;border-bottom:1px solid var(--ds-border);padding:8px 12px}
+td{border-bottom:1px solid var(--ds-border);padding:8px 12px;color:var(--ds-text-2)}
+tr:hover td{background:#ffffff05}
+
+/* ---------- Dialogs ---------- */
+dialog,.command-dialog,.gsh-ca-modal>div{background:var(--ds-surface)!important;border:1px solid var(--ds-border-strong)!important;border-radius:var(--ds-radius-lg)!important;color:var(--ds-text)!important;box-shadow:0 24px 64px #000a!important}
+dialog::backdrop{background:#04070bb3;backdrop-filter:blur(3px)}
+
+/* ---------- Small screens ---------- */
+@media(max-width:750px){
+  .ops-stat strong,.gd-highlight strong{font-size:24px!important}
+  .welcome-panel h2{font-size:18px!important}
+  button,.button-link{min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Navigation entries are list items, not centred buttons. */
+#primary-navigation .nav-group button{display:flex!important;width:100%!important;justify-content:flex-start!important;text-align:left!important;padding:8px 12px!important;gap:10px!important;min-height:36px!important;margin:2px 0!important;border-radius:var(--ds-radius)!important;white-space:normal;overflow:visible;font:500 14px/1.25 var(--ds-font)!important}
+#primary-navigation .nav-group button .shell-icon{flex:0 0 18px;width:18px;height:18px}
+.nav-group{margin:24px 0 0!important}
+.nav-group:first-child{margin-top:16px!important}
+.nav-group-label{padding:0 12px 8px!important}
+/* "good" marks the recommended action in a row: visible, not a second primary. */
+button.good,.gsh-ca-btn.good{background:var(--ds-accent-soft)!important;border-color:#3fd0b659!important;color:var(--ds-accent-strong)!important}
+button.good:hover{background:#3fd0b62e!important;border-color:var(--ds-accent)!important;color:var(--ds-accent-strong)!important}
+.source-help>summary{font-weight:500!important;color:var(--ds-text-2)!important;font-size:13px!important}
+
+/* Empty notices are placeholders filled later: no empty bars. */
+.info-box:empty,.compact-info:empty,.warn:empty,.warning:empty,.error:empty,.gsh-ca-sync:empty{display:none!important}
+/* Clients & API: same single-title rule as the other pages. */
+.gd-hero{background:transparent!important;border:0!important;padding:0!important;margin-bottom:16px!important;min-height:0!important;box-shadow:none!important;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gd-hero .eyebrow,.gd-hero h2{display:none!important}
+.gd-hero p{margin:0!important;color:var(--ds-muted)!important;font-size:14px!important}
+/* Sub-page switchers read as a segmented control. */
+.gd-navigation{background:transparent!important;border:0!important;border-bottom:1px solid var(--ds-border)!important;padding:0 0 12px!important;gap:8px!important;box-shadow:none!important;backdrop-filter:none!important}
+.gd-navigation button{background:transparent!important;border-color:transparent!important;color:var(--ds-muted)!important}
+.gd-navigation button:hover{color:var(--ds-text)!important;background:var(--ds-surface-2)!important}
+.gd-navigation button[aria-pressed=true]{background:var(--ds-accent-soft)!important;color:var(--ds-accent-strong)!important;border-color:#3fd0b640!important}
+.quick-actions,.section-local-nav{background:transparent!important;border:0!important;padding:0!important}
+/* Forms read best at a bounded width. */
+.publisher,#publisher .card{max-width:980px}
+
+/* Page-level containers are not cards: no double frame around cards. */
+.rom-system-panel,.gd-panel{background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important}
+.gd-panel>.card,.gd-panel .gd-panel-heading{margin-top:0}
+
+/* Buttons used as cards or rows keep a reading layout, not the button one. */
+button.discover-card,button.gsh-ca-kpi,button.command-result{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;text-align:left!important;font:400 13px/1.45 var(--ds-font)!important;min-height:0!important;white-space:normal!important}
+button.discover-card{padding:0!important;overflow:hidden;background:var(--ds-surface)!important;border:1px solid var(--ds-border)!important;border-radius:var(--ds-radius-lg)!important}
+button.discover-card:hover{border-color:var(--ds-accent)!important;background:var(--ds-surface-2)!important}
+button.discover-card b,button.discover-card strong,button.discover-card h3{font-weight:500!important;font-size:14px!important;line-height:1.3!important}
+button.gsh-ca-kpi{flex-direction:row!important;align-items:baseline!important;gap:8px!important;padding:8px 16px!important}
+button.command-result{padding:8px 12px!important}
+
+.health-failure-reason{grid-column:1/-1;color:var(--ds-text-2)!important;background:var(--ds-bad-soft);border-left:3px solid var(--ds-bad);border-radius:var(--ds-radius);padding:8px 12px;font-size:13px}
+
+/* ---------- Catalogue (0.1.356): Parcourir · Identités · Réglages ---------- */
+#primary-navigation button[data-catalog-pane][hidden]{display:none!important}
+.catalog-subnav{display:inline-flex;flex-wrap:wrap;gap:4px;margin:-4px 0 20px;padding:4px;border:1px solid var(--ds-border);border-radius:var(--ds-radius);background:var(--ds-surface)}
+.catalog-subnav button{min-height:32px;padding:0 16px!important;border:0!important;border-radius:var(--ds-radius-xs)!important;background:transparent!important;color:var(--ds-text-2)!important;font-weight:500;box-shadow:none!important}
+.catalog-subnav button:hover{background:var(--ds-surface-3)!important;color:var(--ds-text)!important}
+.catalog-subnav button.active,.catalog-subnav button[aria-selected=true],.catalog-subnav button[aria-current=page]{background:var(--ds-accent-soft)!important;color:var(--ds-text)!important;box-shadow:inset 0 -2px 0 var(--ds-accent)!important}
+/* Four entries since BIOS & firmwares joined the Catalogue: on a phone they share the width
+   and wrap two by two instead of leaving one alone on its line. */
+@media(max-width:560px){.catalog-subnav{display:flex;width:100%}.catalog-subnav button{flex:1 1 calc(50% - 4px);padding:0 12px!important}}
+.catalog-subnav button:focus-visible{box-shadow:var(--ds-focus)!important}
+#catalog-settings>.card{margin-bottom:16px}
+
+/* ==========================================================================
+   0.1.394 — interface audit. Method: « unslop » by Damir Sokolovsky (@heydamir),
+   CC BY 4.0, https://github.com/heydamir/unslop — polish mode: only what the audit found.
+   Same palette, type and layout; no function, text block or section removed.
+   ========================================================================== */
+
+/* Tab changes and in-page links land below the sticky header. The browser scrolled the
+   section itself to the top, under the header: the first lines of Santé, Clients & API,
+   Identités and BIOS were hidden. */
+html{scroll-padding-top:104px}
+@media(max-width:750px){html{scroll-padding-top:112px}}
+
+/* A title focused by script (screen readers) shows no ring; keyboard focus keeps it. */
+#app-main:focus,#app-main:focus-visible,:is(h1,h2,h3)[tabindex="-1"]:focus,:is(h1,h2,h3)[tabindex="-1"]:focus-visible{outline:0!important;box-shadow:none!important}
+
+/* Section labels: sentence case, no tracking. */
+.nav-group-label,.eyebrow,.section-intro .eyebrow,.welcome-panel .eyebrow,.kpi-group h3{text-transform:none!important;letter-spacing:0!important}
+.kpi-group h3{font-size:13px!important;font-weight:500!important;color:var(--ds-text-2)!important}
+
+/* One weight scale, no 700-900. 0.1.397: 400 text, 500 labels, actions and emphasis, 600 titles. */
+b,strong,.gsh-ca-title,.gsh-ca-progress-label,.gsh-ca-badge,.ux-guide-dot,.ux-guide b,#identities b,#publisher b{font-weight:500!important}
+.skip-link{font-weight:500!important}
+
+/* The two panels that kept a gradient wash and a drop shadow join the other surfaces. */
+.welcome-panel,#overview .welcome-panel{background:var(--ds-surface)!important;min-height:0!important;box-shadow:none!important}
+.gsh-ca-panel{background:var(--ds-surface)!important;border:1px solid var(--ds-border)!important;border-radius:var(--ds-radius-lg)!important;box-shadow:none!important}
+.gsh-ca-guide{background:var(--ds-info-soft)!important;border:1px solid var(--ds-border)!important;border-left:3px solid var(--ds-info)!important;border-radius:var(--ds-radius)!important;color:var(--ds-text-2)!important}
+.gsh-ca-guide b{color:var(--ds-text)!important}
+#identities .provider-card{background:var(--ds-surface)!important;border-color:var(--ds-border)!important}
+
+/* Spacing: a card followed by its toolbar, and a folded section's title, breathe. */
+#exports>.card+button,#exports>.card+.toolbar{margin-top:16px}
+details.system-source-details{padding:0!important;margin-top:24px!important}
+details.system-source-details>summary{padding:12px 16px}
+details.system-source-details[open]>summary{border-bottom:1px solid var(--ds-border)}
+details.system-source-details>:not(summary){margin-left:16px!important;margin-right:16px!important}
+details.system-source-details>:last-child:not(summary){margin-bottom:16px!important}
+
+/* Phones: the jobs list stays inside the screen, the tools menu too. */
+#jobs .split>*{min-width:0}
+#jobs-list,.job{max-width:100%}
+.job{overflow-wrap:anywhere}
+@media(max-width:750px){
+  /* The job list scrolls on its own so the log stays within reach under it. */
+  #jobs-list{max-height:45vh;overflow:auto}
+  #job-log{min-height:50vh}
+  /* The header state is a dot on a phone (0.1.202); 0.1.308 gave it back a text size,
+     which showed « … » inside the dot. */
+  .workspace-tools .status-pill{font-size:0!important;line-height:0!important;padding:0!important;gap:0!important;width:28px;min-width:28px;height:28px;justify-content:center;overflow:hidden}
+  /* The tools menu opened from the middle of the row and left the screen: on a phone it
+     takes the width of the panel, under the row of buttons. */
+  .gsh-ca-head{position:relative}
+  .gsh-ca-tools{position:static!important}
+  .gsh-ca-tools-menu{left:0!important;right:0!important;width:auto!important;max-width:none!important}
+  .gsh-ca-tools-menu .gsh-ca-btn{width:100%!important;max-width:100%!important;white-space:normal!important;min-height:38px;height:auto!important;padding-top:8px!important;padding-bottom:8px!important;line-height:1.3!important}
+}
+
+/* Motion: a tab appears, it does not travel; nothing moves for a reader who asked for calm. */
+.tab{animation-duration:.12s!important}
+@keyframes tab-enter{from{opacity:.6}to{opacity:1}}
+html{scroll-behavior:auto}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* One title per page on Sources and BIOS too: the header names the page, the in-page
+   title stays for screen readers. */
+.system-heading h2,.sources-heading h2{position:absolute!important;width:1px!important;height:1px!important;margin:0!important;padding:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+.system-heading p.muted,.sources-heading p.muted{margin:0!important;font-size:14px!important}
+
+/* Identities: the progress block and the quick-access label on the common palette. */
+.gsh-ca-progress-wrap{background:var(--ds-surface-2)!important;border:1px solid var(--ds-border)!important;border-radius:var(--ds-radius)!important}
+.gsh-ca-progress{background:var(--ds-surface-3)!important}
+.gsh-ca-progress>span{background:var(--ds-ok)!important}
+.section-local-nav>span{font-size:12px!important;font-weight:500!important;letter-spacing:0!important;color:var(--ds-muted)!important}
+
+/* Small print stays readable: the help under a setting was 10.4 px, a card note 10.8 px. */
+label small,.field small{font-size:12px!important;line-height:1.45!important}
+.discover-card-body small{font-size:12px!important}
+code,kbd{font-size:12px!important}
+.gsh-ca-sync{font-weight:500!important}
+
+/* Tools menu on the common palette. */
+.gsh-ca-tools-menu{background:var(--ds-surface-2)!important;border:1px solid var(--ds-border-strong)!important;border-radius:var(--ds-radius)!important;box-shadow:0 12px 32px #0008!important}
+.gsh-ca-tools summary{border-color:var(--ds-border-strong)!important;border-radius:var(--ds-radius-sm)!important;color:var(--ds-text)!important}
+
+/* Keyboard focus is always visible. Earlier surface rules (« box-shadow:none » on job
+   rows, cards used as buttons, form fields) cancelled the ring: 21 of the first 26 stops
+   of the Jobs page showed nothing. */
+:is(a,button,summary,select,input,textarea,[role=button],[role=tab],[tabindex]:not([tabindex="-1"])):focus-visible:not(#_):not(#__){outline:2px solid transparent!important;outline-offset:2px;box-shadow:var(--ds-focus)!important}
+:is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),select,textarea):focus:not(#_):not(#__){border-color:var(--ds-accent)!important;box-shadow:0 0 0 2px #3fd0b680!important}
+/* A summary inside a card that clips its overflow lost the outer ring: the ring is drawn
+   inside the control instead (one more id step than the common ring above). */
+details.source-config-details>summary:focus-visible:not(#_):not(#__):not(#___),
+details.source-advanced>summary:focus-visible:not(#_):not(#__):not(#___),
+details.source-help>summary:focus-visible:not(#_):not(#__):not(#___){box-shadow:inset 0 0 0 2px var(--ds-accent)!important}
+/* Windows high contrast: the current page and the chosen language keep a visible mark
+   (backgrounds and inset shadows are dropped in that mode). */
+@media(forced-colors:active){#primary-navigation .nav-group button[aria-current=page]{outline:2px solid Highlight!important}.language-switch button[aria-pressed=true],[aria-pressed=true]{outline:1px solid Highlight}}
+
+/* ==========================================================================
+   0.1.397 — second interface pass, run with the « unslop » skill by Damir Sokolovsky
+   (@heydamir), CC BY 4.0, https://github.com/heydamir/unslop — polish mode again: the
+   audit measured every view, only what it found is changed. Same palette, family, layout;
+   no control, text block or section removed.
+   Direction: an instrument for one operator. Quiet chrome; a state is a dot and its words.
+   ========================================================================== */
+
+/* Type: three sizes of small text had drifted to half pixels, small text was tracked
+   tighter, figures did not line up. One scale (12, 13, 14, 16, 18, 20, 28), no tracking,
+   tabular figures everywhere (set on body above). */
+/* (a « font » shorthand resets the figure style, so it is stated for every element.) */
+body :is(#app-sidebar,.workspace-header,#app-main,dialog,.command-dialog) *{letter-spacing:0!important;font-variant-numeric:tabular-nums!important}
+.side-brand span,.sidebar-footer,.sidebar-footer span,.sidebar-footer .version-badge,.workspace-tools .status-pill,.command-result small,.command-dialog-footer,
+.section-local-nav button,.settings-summary small,.ux-unsaved-button,.source-save-indicator,.ux-guide-step small,.ux-guide-step button,.ux-reveal-secret,
+.source-status .status-pill,#overview .ops-stat small,.gd-highlight small,.overview-detail-row small,.gsh-ca-file-meta,.gsh-ca-file-actions .gsh-ca-btn,.system-asset-path,.system-asset-hash,.system-asset-technical{font-size:12px!important}
+.discover-card-body,.discover-rom-metrics span{font-size:13px!important}
+.discover-rom-summary p,#command-query{font-size:14px!important}
+.gd-metrics>summary,.hydra-snapshot-box h3,#sources .grid .card[data-plugin]>.switch :is(h2,h4),.system-asset-card h3,.system-source-details>summary,.system-source-card h3{font-size:16px!important}
+.gd-panel-heading h3,.gd-api-grid h3,.sources-heading h2,.system-heading h2,.export-group>h2{font-size:20px!important}
+.discover-rom-metrics strong{font-size:28px!important;font-weight:500!important}
+small,.small,.ux-setting-status,.discover-card-body small,.asset-evidence{font-size:12px!important}
+.gsh-ca-meta,.source-field-count{font:400 12px/16px var(--ds-mono)!important;color:var(--ds-muted)!important}
+.gsh-ca-title{font-size:16px!important;line-height:1.3!important}
+.gsh-ca-muted,#overview-security{font-size:14px!important}
+.gsh-ca-head h2,.gsh-ca-head h3,#gsh-ca-total,.source-section-title,#sources h3,.card h3{font-size:16px!important}
+.gsh-ca-kpi strong{font-size:20px!important;font-weight:500!important}
+.gsh-ca-kpi span{white-space:nowrap}
+.settings-chevron{font-size:16px!important;color:var(--ds-muted)!important}
+.schedule-editor h2,.publisher h2,#health h2,#maintenance h2,#exports h2,#automation h2{font-size:16px!important}
+
+/* Colour: 38 text colours for three roles. Every near-white, blue-grey and tinted grey of
+   the older layers takes its role; a hue is kept only where it states something. */
+#gsh-catalog-admin,.gsh-ca-head h2,.gsh-ca-head h3,.gsh-ca-kpi strong,.gsh-ca-title,.gsh-ca-progress-label,.publish-files>b,.ux-guide-step strong,
+.source-section-title,.discover-rom-metrics strong,.identity-stat b,.kpi-group b,.card strong{color:var(--ds-text)!important}
+.schedule-meta,.health-meta,.gamedeck-event-meta,.overview-detail-row,.check-row span,.gsh-ca-kpi span,.ux-setting-status,.provider-state{color:var(--ds-text-2)!important}
+.source-status,.asset-evidence,.settings-summary small,.ux-guide-step small,.source-section-title span,.identity-stat.zero b,.identity-stat span{color:var(--ds-muted)!important}
+.ops-stat.attention strong{color:var(--ds-warn)!important}
+strong.warn,b.warn{color:var(--ds-warn)!important}
+
+/* Surfaces: no hue gradient, no coloured shadow, no glow, no frosted bar. */
+.discover-cover{background:var(--ds-surface-3)!important;color:var(--ds-muted)!important}
+.identity-stat,.kpi-group{background:var(--ds-surface-2)!important}
+.brand-logo,.brand-symbol{box-shadow:none!important;filter:none!important}
+.sidebar-online-dot{box-shadow:none!important;width:8px!important;height:8px!important;border-radius:50%!important;background:var(--ds-ok)!important}
+.workspace-header{background:var(--ds-bg)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+#publisher .actions,.publisher .actions,.actions{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important}
+.gsh-ca-cover{box-shadow:none!important}
+.gsh-ca-cover.ph{background:var(--ds-surface-3)!important;border:1px solid var(--ds-border)}
+
+/* Two hairlines for every frame. */
+.qtrack,.gsh-ca-game,.overview-detail-row,details.system-asset-technical,.identity-stat,.kpi-group,.ux-guide-step,
+.publish-files,.hydra-snapshot-box,.provider-state,.actions{border-color:var(--ds-border)!important}
+.ux-guide-dot{border-color:var(--ds-border-strong)!important;border-radius:50%!important}
+
+/* Radius by size: 4 tags and keys, 8 controls and inner blocks, 12 cards. */
+.ux-guide-step,.publish-files,.provider-state,.hydra-snapshot-box,.skip-link,.identity-stat,.kpi-group,.qtrack,details.system-asset-technical,
+#publisher .actions,.publisher .actions{border-radius:var(--ds-radius)!important}
+.gsh-ca-game{border-radius:var(--ds-radius-lg)!important;padding:12px!important}
+.gsh-ca-cover{border-radius:var(--ds-radius-xs)!important}
+.gsh-ca-list{gap:8px!important}
+
+.settings-chevron,.gsh-ca-progress,.gsh-ca-progress>span{border-radius:var(--ds-radius-xs)!important}
+input[type=file]{border-radius:var(--ds-radius)!important;border-color:var(--ds-border-strong)!important}
+
+/* Spacing: the values the audit found off the 4 px grid (5, 7, 9, 11, 13, 15, 17 px and
+   layout paddings of 10, 14 and 18 px), each brought to the nearest step that keeps its
+   group tighter than the gap around it. */
+.workspace-tools{gap:8px!important}
+.workspace-header{padding-top:8px!important;padding-bottom:8px!important}
+.skip-link{padding:8px 16px!important}
+.side-brand{padding:16px 12px!important}
+.sidebar-footer{padding-top:16px!important;gap:8px!important;flex-wrap:nowrap!important}
+.sidebar-footer span{white-space:nowrap}
+#primary-navigation{gap:0!important}
+.overview-detail-row{padding-top:12px!important;padding-bottom:12px!important}
+.overview-detail-list,.card>p.muted{margin-top:16px!important}
+#ops-stat-grid,.ops-stat-grid{gap:16px!important;margin-bottom:20px!important}
+.ops-stat{gap:8px!important}
+.card>h2{margin-bottom:8px!important}
+.welcome-panel{gap:24px!important}
+#overview-security{margin-top:12px!important}
+.quick-actions{margin-top:16px!important;margin-bottom:20px!important}
+.actions{margin-top:16px!important;padding-top:8px!important}
+#sources .grid .card[data-plugin],.hydra-snapshot-box,pre,#job-log{padding:16px!important}
+.source-filter-bar,.hydra-snapshot-box{margin-bottom:16px!important}
+.sources-heading,.split,.provider-grid,.discover-grid,.gd-highlights{gap:16px!important}
+.toolbar.sources-toolbar,label.check-row{margin-bottom:12px!important}
+h3.source-section-title{margin-top:24px!important;margin-bottom:8px!important}
+details.source-config-details,details.source-advanced{margin-top:8px!important}
+details.source-config-details>summary,details.gsh-ca-tools>summary,details.source-advanced>summary{padding:8px 12px!important}
+details.source-help>p,pre[id$="-result"]{margin-top:12px!important;margin-bottom:12px!important}
+label.field{margin-top:16px!important;margin-bottom:16px!important}
+label.field>span,.ds-file,.ds-file-button{margin-bottom:4px!important}
+label.field>input,input.enabled,input#schedule-enabled{margin-top:4px!important;margin-bottom:4px!important}
+label.field small,small.muted,.gsh-ca-muted,select#rom-system-platform{margin-top:4px!important}
+label.source-filter-enabled{gap:8px!important}
+label.check-row{padding-top:4px!important;padding-bottom:4px!important}
+button.ux-reveal-secret,.qrow{margin-top:8px!important}
+.job{margin-bottom:8px!important}
+.publish-files{padding-left:16px!important;padding-right:16px!important}
+.ux-publish-guide{margin-top:16px!important;margin-bottom:24px!important}
+.ux-publish-checks{gap:12px!important;margin-top:16px!important}
+.ux-publish-head{gap:16px!important}
+.ux-guide-step>div,summary.settings-summary>span,article.system-asset-card{gap:4px!important}
+summary.settings-summary{padding:16px!important}
+.gsh-ca-panel{padding:16px!important}
+.gsh-ca-guide{padding:16px!important}
+.gsh-ca-guide>p{margin-top:4px!important}
+#gsh-catalog-admin,.gd-navigation,.export-group{margin-bottom:24px!important}
+.export-group>h2{margin-top:12px!important}
+.gsh-ca-meta,.health-meta{row-gap:4px!important}
+.gsh-ca-filters{padding-top:4px!important}
+.identity-stat{padding:8px 12px!important}
+.kpi-group,.export{padding-top:12px!important;padding-bottom:12px!important}
+details.system-asset-notes,details.system-asset-technical{margin-bottom:4px!important}
+#gsh-catalog-admin .gsh-ca-btn,#sources .card[data-plugin]>.actions button{min-height:36px!important}
+.side-brand span,.gsh-ca-title,.ux-publish-head h2,.system-asset-card h3{margin-top:4px!important}
+input[type=checkbox],input[type=radio]{margin-top:4px!important;margin-bottom:4px!important}
+.card>h2,#health h2,#maintenance h2,#catalog-settings h2{margin-bottom:8px!important}
+#rom-system-source,#rom-system-emulator,#rom-system-type{margin-top:4px!important}
+#publisher .publish-files{margin-bottom:12px!important}
+.gsh-ca-filters,.system-quick-filters,.section-local-nav{gap:8px!important}
+.source-status{row-gap:4px!important}
+.kpi-group{padding-left:16px!important;padding-right:16px!important}
+.export{margin-bottom:8px!important}
+#publisher details.settings-disclosure{margin-top:16px!important}
+#rom-system-query,details.system-asset-notes{margin-top:4px!important}
+.qrow,#overview h2,#publisher h2{margin-bottom:8px!important}
+.system-asset-card>h3{margin-bottom:4px!important}
+.card.publisher{margin-bottom:12px!important}
+#gsh-catalog-admin .gsh-ca-btn.small,.gsh-ca-file-actions .gsh-ca-btn{min-height:28px!important}
+
+/* The page search is a control like the others, with its key cap. */
+.command-trigger{min-height:32px!important;padding:0 12px!important;gap:8px!important;border-radius:var(--ds-radius)!important;font-size:13px!important}
+.command-trigger kbd{padding:0 4px!important;line-height:16px}
+
+/* The header state on a phone: its dot alone, centred. */
+.workspace-tools .status-pill{max-width:260px;overflow:hidden;text-overflow:ellipsis}
+.workspace-tools .status-pill::before{position:static!important;inset:auto!important}
+.sidebar-footer .badge{margin-left:auto}
+@media(max-width:750px){.workspace-tools .status-pill{font-size:0!important;line-height:0!important;gap:0!important;width:28px;min-width:28px;max-width:28px;height:28px;justify-content:center;overflow:hidden}}
+
+/* Motion: one curve, colour and surface on hover, a slight press; nothing travels. */
+a,summary,input,select,textarea,.card,.job,button.discover-card,#primary-navigation .nav-group button{transition:background-color .14s var(--ds-ease),border-color .14s var(--ds-ease),color .14s var(--ds-ease)!important}
+.card:hover,.job:hover,button.discover-card:hover,.gsh-ca-kpi:hover,.ops-stat:hover{transform:none!important}
+
+/* 0.1.407: source extensions panel (Sources page). */
+details.source-packages{margin:0 0 16px!important;padding:12px 16px!important}
+details.source-packages>summary{cursor:pointer;padding:4px 0}
+.source-packages-body{display:grid;gap:12px;margin-top:12px}
+.source-package-import{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;align-items:start}
+.source-packages-body>*{min-width:0}
+.source-package-import .source-package-submit{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0!important;padding-top:12px;border-top:1px solid var(--ds-border)}
+.source-package-import input[type=file]{width:100%;min-height:40px}
+.source-package-import .field>span{display:block;min-height:20px}
+.source-package-import .field small{display:block;margin-top:4px}
+.source-packages-list{overflow-x:auto}
+.source-packages-table td.actions{white-space:nowrap;text-align:right}
+.source-packages-table code{font-size:12px}
+
+/* 0.1.408: one-time account sign-in in a source's settings. */
+.source-account{border-top:1px solid var(--ds-border);margin-top:12px;padding-top:12px}
+.source-account-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.source-account .actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.account-captcha{margin-top:12px;display:grid;gap:8px}
+.account-captcha-frame{position:relative;display:inline-block;max-width:100%;justify-self:start}
+.account-captcha-image{display:block;cursor:crosshair;border:1px solid var(--ds-border);border-radius:8px;background:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+.account-captcha-trace{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.account-captcha-trace polyline{fill:none;stroke:var(--ds-accent,#3fd0b6);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.account-captcha-image:focus-visible{outline:2px solid var(--ds-accent,currentColor);outline-offset:2px}
+
+/* 0.1.408: chosen source names, export of a selection. */
+.source-rename{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:end;margin:8px 0 12px}
+.source-rename small{grid-column:1/-1}
+.source-original-name{margin-left:8px}
+.source-packages-selection{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+
+/* 0.1.409: FR/EN switch in the header. */
+.language-switch{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--ds-border);border-radius:var(--ds-radius-sm);background:var(--ds-surface)}
+.language-switch button{min-height:28px;padding:0 10px!important;border:0!important;border-radius:var(--ds-radius-xs)!important;background:transparent!important;color:var(--ds-text-2)!important;font-size:12px!important}
+.language-switch button:hover{background:var(--ds-surface-3)!important;color:var(--ds-text)!important}
+.language-switch button[aria-pressed="true"]{background:var(--ds-accent-soft)!important;color:var(--ds-text)!important;box-shadow:inset 0 -2px 0 var(--ds-accent)!important}
+.language-switch button:focus-visible{box-shadow:var(--ds-focus)!important}
+
+/* 0.1.421: list a source fills itself (Prowlarr/Jackett indexers), ticked by the member. */
+.field-choices{display:grid;gap:8px}
+.field-choices>span{font-weight:500}
+.choices-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.choices-filter{max-width:240px}
+.choices-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:4px 16px;max-height:320px;overflow:auto;padding:8px;border:1px solid var(--ds-border);border-radius:var(--ds-radius);background:var(--ds-surface-2)}
+.choice-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 8px;align-items:start;margin:0;padding:4px 0;font-weight:400}
+.choice-row input{margin-top:3px}
+.choice-detail{grid-column:2;font-size:12px}
+.choices-empty{grid-column:1/-1;margin:0}
+
+/* ==========================================================================
+   0.1.454 — accessibility pass on the stylesheets, run with the « unslop » skill by Damir
+   Sokolovsky (@heydamir), CC BY 4.0, https://github.com/heydamir/unslop — polish mode: same
+   palette, type and layout, no control removed; only what the accessibility audit found.
+   ========================================================================== */
+
+/* Phones: the page title wraps instead of shortening to « Sauvegardes & m… »; the
+   breadcrumb gives it the room (catalogue_01445.css, loaded after, shows it on phones:
+   the rules here are one step more specific). */
+@media(max-width:560px){.workspace-titles h1{white-space:normal!important;overflow:visible;text-overflow:clip;font-size:16px!important;line-height:1.25}.workspace-titles .workspace-breadcrumb{display:none}.workspace-tools .language-switch{padding:2px!important}.workspace-tools .language-switch button{padding:0 8px!important}}
+
+/* Pointer targets: at least 24 px for the small text links and folds, 44 px on a touch
+   screen. The folds take :where() so the 36 px phone rule of the BIOS cards still wins. */
+.link-button,.breadcrumb-link{display:inline-flex;align-items:center;min-height:24px!important}
+:where(details.source-help,details.ops-trace,details.system-asset-notes,details.system-asset-technical)>summary,:where(#rom-system-items .actions) a{display:inline-flex;align-items:center;min-height:24px}
+@media(pointer:coarse){#app-main :is(button,.button-link,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=file])){min-height:44px}.language-switch button{min-height:36px}#app-main input[type=checkbox]{width:20px;height:20px}#sources .card[data-plugin]>.actions button,#gsh-catalog-admin .gsh-ca-btn:not(.small){min-height:44px!important}}
+
+/* The header state is a button (it opens the health page): no button chrome, the same
+   dot and words; on a phone the dot carries a glyph so the state does not rest on colour. */
+#header-live-health{min-height:0;padding:0!important;border:0!important;background:transparent!important;color:var(--ds-text-2)!important;font:500 12px/16px var(--ds-font)!important;border-radius:var(--ds-radius-xs)!important;cursor:pointer}
+#header-live-health:hover{background:transparent!important;color:var(--ds-text)!important}
+@media(max-width:750px){
+  #header-live-health{font-size:0!important;line-height:0!important}
+  .workspace-tools .status-pill:is(.warning,.running,.error)::after{flex:none;margin-left:2px;font:600 12px/1 var(--ds-font);font-variant-numeric:tabular-nums}
+  .workspace-tools .status-pill.warning::after{content:"!";color:var(--ds-warn)}
+  .workspace-tools .status-pill.running::after{content:"…";color:var(--ds-accent)}
+  .workspace-tools .status-pill.error::after{content:"×";color:var(--ds-bad)}
+}
+
+/* Section intros without their eyebrow: the title starts the block, no gap above it. */
+.welcome-panel h2:first-child,.section-intro>div>h2:first-child{margin-top:0!important}
+
+/* Cloudflare solver settings (Sources page). */
+.cf-solver-card{display:grid;gap:12px}
+.cf-solver-card>*{margin-top:0;margin-bottom:0}
+.cf-solver-status{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--ds-text-2);font-size:13px;line-height:20px}
+
+/* Source settings: clear a saved secret, defaults and bounds of a field, a refused value. */
+label.secret-clear{display:inline-flex;align-items:center;gap:8px;margin-top:4px;font-size:12px!important;font-weight:400!important;color:var(--ds-muted)!important}
+.field-default,.field-bounds{display:block;margin-top:4px;font-size:12px!important;line-height:16px;color:var(--ds-muted)!important}
+:is(input,select,textarea).field-invalid:not(#_),.field-invalid:not(#_) :is(input,select,textarea),
+:is(input,select,textarea).field-invalid:focus:not(#_):not(#__),.field-invalid:not(#_):not(#__) :is(input,select,textarea):focus{border-color:var(--ds-bad)!important}
+.ops-confirm .warn.small{margin:8px 0 0;padding:8px 12px!important;font-size:12px!important;line-height:16px}
+
+/* Identities: the console enrichment block is addressed by its own id (it moved there
+   from Parcourir), never through the section around it. */
+#discover-rom-enrichment{margin-bottom:16px}
+

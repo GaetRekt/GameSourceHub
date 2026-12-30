@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="/static/brand/icon.svg?v={{ version }}">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GameSourceHub</title>
+  <link rel="stylesheet" href="/static/style.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/catalog_admin.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/console_202.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/console_203.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/console_204.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/console_212.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/discovery.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/gamedeck.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/workspace_268.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/design.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/ops_445.css?v={{ version }}">
+  <link rel="stylesheet" href="/static/catalogue_01445.css?v={{ version }}">
+</head>
+<body>
+<a href="#app-main" class="skip-link">Aller au contenu</a>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shell-icon-defs" width="0" height="0" style="position:absolute;pointer-events:none"><defs>
+<symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 10h18M8 14h3M8 17h3"/></symbol>
+<symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></symbol>
+<symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M7.5 7h9a4.5 4.5 0 0 1 4.3 3.1l1 6a2 2 0 0 1-3.1 2.1L15.5 16h-7l-3.2 2.2a2 2 0 0 1-3.1-2.1l1-6A4.5 4.5 0 0 1 7.5 7Z"/><path d="M7.5 10v5M5 12.5h5M16 11.5h.01M19 14h.01"/></symbol>
+<symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M5 11a7 7 0 0 1 14 0M3 15v-4a9 9 0 0 1 18 0v3M8 14v-3a4 4 0 0 1 8 0v4M12 11v5M6 17c1 2 3 4 6 5M18 17c-1 2-2 4-4 5"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v4h16v-4"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M3 13h4l3-6 4 11 3-6h4"/><path d="M5 6a6 6 0 0 1 7-2 6 6 0 0 1 7 2"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m0 0L7 8m5-5 5 5M4 17v4h16v-4"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13M8 7h7M8 11h5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</defs></svg>
+<div class="app-shell">
+<aside class="app-sidebar" id="app-sidebar" aria-label="Navigation de GameSourceHub">
+<div class="side-brand"><img class="brand-symbol brand-logo" src="/static/brand/icon.svg?v={{ version }}" width="36" height="36" alt="" aria-hidden="true"><div><strong>GameSourceHub</strong><span>Console de gestion</span></div></div>
+<nav aria-label="Navigation principale" id="primary-navigation"><div class="nav-group"><div class="nav-group-label">Suivi</div><button type="button" data-tab="overview" class="active" title="Vue d’ensemble"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-layout"/></svg><span>Vue d’ensemble</span></button><button type="button" data-tab="jobs" title="Tâches &amp; journaux"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-activity"/></svg><span>Tâches &amp; journaux</span></button><button type="button" data-tab="health" title="Santé des sources"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-heart"/></svg><span>Santé des sources</span></button></div><div class="nav-group"><div class="nav-group-label">Collecte</div><button type="button" data-tab="sources" title="Sources"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-layers"/></svg><span>Sources</span></button><button type="button" data-tab="automation" title="Automatisation"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-calendar"/></svg><span>Automatisation</span></button></div><div class="nav-group"><div class="nav-group-label">Catalogue</div><button type="button" data-tab="discovery" data-catalog-nav data-page-title="Parcourir le catalogue" title="Catalogue"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-book"/></svg><span>Catalogue</span></button><button type="button" data-tab="identities" data-catalog-pane hidden tabindex="-1" aria-hidden="true">Identités</button><button type="button" data-tab="system-assets" data-catalog-pane hidden tabindex="-1" aria-hidden="true">BIOS &amp; firmwares</button><button type="button" data-tab="catalog-settings" data-catalog-pane hidden tabindex="-1" aria-hidden="true">Réglages du catalogue</button></div><div class="nav-group"><div class="nav-group-label">Clients</div><button type="button" data-tab="gamedeck" title="Clients &amp; API"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-gamepad"/></svg><span>Clients &amp; API</span></button></div><div class="nav-group"><div class="nav-group-label">Publication &amp; administration</div><button type="button" data-tab="exports" title="Exports"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-download"/></svg><span>Exports</span></button><button type="button" data-tab="publisher" title="Publication"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-upload"/></svg><span>Publication</span></button><button type="button" data-tab="maintenance" title="Sauvegardes &amp; maintenance"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-shield"/></svg><span>Sauvegardes &amp; maintenance</span></button></div></nav>
+<div class="sidebar-footer"><span class="sidebar-online-dot" aria-hidden="true"></span><span>Instance locale</span><span class="badge version-badge">v{{ version }}</span></div></aside>
+<div class="app-workspace">
+<header class="workspace-header"><div class="workspace-title-line"><button type="button" class="nav-menu-button" id="nav-menu-button" aria-controls="app-sidebar" aria-expanded="false" aria-label="Ouvrir la navigation"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-menu"/></svg></button><div class="workspace-titles"><span class="workspace-breadcrumb" id="workspace-breadcrumb">Suivi</span><h1 id="workspace-page-title" tabindex="-1">Vue d’ensemble</h1></div></div><div class="workspace-tools"><button type="button" class="command-trigger" id="command-trigger" aria-haspopup="dialog" aria-controls="command-dialog"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg><span>Rechercher une page</span><kbd>Ctrl K</kbd></button><button type="button" id="ux-unsaved-button" class="ux-unsaved-button" hidden aria-live="polite">0 modification</button><button type="button" id="header-live-health" class="status-pill" data-go-tab="overview">État : en attente</button><div class="language-switch" id="language-switch" role="group" aria-label="Langue"><button type="button" data-lang="fr" title="Français">FR</button><button type="button" data-lang="en" title="English">EN</button></div></div></header>
+<main id="app-main" tabindex="-1">
+<section id="overview" class="tab active">
+  <div class="welcome-panel">
+    <div><p>Santé du serveur, des sources et des clients.</p></div>
+    <div class="welcome-actions"><button type="button" onclick="loadOverview({force:true})">Actualiser</button><a class="button-link" href="/api/job-exports/diagnostics.zip" download="gamesourcehub-diagnostics-global.zip">Diagnostic global (ZIP)</a></div>
+  </div>
+  <div id="overview-security" class="ops-security-warning" role="note" hidden></div>
+  <div class="card ops-now" id="overview-now" hidden><div class="ops-now-head"><h2>En ce moment</h2><button class="secondary" type="button" data-go-tab="jobs">Voir les tâches</button></div><div id="overview-now-list" class="ops-now-list"></div></div>
+  <div class="ops-stat-grid" id="ops-stat-grid"><div class="card loading-card">Chargement de la supervision…</div></div>
+  <div class="card ops-attention" id="overview-attention" hidden><div class="ops-now-head"><div><h2>À traiter</h2><p class="muted small">Sources en échec ou interrompues. Lance un seul scan à la fois : deux scans lourds ensemble ont déjà fait manquer de mémoire au serveur.</p></div><button class="secondary" type="button" data-go-tab="health">Santé des sources</button></div><div id="overview-attention-list" class="ops-attention-list"></div></div>
+  <div class="overview-layout">
+    <div class="card"><div class="schedule-head"><div><h2>Activité GameDeck · 24 h</h2><p class="muted small">Comptes réellement journalisés, pas toutes les requêtes réseau.</p></div><button class="secondary" type="button" data-go-tab="gamedeck">Ouvrir le journal</button></div><div id="overview-activity" class="overview-detail-list">Chargement…</div></div>
+    <div class="card"><div class="schedule-head"><div><h2>Dernières tâches</h2><p class="muted small" id="overview-jobs-caption">Les 30 dernières tâches.</p></div><button class="secondary" type="button" data-go-tab="jobs">Voir les tâches</button></div><div id="overview-jobs" class="overview-detail-list">Chargement…</div></div>
+  </div>
+  <div class="ops-bottom-grid">
+    <div class="card ops-help-card"><h2>Diagnostic et maintenance</h2><p class="muted">Lenteur, manque de mémoire, image absente, scan bloqué : joins ce ZIP. Il contient la mémoire et le disque utilisés, l’état des bases, les tâches et les dernières erreurs, sans secrets.</p><div class="actions"><button type="button" class="secondary" data-go-tab="health">Santé des sources</button><button type="button" class="secondary" data-go-tab="maintenance">Sauvegardes &amp; maintenance</button></div></div>
+    <div class="card"><h2>Accès rapide</h2><div class="quick-actions"><button type="button" data-go-tab="sources">Mettre à jour une source…</button><button type="button" data-go-tab="identities" title="Vue lourde : charge tout le catalogue sur le serveur">Corriger une identité</button><button type="button" data-go-tab="publisher" data-jump-target="pub-exports">Publier maintenant</button></div><p class="muted small" id="overview-updated">Actualisation automatique tant que la page est ouverte.</p><p class="ops-sr" id="overview-running-live" role="status"></p></div>
+  </div>
+</section>
+<section id="sources" class="tab">
+  <p class="muted sources-lead">Collecte PC pour GameDeck · consoles et micro-ordinateurs pour ROMDeck.</p>
+  <section class="card cf-solver-card" id="cf-solver-card" aria-labelledby="cf-solver-title">
+    <h3 id="cf-solver-title">Solveur Cloudflare</h3>
+    <p class="muted small">Sert seulement aux scans : une page bloquée par Cloudflare est demandée à ce service. Le réglage d’une source passe avant celui-ci.</p>
+    <div class="row cf-solver-fields"><label>Mode<select id="cf-solver-mode"><option value="automatic">Automatique (détection sur le réseau)</option><option value="address">Adresse fixe</option><option value="off">Désactivé partout</option></select></label><label id="cf-solver-url-field" hidden>Adresse du solveur<input id="cf-solver-url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="http://byparr:8191"></label></div>
+    <p id="cf-solver-status" class="muted cf-solver-status" role="status">État à charger</p>
+    <div class="actions"><button type="button" id="cf-solver-save">Enregistrer</button><button type="button" class="secondary" id="cf-solver-check">Vérifier</button></div>
+  </section>
+  <div class="toolbar sources-toolbar"><button class="secondary" type="button" onclick="loadPlugins({showStatus:true,force:true})">Actualiser les sources</button><span id="sources-status" class="muted">Chargement des sources…</span></div>
+  <div class="source-filter-bar" role="search"><label for="sources-filter">Rechercher une source<input type="search" id="sources-filter" placeholder="Nom ou identifiant" autocomplete="off"></label><label class="source-filter-enabled"><input type="checkbox" id="sources-only-enabled"> Sources activées uniquement</label><span id="source-filter-count" class="muted small" role="status" aria-live="polite"></span><details class="source-help"><summary>Aide aux réglages</summary><p>Ouvre les réglages d’une source pour la configurer. Enregistrer apparaît lorsqu’une modification est en attente. Les modifications non sauvegardées sont conservées pendant la navigation.</p></details></div><p class="source-filter-empty" id="source-filter-empty" hidden>Aucune source ne correspond à tes filtres. Efface la recherche ou désactive le filtre.</p>
+  <h3 class="source-section-title">Jeux PC <span>GameDeck</span></h3>
+  <div id="plugin-grid-game" class="grid"><div class="card loading-card">Chargement des sources PC…</div></div>
+  <h3 class="source-section-title">Consoles & micro-ordinateurs <span>ROMDeck</span></h3>
+  <div id="plugin-grid-rom" class="grid"><div class="card loading-card">Chargement des sources ROM…</div></div>
+  <details class="source-packages card" id="source-packages-panel"><summary><b>Extensions de sources</b> <span id="source-packages-count" class="muted small"></span></summary>
+    <div class="source-packages-body">
+      <p class="muted small">Chaque source est une extension installée dans <code>data/sources</code>. Exporter donne un fichier <code>.gshsource</code> : son code et ses réglages, sans aucun réglage secret. Importer installe du code qui s’exécute sur le serveur. Écrire une source : <code>docs/SOURCES.md</code>.</p>
+      <div class="actions"><a class="button-link secondary" href="/api/source-packages/export" download>Exporter toutes les sources</a><button class="secondary" type="button" onclick="reloadSourcePackages()">Recharger les extensions</button></div>
+      <form id="source-package-import" class="source-package-import" onsubmit="importSourcePackage(event)">
+        <label class="field"><span>Fichier <code>.gshsource</code> ou <code>.zip</code></span><input type="file" id="source-package-file" accept=".gshsource,.zip" required></label>
+        <label class="field"><span>Réglages contenus dans le fichier</span><select id="source-package-settings"><option value="missing">Appliquer aux sources jamais réglées ici</option><option value="all">Remplacer les réglages actuels</option><option value="none">Ignorer</option></select></label>
+        <label class="field"><span>Jeton d’installation</span><input type="password" id="source-package-token" autocomplete="off" placeholder="GSH_SOURCE_INSTALL_TOKEN"><small class="muted" id="source-package-token-help"></small></label>
+        <div class="actions source-package-submit"><label class="check-row"><input type="checkbox" id="source-package-replace"> Remplacer une extension déjà installée</label><button type="submit">Importer</button></div>
+      </form>
+      <div id="source-packages-status" class="muted small" role="status" aria-live="polite"></div>
+      <div id="source-packages-list" class="source-packages-list"></div>
+    </div>
+  </details>
+
+</section>
+
+<section id="system-assets" class="tab" data-catalog-pane>
+  <nav class="catalog-subnav" aria-label="Sections du catalogue"><button type="button" data-go-tab="discovery">Parcourir</button><button type="button" data-go-tab="identities">Identités</button><button type="button" data-go-tab="system-assets" aria-current="page" class="active">BIOS &amp; firmwares</button><button type="button" data-go-tab="catalog-settings">Réglages</button></nav>
+  <div id="rom-system-panel" class="rom-system-panel">
+    <div class="system-heading"><div><h2>BIOS & firmwares</h2><p class="muted">Les prérequis de tes émulateurs, par console et par source.</p></div><span class="provider-trust">Fournisseur GameSourceHub légitime</span></div>
+    <div class="system-quick-filters" role="group" aria-label="Accès rapide par console"><button type="button" data-system-platform="" aria-pressed="true">Tout voir</button><button type="button" data-system-platform="switch" aria-pressed="false">Nintendo Switch</button><button type="button" data-system-platform="psx" aria-pressed="false">PlayStation</button><button type="button" data-system-platform="ps2" aria-pressed="false">PlayStation 2</button><button type="button" data-system-platform="ps3" aria-pressed="false">PlayStation 3</button><button type="button" data-system-platform="gba" aria-pressed="false">Game Boy Advance</button></div>
+    <p class="system-explainer">ROMDeck reçoit les références, empreintes, alternatives et méthodes d’import disponibles. Chaque fiche distingue le fichier récupérable, le fichier à vérifier et l’import personnel requis.</p>
+    <div class="toolbar system-asset-toolbar"><label>Console<select id="rom-system-platform"><option value="">Toutes les consoles</option></select></label><label>Source<select id="rom-system-source"><option value="">Toutes les sources</option></select></label><label>Émulateur<select id="rom-system-emulator"><option value="">Tous les émulateurs</option></select></label><label>Type de fichier<select id="rom-system-type"><option value="">Tous les fichiers</option><option value="bios">BIOS</option><option value="firmware">Firmwares</option><option value="decryption_keys">Clés / prod.keys</option><option value="support_files">Fichiers complémentaires</option></select></label><label>Rechercher<input type="search" id="rom-system-query" maxlength="150" placeholder="BIOS, fichier, émulateur"></label><button id="rom-system-reload" type="button" class="secondary">Relire le catalogue</button></div>
+    <p id="rom-system-status" role="status" aria-live="polite" class="muted">Chargement au premier affichage de la page…</p>
+    <div id="rom-system-items" class="grid"></div>
+    <div class="actions"><button type="button" id="rom-system-prev" class="secondary" disabled>Précédent</button><span id="rom-system-page"></span><button type="button" id="rom-system-next" class="secondary" disabled>Suivant</button></div>
+    <details class="system-source-details"><summary>Sources et références · état d’accès et actualisation</summary><p class="muted">L’actualisation lit uniquement des métadonnées. Les fichiers BIOS candidats et archives de firmware sont proposés séparément. Les liens retirés ou bloqués restent explicitement indisponibles. La récupération et l’import dépendent du préflight de chaque fichier.</p><div id="rom-system-sources" class="grid"></div></details>
+  </div>
+</section>
+
+<section id="automation" class="tab"><div class="section-intro"><div><p>Automatise les scans sans créer de doublons ni bloquer les sources déjà occupées.</p></div></div>
+  <div class="info-box">
+    <b>Planificateur intégré</b><br>
+    Les planifications restent après un redémarrage. Une source peut en avoir plusieurs. Si elle est déjà occupée, le lancement est repoussé de quelques minutes, pas perdu.
+  </div>
+  <div class="automation-layout">
+    <div class="card schedule-editor">
+      <h2 id="schedule-editor-title">Nouvelle planification</h2><p class="ux-setting-status" id="ux-schedule-status" role="status" aria-live="polite">Aucune modification en attente</p>
+      <input type="hidden" id="schedule-id">
+      <label>Nom<input id="schedule-name" placeholder="Mise à jour toutes les 6 h"></label>
+      <div class="row">
+        <label>Source<select id="schedule-source"></select></label>
+        <label>Mode<select id="schedule-mode" aria-describedby="schedule-mode-help"><option value="incremental">Mise à jour</option><option value="full">Relecture étendue (plafond de pages)</option></select><small class="muted" id="schedule-mode-help">Le « Scan complet » sans plafond de la fiche source reste manuel : il peut durer des heures.</small></label>
+      </div>
+      <div class="row">
+        <label>Type<select id="schedule-trigger-type">
+          <option value="interval">Toutes les X minutes/heures/jours</option>
+          <option value="daily">Tous les jours</option>
+          <option value="weekly">Certains jours de la semaine</option>
+          <option value="monthly">Tous les mois</option>
+        </select></label>
+        <label>Fuseau horaire<input id="schedule-timezone" value="Europe/Paris" list="tz-list" autocomplete="off" spellcheck="false"><datalist id="tz-list"></datalist></label>
+      </div>
+      <div id="schedule-trigger-fields"></div>
+      <div class="row">
+        <label>Décalage aléatoire (± minutes)<input id="schedule-jitter" type="number" min="0" max="120" value="0" aria-describedby="schedule-jitter-help"><small class="muted" id="schedule-jitter-help">Évite que toutes les sources partent à la même minute.</small></label>
+        <label>Source occupée : réessayer après (min)<input id="schedule-busy-retry" type="number" min="1" max="120" value="5"></label>
+      </div>
+      <label class="check-row"><input id="schedule-enabled" type="checkbox" checked><span>Planification activée</span></label>
+      <label class="check-row"><input id="schedule-respect-source" type="checkbox" checked><span>Ne pas lancer si la source est désactivée dans l'onglet Sources</span></label>
+      <label class="check-row"><input id="schedule-catchup" type="checkbox"><span>Lancer au redémarrage si l’heure prévue est passée</span></label>
+
+      <div class="row">
+        <label>Nombre de nouvelles tentatives<input id="schedule-retries" type="number" min="0" max="5" value="1"></label>
+        <label>Délai entre tentatives (minutes)<input id="schedule-retry-delay" type="number" min="1" max="1440" value="15"></label>
+      </div>
+
+      <div class="publish-files">
+        <label class="check-row"><input id="schedule-publish" type="checkbox"><span><b>Publier automatiquement après un scan réussi</b></span></label>
+        <div id="schedule-publish-options">
+          <label class="check-row"><input class="schedule-pub-file" type="checkbox" value="exports/unified/hydra.json" checked><span>Hydra (hydra.json)</span></label>
+          <label class="check-row"><input class="schedule-pub-file" type="checkbox" value="exports/unified/catalog.json" checked><span>Catalogue PC complet (catalog.json)</span></label>
+          <label class="check-row"><input class="schedule-pub-file" type="checkbox" value="exports/unified/catalog.index.json" checked><span>Index PC pour GameDeck (catalog.index.json)</span></label>
+          <label class="check-row"><input class="schedule-pub-file" type="checkbox" value="exports/unified/hydra-enriched.json"><span>Hydra avec étiquettes (hydra-enriched.json)</span></label>
+          <label class="check-row"><input class="schedule-pub-file" type="checkbox" value="exports/romdeck/catalog.json" checked><span>Catalogue consoles (romdeck/catalog.json)</span></label>
+          <label class="check-row"><input class="schedule-pub-file" type="checkbox" value="exports/romdeck/catalog.index.json" checked><span>Index consoles pour ROMDeck (romdeck/catalog.index.json)</span></label>
+        </div>
+      </div>
+      <div id="schedule-preview" class="info-box compact-info">Prochaine exécution : calculée après enregistrement.</div>
+      <div class="actions">
+        <button class="good" onclick="saveSchedule()">Enregistrer</button>
+        <button class="secondary" onclick="resetScheduleForm()">Nouveau / Annuler</button>
+      </div>
+      <p class="muted small">Sécurité : au moins 15 min entre deux mises à jour, 6 h entre deux relectures étendues. Le scan complet jusqu’à la dernière page se lance seulement à la main, depuis Sources.</p>
+    </div>
+
+    <div>
+      <div class="card ops-link-health" id="link-health-card"><div class="ops-now-head"><div><h2>Automatisations intégrées · Santé des liens</h2><p class="muted small">Contrôle des liens bloqués toutes les heures, liens signalés toutes les 10 min, puis reconstruction et publication automatiques quand les exports ne sont plus à jour.</p></div><span id="link-health-state" class="status-pill">Chargement…</span></div><div id="link-health-details" class="overview-detail-list"></div><div class="actions" id="link-health-actions"><button type="button" class="secondary" id="link-health-toggle" onclick="askLinkHealthToggle()" disabled>Mettre en pause</button></div><div id="link-health-confirm" class="ops-confirm" hidden></div><p id="link-health-status" class="muted small" role="status" aria-live="polite"></p></div>
+      <div class="toolbar"><button onclick="loadSchedules()">Actualiser</button> <span id="scheduler-status" class="muted"></span></div>
+      <div id="schedule-list"></div>
+    </div>
+  </div>
+</section>
+
+<section id="jobs" class="tab"><div class="section-intro"><div><p>Suis les tâches en cours, recherche les erreurs et exporte les diagnostics détaillés.</p></div></div>
+  <details class="help-disclosure"><summary>Comprendre les diagnostics</summary><div class="info-box"><b>Diagnostic exportable</b><br>Le journal complet et le ZIP de diagnostic permettent d’analyser les fiches découvertes, acceptées/rejetées, erreurs HTTP, candidats de téléchargement et raisons de filtrage sans se limiter aux 600 lignes affichées.</div></details>
+  <div class="toolbar"><button onclick="loadJobs()">Actualiser</button><button id="job-cancel" class="danger" onclick="cancelSelectedJob()" disabled>Arrêter la tâche</button><button id="job-logs-download" class="secondary" onclick="downloadJobLogs()">Exporter le journal complet</button><button id="job-diag-download" class="secondary" onclick="downloadJobDiagnostics()">Diagnostic global (ZIP)</button><span id="job-export-status" class="muted">Aucune tâche choisie : l’export porte sur tout.</span><details class="jobs-cleanup"><summary>Nettoyage</summary><div class="jobs-cleanup-body"><label>Garder les <input id="jobs-purge-keep" type="number" min="0" max="10000" value="20" style="width:72px"> dernières terminées</label><button class="danger" onclick="purgeJobs()">Supprimer les tâches terminées</button></div></details></div>
+  <div class="jobs-filters" id="jobs-filters"><div class="jobs-filter-group" role="group" aria-label="Afficher les tâches"><button type="button" data-jobs-kind="scans" aria-pressed="true">Scans</button><button type="button" data-jobs-kind="automation" aria-pressed="false">Automatisation</button><button type="button" data-jobs-kind="failures" aria-pressed="false">Échecs & interruptions</button><button type="button" data-jobs-kind="all" aria-pressed="false">Tout</button></div><label>Source<select id="jobs-source-filter"><option value="">Toutes les sources</option></select></label><span id="jobs-filter-count" class="muted small" role="status" aria-live="polite"></span></div>
+  <div class="split"><div id="jobs-list"></div><pre id="job-log" tabindex="-1" aria-label="Journal de la tâche">Choisis une tâche pour voir son journal.</pre></div>
+</section>
+
+<section id="discovery" class="tab">
+  <div class="section-intro"><div><p>Les jeux PC et consoles tels que l’API les sert à GameDeck et ROMDeck. Une fiche mal reconnue se corrige dans Identités.</p></div></div>
+  <nav class="catalog-subnav" aria-label="Sections du catalogue"><button type="button" data-go-tab="discovery" aria-current="page" class="active">Parcourir</button><button type="button" data-go-tab="identities">Identités</button><button type="button" data-go-tab="system-assets">BIOS &amp; firmwares</button><button type="button" data-go-tab="catalog-settings">Réglages</button></nav>
+  <p class="discover-rom-links muted small" id="discover-rom-links" hidden><button type="button" class="link-button" data-go-tab="identities">Enrichir ou corriger les identités consoles → Identités</button><span aria-hidden="true"> · </span><button type="button" class="link-button" id="discover-bios-link" data-go-tab="system-assets" data-system-platform="">Prérequis BIOS de cette console →</button></p>
+  <div id="discover-rom-summary" class="discover-rom-summary" hidden></div>
+  <form id="discover-filters" class="card discover-filters" role="search">
+    <label class="discover-search">Rechercher un jeu<input id="discover-query" type="search" maxlength="150" placeholder="Titre du jeu" autocomplete="off"></label>
+    <label>Catalogue<select id="discover-domain"><option value="pc">Jeux PC</option><option value="rom">Consoles & ROM</option></select></label>
+    <label id="discover-platform-label" hidden>Console / système<select id="discover-platform"><option value="">Tous les systèmes</option></select></label>
+    <button type="button" class="secondary discover-more-toggle" id="discover-more-filters" aria-expanded="false" aria-controls="discover-filters">Plus de filtres</button>
+    <label id="discover-rom-source-label" class="discover-secondary" hidden>Source de la version<select id="discover-rom-source"><option value="">Toutes les sources</option></select></label>
+    <label id="discover-rom-genre-label" class="discover-secondary" hidden>Genre du jeu<select id="discover-rom-genre"><option value="">Tous les genres</option></select></label>
+    <label id="discover-region-label" class="discover-secondary" hidden>Région<select id="discover-region"><option value="">Toutes les régions</option></select></label>
+    <label id="discover-language-label" class="discover-secondary" hidden>Langue déclarée<select id="discover-language"><option value="">Toutes les langues</option></select></label>
+    <label id="discover-content-type-label" class="discover-secondary" hidden>Type de contenu<select id="discover-content-type"><option value="game">Jeux</option><option value="bios">BIOS</option><option value="firmware">Firmwares / logiciels système</option><option value="utility">Utilitaires système</option><option value="demo">Démos</option><option value="all">Tous les contenus</option></select></label>
+    <label id="discover-rom-sort-label" class="discover-secondary" hidden>Trier les ROM<select id="discover-rom-sort"><option value="title">Titre A–Z</option><option value="title_desc">Titre Z–A</option><option value="variants">Nombre de variantes</option><option value="added_desc">Ajouts récents</option><option value="released_desc">Sorties récentes</option></select></label>
+    <label class="discover-secondary">Collection<select id="discover-collection"><option value="">Tout le catalogue</option></select></label>
+    <label class="discover-secondary">Genre<select id="discover-genre"><option value="">Tous les genres</option></select></label>
+    <label class="discover-secondary">Trier par<select id="discover-sort"><option value="recommended">Recommandés</option><option value="alphabetical">Titre A–Z</option><option value="top_rated">Les mieux notés</option><option value="recently_added">Ajouts récents</option><option value="new_releases">Sorties récentes</option></select></label>
+    <label id="discover-files-label" class="discover-secondary">Copies pour<select id="discover-files-platform"><option value="">Tous les systèmes</option><option value="windows">Windows</option><option value="linux">Linux</option><option value="macos">macOS</option></select></label>
+    <label id="discover-source-label" class="discover-secondary">Source<select id="discover-source"><option value="">Toutes les sources</option></select></label>
+    <label class="check-row discover-secondary" id="discover-available-only-label"><input id="discover-available-only" type="checkbox" checked><span>Versions référencées uniquement</span></label>
+    <label class="check-row discover-secondary"><input id="discover-coop" type="checkbox"><span>Coopération</span></label>
+    <button type="submit">Rechercher</button><button type="button" class="secondary" id="discover-reset">Réinitialiser</button>
+  </form>
+  <div class="discover-toolbar"><p id="discover-status" role="status" aria-live="polite">Chargement du catalogue…</p><p id="discover-coverage" class="discover-unavailable discover-coverage" hidden></p><button type="button" id="discover-retry" class="secondary" hidden>Réessayer</button><div class="discover-pager-top" role="group" aria-label="Pages de résultats"><button type="button" class="secondary small" id="discover-prev-top" aria-label="Page précédente" disabled>Précédent</button><button type="button" class="secondary small" id="discover-next-top" aria-label="Page suivante" disabled>Suivant</button></div></div>
+  <div id="discover-grid" class="discover-grid" aria-busy="false"></div>
+  <div class="discover-pagination"><button type="button" class="secondary" id="discover-prev" disabled>Précédent</button><span id="discover-page"></span><button type="button" class="secondary" id="discover-next" disabled>Suivant</button></div>
+  <p id="discover-hint" class="muted small">Les collections IGDB indiquent leur source et leur fraîcheur. Le Top 50 local pondère les notes par leur nombre de votes. Les jeux sans version restent des fiches informatives ; aucun scan ni import n’est lancé.</p>
+</section>
+<dialog id="discover-detail" class="discover-detail" aria-labelledby="dd-title" aria-label="Fiche du jeu"><button type="button" id="discover-close" class="secondary">Fermer</button><div id="discover-detail-content"></div></dialog>
+<section id="gamedeck" class="tab">
+  <div class="gd-hero"><div><p>Connexions de GameDeck et ROMDeck, images servies et adresses à leur donner.</p></div><div class="gd-hero-actions"><button type="button" onclick="loadGameDeckActivity({force:true})">Actualiser</button><span class="status-pill">Dernières 24 heures</span></div></div>
+  <nav class="gd-navigation" aria-label="Vues Clients &amp; API">
+    <button type="button" id="gd-nav-overview" aria-pressed="true" aria-controls="gd-panel-overview" onclick="showGameDeckPanel('overview')">Résumé</button>
+    <button type="button" id="gd-nav-clients" aria-pressed="false" aria-controls="gd-panel-clients" onclick="showGameDeckPanel('clients')">Clients actifs</button>
+    <button type="button" id="gd-nav-media" aria-pressed="false" aria-controls="gd-panel-media" onclick="showGameDeckPanel('media')">Origines des images</button>
+    <button type="button" id="gd-nav-journal" aria-pressed="false" aria-controls="gd-panel-journal" onclick="showGameDeckPanel('journal')">Journal des requêtes</button>
+    <button type="button" id="gd-nav-api" aria-pressed="false" aria-controls="gd-panel-api" onclick="showGameDeckPanel('api')">Connexion &amp; services</button>
+  </nav>
+  <div id="gd-panel-overview" class="gd-panel"><div id="gd-highlights" class="gd-highlights"><p class="muted">Chargement de l’activité…</p></div>
+    <div class="gd-overview-note card"><h3>Suivre les connexions</h3><p>Consulte les clients connectés, identifie une origine média en difficulté ou ouvre le journal pour examiner une requête.</p><button type="button" class="secondary" onclick="showGameDeckPanel('journal')">Examiner les requêtes</button></div>
+    <details class="card gd-metrics"><summary>Toutes les métriques · cache, volumes et latence</summary><div id="gamedeck-summary" class="gamedeck-summary"></div></details>
+  <details class="help-disclosure"><summary>Retrouver un appel avec sa trace</summary><div class="info-box">Demande au client la <b>trace</b>, l’heure UTC et le code d’erreur. Cherche la trace dans le journal ou utilise l’API d’administration <code>/api/client-activity/traces/{trace_id}</code> (2 000 dernières entrées maximum). Le filtre ci-dessous porte sur les lignes chargées. Chaque tentative a sa propre trace ; l’opération regroupe les tentatives d’une même action. Le journal est échantillonné : une trace absente ne prouve pas l’absence d’appel. « Sans réponse HTTP » ou « interrompu » ne signifie pas un téléchargement réussi.</div></details>
+  <details class="help-disclosure"><summary>Comprendre les requêtes des clients</summary><div class="info-box"><b>Activité GameDeck, ROMDeck et API</b><br>Journal des requêtes qui atteignent réellement cette instance GameSourceHub : capacités, catalogue, résolution des liens et <b>service média</b>. Les appels <code>/api/media/games/…</code> et <code>/api/media/assets/…</code> indiquent jeu/type d’image, hit/miss/refresh/stale, 304, taille et durée. Les catalogues servis ici utilisent aussi ETag/Last-Modified : un client qui revalide un catalogue inchangé reçoit 304 sans retransfert. Si l’inférence par IP est explicitement activée et que le WebView Steam ne transmet pas l’identité GameDeck, un appel média peut être rattaché pendant 30 min à un GameDeck récemment vu sur la même IP ; si plusieurs versions ont partagé cette IP, l’attribution est marquée ambiguë plutôt que forcée. Les lectures d’un <code>catalog.json</code> hébergé sur Gitea/GitHub restent visibles chez cet hébergeur, pas ici. Aucun jeton, cookie ni URL finale signée complète n’est stocké.</div></details>
+  </div>
+  <div id="gd-panel-clients" class="gd-panel" hidden>    <div class="card"><div class="schedule-head"><div><h2>Clients actifs · 24 h</h2><span class="muted">Version, IP, dernier appel, images, catalogues, résolutions et erreurs.</span></div></div><div id="gamedeck-clients-list" class="gamedeck-activity-list"><p class="muted">Aucun client chargé.</p></div></div>
+  </div>
+  <div id="gd-panel-media" class="gd-panel" hidden>    <div class="card"><div class="schedule-head"><div><h2>Origines des images · 24 h</h2><span class="muted">Score de santé, lenteurs, erreurs et fallbacks par CDN/hébergeur.</span></div></div><div id="gamedeck-media-hosts" class="gamedeck-activity-list"><p class="muted">Aucune origine chargée.</p></div></div>
+  </div>
+  <div id="gd-panel-journal" class="gd-panel" hidden><div class="gd-panel-heading"><div><h3>Journal des requêtes</h3><p class="muted">Filtre les événements puis ouvre une ligne pour voir ses détails.</p></div><button type="button" class="secondary" onclick="downloadGameDeckActivity()">Exporter le journal</button></div>
+  <div class="toolbar gamedeck-toolbar">
+    <label>Type<select id="gamedeck-action-filter" onchange="loadGameDeckActivity({force:true})"><option value="">Toutes les requêtes</option><option value="discovery">Magasin</option><option value="store_download">Options de téléchargement</option><option value="api_call">Autres appels API / ROMDeck</option><option value="resolve">Résolution</option><option value="capabilities">Capacités de l’instance</option><option value="catalog_download">Catalogue servi par GameSourceHub</option><option value="media_capabilities">Capacités média</option><option value="media_game">Médias d’un jeu</option><option value="media_asset">Image servie</option></select></label>
+    <label>Recherche<input id="gamedeck-search" type="search" placeholder="Jeu, hôte, résultat, IP" oninput="renderGameDeckBufferedRows()"></label>
+    <label class="gamedeck-anomaly-toggle"><input id="gamedeck-anomalies" type="checkbox" onchange="renderGameDeckBufferedRows()"> anomalies uniquement</label>
+    <span id="gamedeck-activity-status" class="muted">Chargement…</span>
+  </div>
+    <div class="card"><div id="gamedeck-activity-list" class="gamedeck-activity-list"><p class="muted">Aucune requête chargée.</p></div></div>
+  </div>
+  <div id="gd-panel-api" class="gd-panel" hidden>
+    <div class="gd-panel-heading"><div><h3>Connecter GameDeck</h3><p class="muted">Choisis le mode adapté au client. Les accès dépendent des réglages de publication.</p></div><button type="button" class="secondary" onclick="loadGameDeckApiStatus()">Vérifier les services</button></div>
+    <div id="gd-api-status" class="gd-api-status" role="status">Ouvre cette vue pour vérifier les services.</div>
+    <div class="gd-api-grid">
+      <article class="card"><span class="eyebrow">Magasin</span><h3>Magasin à la demande</h3><p>Accueil, recommandations, collections et fiches individuelles. Le client peut parcourir le magasin sans importer tout le catalogue.</p><a href="/api/discovery/bootstrap" target="_blank" rel="noopener">Ouvrir le bootstrap ↗</a><code>/api/discovery/bootstrap</code><p class="muted small">Nécessite un client compatible avec le contrat du magasin. Les téléchargements ont leur autorisation dédiée.</p></article>
+      <article class="card"><span class="eyebrow">Bibliothèque synchronisée</span><h3>Index compact</h3><p>Jeux, versions et identités pour synchroniser une bibliothèque. Les options de téléchargement et les médias se chargent ensuite à la demande.</p><a href="/download/exports/unified/catalog.index.json" target="_blank" rel="noopener">Ouvrir l’index ↗</a><code>/download/exports/unified/catalog.index.json</code></article>
+      <article class="card"><span class="eyebrow">Médias & installation</span><h3>Services complémentaires</h3><p>Images et fiches en cache, résolution des liens au moment de l’installation, capacités du serveur.</p><a href="/api/download-resolver/capabilities" target="_blank" rel="noopener">Capacités de l’instance ↗</a><a href="/api/media/capabilities" target="_blank" rel="noopener">Capacités média ↗</a><p class="muted small">Les URL et les modes d’accès se configurent dans Publication.</p><div class="actions"><button type="button" class="secondary" data-go-tab="publisher">Ouvrir Publication</button><button type="button" class="secondary" data-go-tab="publisher" data-jump-target="pub-resolver">Résolution des liens</button><button type="button" class="secondary" data-go-tab="publisher" data-jump-target="pub-media">Jaquettes & cache média</button><button type="button" class="secondary" data-go-tab="publisher" data-jump-target="gamedeck-federation-settings">Magasin GameDeck et catalogues liés</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="health" class="tab">
+  <div class="toolbar"><button type="button" onclick="loadHealth({force:true})">Actualiser</button></div>
+  <div id="health-grid" class="grid health-grid"></div>
+</section>
+
+<section id="maintenance" class="tab"><div class="section-intro"><div><p>Rétention des journaux, garde-fou des exports et sauvegardes de la configuration et des résultats.</p></div></div>
+  <div class="grid maintenance-grid">
+    <div class="card">
+      <h2>Maintenance & garde-fous</h2><p class="ux-setting-status" id="ux-maintenance-status" role="status" aria-live="polite">Aucune modification en attente</p>
+      <div class="row">
+        <label>Garder tâches et journaux (jours)<input id="maint-retention" type="number" min="1" max="3650" value="90"></label>
+        <label>Nettoyage automatique toutes les (h)<input id="maint-cleanup-hours" type="number" min="1" max="168" value="6"></label>
+      </div>
+      <label class="check-row"><input id="maint-guard-enabled" type="checkbox" checked><span>Bloquer un export si le catalogue chute anormalement</span></label>
+      <div class="row">
+        <label>Chute maximale autorisée (%)<input id="maint-drop" type="number" min="1" max="99" value="60"></label>
+        <label>Activer le garde-fou à partir de N versions<input id="maint-min-items" type="number" min="1" value="20"></label>
+      </div>
+      <div class="actions"><button class="good" onclick="saveMaintenance()">Enregistrer</button><button class="secondary" onclick="runCleanupNow()">Nettoyer maintenant</button></div>
+      <pre id="maintenance-result">Aucune opération.</pre>
+    </div>
+    <div class="card">
+      <h2>Configuration</h2>
+      <p class="muted">Exporte les sources, planifications, réglages de maintenance, publication et fournisseurs d’identité. La sauvegarde avec les secrets contient aussi les clés Steam et IGDB/Twitch.</p>
+      <div class="actions"><button onclick="downloadBackup()">Télécharger la configuration (sans secrets)</button><button class="danger" onclick="downloadFullConfigBackup()">Exporter avec les secrets</button></div>
+      <p class="muted small">Sans secrets : partageable. Avec les secrets : clés Steam et IGDB, jeton de publication, cookies et mots de passe des sources ; à garder hors de tout dépôt.</p>
+      <label>Importer une sauvegarde<input id="backup-file" type="file" accept="application/json,.json"></label>
+      <div class="actions"><button class="secondary" onclick="importBackup()">Importer et fusionner</button></div>
+      <pre id="backup-result">Aucune opération.</pre>
+    </div>
+    <div class="card">
+      <h2>Résultats et attributions</h2>
+      <p class="muted">Sauvegarde ce que les scans ont déjà produit : catalogues de chaque source, catalogue réuni, caches d’identité et corrections Steam/IGDB. Sert à remonter une instance sans tout rescanner ni refaire les corrections.</p>
+      <div id="state-summary" class="info-box compact-info">État non chargé.</div>
+      <div class="actions"><button onclick="downloadStateBackup()">Exporter les résultats (ZIP)</button><button class="secondary" onclick="loadStateSummary()">Actualiser l’état</button></div>
+      <label>Restaurer les résultats<input id="state-backup-file" type="file" accept="application/zip,.zip"></label>
+      <p class="muted small">La restauration ne touche ni aux réglages ni aux secrets. Une copie de l’état actuel est faite avant de remplacer quoi que ce soit.</p>
+      <div class="actions"><button class="good" onclick="importStateBackup()">Restaurer le ZIP</button></div>
+      <pre id="state-backup-result">Aucune opération.</pre>
+    </div>
+  </div>
+</section>
+
+<section id="exports" class="tab"><div class="section-intro"><div><p>Inspecte les sorties pour Hydra, GameDeck et ROMDeck avant la publication.</p></div></div>
+  <details class="help-disclosure"><summary>Comprendre les formats d’export</summary><div class="info-box"><b>À quoi servent les exports ?</b><br>
+    <b>Hydra classique</b> = source compatible avec le flux actuel, avec la version si elle est fiable. <b>Manifest</b> = métadonnées structurées. <b>Catalogue réuni</b> = toutes les sources réunies. <b>Hydra avec étiquettes</b> = variante de test avec davantage d’étiquettes dans le titre.<br><br>
+    <b>Date Hydra :</b> publication du site si connue, sinon dernière mise à jour du site. La date de scrape n'est jamais utilisée comme <code>uploadDate</code>.
+  </div></details>
+  <div class="toolbar exports-toolbar"><button type="button" onclick="loadExports()">Actualiser</button><button type="button" class="secondary" id="exports-rebuild" onclick="rebuildExportsFromState()">Reconstruire les exports</button><button type="button" class="secondary" data-go-tab="publisher" data-jump-target="pub-exports">Publier ces fichiers</button><span id="exports-rebuild-status" class="muted small" role="status"></span></div>
+  <div class="card" id="catalog-audit-card">
+    <h2>Échantillon d’audit du catalogue</h2>
+    <p class="muted">Exporte les jeux les plus récents de chaque source depuis le <code>catalog.json</code> final, après réunion des doublons et rattachement Steam/IGDB. Pratique pour auditer les résultats sans envoyer le catalogue complet de plusieurs centaines de Mo. Les secrets connus sont masqués automatiquement.</p>
+    <div class="row">
+      <label>Jeux par source<input id="catalog-audit-per-source" type="number" min="1" max="100" value="20"></label>
+    </div>
+    <div class="actions"><button class="good" onclick="downloadCatalogAuditSample()">Exporter l’échantillon JSON</button></div>
+    <pre id="catalog-audit-result">Aucun export généré.</pre>
+  </div>
+  <div id="exports-list"></div>
+</section>
+
+<section id="identities" class="tab" data-catalog-pane><div class="section-intro"><div><p>Examine les correspondances Steam/IGDB, corrige les fiches, leurs images et retrouve les doublons.</p></div></div>
+  <nav class="catalog-subnav" aria-label="Sections du catalogue"><button type="button" data-go-tab="discovery">Parcourir</button><button type="button" data-go-tab="identities" aria-current="page" class="active">Identités</button><button type="button" data-go-tab="system-assets">BIOS &amp; firmwares</button><button type="button" data-go-tab="catalog-settings">Réglages</button></nav>
+  <h2 class="identities-domain-title">Jeux PC</h2>
+  <div id="gsh-catalog-admin"></div>
+  <div id="gsh-legacy-identity-review" hidden>
+  <div class="identity-summary" id="identity-summary"></div>
+  <div class="card">
+    <div class="row">
+      <label>Recherche<input id="identity-q" placeholder="Titre du jeu" oninput="queueIdentityReload()"></label>
+      <label>Statut<select id="identity-status" onchange="loadIdentityReview()"><option value="">Tous</option><option value="needs_review">À vérifier</option><option value="unresolved">Sans correspondance</option><option value="manual_lock">Verrouillés manuellement</option><option value="approved">Validés manuellement</option><option value="auto_validated">Validés automatiquement</option><option value="rejected">Rejetés</option></select></label>
+    </div>
+    <div class="actions"><button onclick="rebuildIdentityReview()">Relancer la passe Steam/IGDB</button><button class="secondary" onclick="loadIdentityReview()">Actualiser</button><button class="secondary" onclick="downloadIdentityDiagnostics()">Exporter le diagnostic des identités</button></div>
+    <div id="identity-list"></div>
+  </div>
+  </div>
+  <div class="card identity-editor" id="identity-editor" hidden>
+    <h2>Corriger l’attribution</h2>
+    <input type="hidden" id="identity-edit-key">
+    <label>Titre canonique<input id="identity-edit-title"></label>
+    <div class="row"><label>Steam AppID<input id="identity-edit-steam" inputmode="numeric"></label><label>IGDB ID<input id="identity-edit-igdb"></label></div>
+    <div class="actions"><button class="good" onclick="saveIdentityOverride()">Enregistrer + verrouiller</button><button class="secondary" onclick="searchSteamCandidates()">Rechercher sur l’index Steam</button><button class="secondary" onclick="closeIdentityEditor()">Fermer</button></div>
+    <div id="identity-candidates"></div>
+  </div>
+  <h2 class="identities-domain-title">Jeux consoles</h2>
+  <details id="discover-rom-enrichment" class="card" open>
+    <summary>Métadonnées, jaquettes et jeux sans correspondance</summary>
+    <p>IGDB fournit les noms publics, descriptions, genres, sociétés, captures et joueurs locaux disponibles. Une identité est retenue uniquement si le titre ou un alias correspond exactement sur la bonne console. La région de la jaquette reste non vérifiée.</p>
+    <label class="rom-enrichment-platform-field">Console<select id="rom-enrichment-platform"><option value="">Toutes les consoles</option></select></label>
+    <p id="rom-enrichment-status" role="status" aria-live="polite">État à charger.</p>
+    <div class="actions"><button type="button" id="rom-enrichment-refresh">Enrichir les jeux consoles</button><button type="button" id="rom-enrichment-inspect" class="secondary">Voir les sans correspondance</button><button type="button" id="rom-enrichment-cancel" class="secondary">Arrêter l’enrichissement</button></div>
+    <p class="muted">La console choisie ici limite ces actions. Les résultats sont mis en cache pendant 30 jours ; la navigation ne lance aucun appel IGDB ni téléchargement de jeu. Les titres DAT, variantes et liens restent conservés.</p>
+    <div id="rom-enrichment-review"></div>
+  </details>
+</section>
+
+<section id="catalog-settings" class="tab" data-catalog-pane><div class="section-intro"><div><p>Fournisseurs d’identification et classements du magasin. Les secrets restent sur le serveur ; GameDeck n’en reçoit aucun.</p></div></div>
+  <nav class="catalog-subnav" aria-label="Sections du catalogue"><button type="button" data-go-tab="discovery">Parcourir</button><button type="button" data-go-tab="identities">Identités</button><button type="button" data-go-tab="system-assets">BIOS &amp; firmwares</button><button type="button" data-go-tab="catalog-settings" aria-current="page" class="active">Réglages</button></nav>
+  <div class="card provider-card">
+    <div class="schedule-head"><div><h2>Fournisseurs de métadonnées</h2><span class="muted">IGDB utilise une application Twitch Developer. Steam peut fonctionner sans clé en mode legacy, mais une clé Web API active l'index officiel jeux-only recommandé par Valve.</span></div><span id="igdb-status-pill" class="status-pill">IGDB inconnu</span></div>
+    <div class="provider-grid">
+      <div class="provider-state"><b>Steam</b><br><span id="steam-provider-state" class="muted">Chargement de l'état Steam…</span>
+        <label>Steam Web API Key (optionnel)<input id="steam-web-api-key" type="password" autocomplete="new-password" placeholder="Laisser vide pour conserver" aria-describedby="steam-web-api-key-help"><small class="muted" id="steam-web-api-key-help">Laisser vide pour conserver</small></label>
+        <div class="actions"><button class="good" type="button" onclick="saveSteamProvider()">Enregistrer</button><button class="secondary" type="button" onclick="testSteamProvider()">Tester</button><button class="danger" type="button" onclick="clearSteamProvider()">Effacer</button></div>
+        <div id="steam-provider-result" class="muted small"></div>
+      </div>
+      <div>
+        <div class="row"><label>IGDB / Twitch Client ID<input id="igdb-client-id" autocomplete="off" placeholder="Client ID Twitch"></label><label>IGDB / Twitch Client Secret<input id="igdb-client-secret" type="password" autocomplete="new-password" placeholder="Laisser vide pour conserver" aria-describedby="igdb-client-secret-help"><small class="muted" id="igdb-client-secret-help">Laisser vide pour conserver</small></label></div>
+        <div class="actions"><button class="good" type="button" onclick="saveIgdbProvider()">Enregistrer IGDB</button><button class="secondary" type="button" onclick="testIgdbProvider()">Tester IGDB</button><button class="danger" type="button" onclick="clearIgdbProvider()">Effacer</button></div>
+        <div id="igdb-provider-result" class="muted small">Charge la configuration pour voir l'état IGDB.</div>
+      </div>
+    </div>
+  </div>
+  <div class="card discover-provider-settings" id="discover-provider-settings"><h2>Classements IGDB du magasin</h2>
+  <p>Les classements restent consultables en cache. Une actualisation par le serveur utilise les identifiants IGDB configurés ci-dessus ; GameDeck ne reçoit aucun secret.</p>
+  <label class="check-row"><input id="discover-provider-enabled" type="checkbox"><span>Activer les sélections IGDB</span></label>
+  <label>Actualiser toutes les (heures)<input id="discover-refresh-hours" type="number" min="6" max="168" step="1" value="24"></label>
+  <div class="actions"><button type="button" id="discover-save-settings">Enregistrer</button><button type="button" id="discover-refresh-provider" class="secondary">Rafraîchir IGDB</button></div>
+  <p id="discover-provider-status" class="muted" role="status">État à charger.</p>
+  <p class="small muted">Connexion sans catalogue complet : <code>/api/discovery/bootstrap</code>. GameDeck doit prendre en charge ce contrat. Les téléchargements restent soumis à leur autorisation dédiée.</p>
+</div>
+</section>
+
+<section id="publisher" class="tab"><div class="section-intro"><div><p>Configure tes dépôts, publie les catalogues et maintiens GameSourceHub à jour.</p></div></div><div class="section-local-nav" aria-label="Accès rapide aux réglages de publication"><span>Accès rapide</span><button type="button" data-jump-target="pub-identity-gate">Contrôle des identités</button><button type="button" data-jump-target="pub-resolver">Résolution des liens</button><button type="button" data-jump-target="pub-media">Jaquettes</button><button type="button" data-jump-target="gamedeck-federation-settings">Magasin GameDeck</button><button type="button" data-jump-target="pub-exports">Fichiers publiés</button><button type="button" data-jump-target="self-update">Mises à jour</button></div>
+<div class="card publisher"><h2>Gitea / GitHub</h2>
+  <p class="muted">Enregistrer sauvegarde uniquement les identifiants. <b>Tester</b> vérifie l'accès au dépôt. <b>Publier</b> envoie réellement les JSON cochés. Un fichier distant déjà identique est ignoré sans créer de commit inutile.</p>
+  <label>Type<select id="pub-kind"><option value="gitea">Gitea</option><option value="github">GitHub</option></select></label>
+  <label>URL Gitea<input id="pub-base" placeholder="https://gitea.example.tld"></label>
+  <div class="row"><label>Propriétaire du dépôt<input id="pub-owner"></label><label>Dépôt<input id="pub-repo"></label></div>
+  <div class="row"><label>Branche<input id="pub-branch" value="main"></label><label>Préfixe chemin<input id="pub-prefix" placeholder="sources"></label></div>
+  <label>Jeton d’accès<input id="pub-token" type="password" placeholder="Laisser vide pour conserver" aria-describedby="pub-token-help"><small class="muted" id="pub-token-help">Laisser vide pour conserver</small></label>
+  <div id="pub-destination" class="info-box compact-info"></div>
+  <div class="info-box compact-info" id="identity-gate-status">Contrôle des identités : chargement…</div>
+  <details class="settings-disclosure" data-settings="pub-identity-gate"><summary class="settings-summary"><span><b>Contrôle des identités</b><small>Règles appliquées avant publication · enregistrées immédiatement</small></span><span class="settings-chevron" aria-hidden="true">⌄</span></summary><div class="publish-files" id="pub-identity-gate"><p id="identity-gate-saved" class="muted small" role="status">Enregistré automatiquement à chaque changement.</p><b>Contrôle des identités avant publication</b>
+    <label class="check-row"><input id="identity-gate-enabled" type="checkbox" checked><span>Activer le contrôle avant publication</span></label>
+    <label class="check-row"><input id="identity-gate-review" type="checkbox" checked><span>Bloquer les attributions à vérifier</span></label>
+    <label class="check-row"><input id="identity-gate-rejected" type="checkbox" checked><span>Bloquer les attributions rejetées</span></label>
+    <label class="check-row"><input id="identity-gate-unresolved" type="checkbox"><span>Bloquer aussi les jeux sans correspondance Steam/IGDB</span></label>
+  </div></details>
+  <details class="settings-disclosure" data-settings="pub-resolver"><summary class="settings-summary"><span><b>Résolution des liens par ce serveur</b><small>Ce que GameDeck sait de ce serveur pour résoudre les liens</small></span><span class="settings-chevron" aria-hidden="true">⌄</span></summary><div class="publish-files" id="pub-resolver">
+    <b>Résolution des liens par ce serveur</b>
+    <p class="muted">Publie dans <code>catalog.json</code> et <code>catalog.index.json</code> l’adresse de cette instance GameSourceHub. GameDeck essaie d’abord ses propres résolutions puis confie à ce serveur seulement les liens à résoudre au clic qu’il ne sait pas traiter. Aucun jeton n’est écrit dans le catalogue.</p>
+    <label class="check-row"><input id="resolver-advertise-enabled" type="checkbox"><span>Proposer ce serveur à GameDeck pour résoudre les liens</span></label>
+    <label>URL publique GameSourceHub<input id="resolver-public-url" placeholder="https://gamesource.example.tld"></label>
+    <label>Politique conseillée à GameDeck<select id="resolver-policy"><option value="fallback">GameDeck d’abord, ce serveur en secours</option><option value="prefer_remote">Ce serveur d’abord, puis GameDeck</option><option value="remote_only">Ce serveur seulement pour les liens à résoudre au clic</option></select></label>
+    <div id="resolver-preview" class="info-box compact-info">Résolution par ce serveur non proposée.</div>
+  </div></details>
+  <details class="settings-disclosure" data-settings="pub-media"><summary class="settings-summary"><span><b>Jaquettes & cache média</b><small>Service média, quotas et préchargement</small></span><span class="settings-chevron" aria-hidden="true">⌄</span></summary><div class="publish-files" id="pub-media">
+    <b>Cache média GameDeck</b>
+    <p class="muted">GameDeck peut demander les jaquettes, bannières, artworks et captures à GameSourceHub par <code>canonical_game_id</code>. Les images sont mises en cache sur disque après le premier accès; aucun proxy URL arbitraire n'est exposé.</p>
+    <label class="check-row"><input id="media-advertise-enabled" type="checkbox"><span>Annoncer le service média dans <code>catalog.json</code> / <code>catalog.index.json</code></span></label>
+    <label class="check-row"><input id="media-same-url" type="checkbox" checked><span>Même adresse que la résolution des liens</span></label>
+    <label>URL publique du service média<input id="media-public-url" placeholder="https://gamesource.example.tld"></label>
+    <label>Rafraîchir une image après (jours)<input id="media-max-age" type="number" min="1" max="3650" value="30"></label>
+    <label>Quota disque du cache (Gio)<input id="media-max-cache-gib" type="number" min="0.25" max="4096" step="0.25" value="20"></label>
+    <label class="check-row"><input id="media-optimize-images" type="checkbox" checked><span>Optimiser les images en WebP/redimensionné (covers 600×900, autres 1280×720)</span></label>
+    <label>Qualité WebP<input id="media-webp-quality" type="number" min="50" max="95" value="82"></label>
+    <div id="media-preview" class="info-box compact-info">Service média désactivé.</div>
+    <div class="actions"><button class="secondary" type="button" onclick="prefetchMedia('covers')">Précharger jaquettes (recommandé)</button><button class="secondary" type="button" onclick="prefetchMedia('essential')">Jaquettes + artworks</button><button class="secondary" type="button" onclick="prefetchMedia('all')">Tout précharger (très lourd)</button><button class="secondary" type="button" onclick="cancelMediaPrefetch()">Arrêter</button><button class="secondary" type="button" onclick="pruneMediaCache()">Appliquer le quota (retire les images les moins utilisées)</button><button class="danger" type="button" onclick="clearMediaCache()">Vider le cache</button></div>
+  </div></details>
+  <details class="settings-disclosure" data-settings="gamedeck-federation-settings"><summary class="settings-summary"><span><b>Magasin GameDeck et catalogues liés</b><small>Magasin, API et catalogues secondaires pour GameDeck</small></span><span class="settings-chevron" aria-hidden="true">⌄</span></summary><div class="publish-files" id="gamedeck-federation-settings">
+    <b>Catalogues liés proposés à GameDeck</b>
+    <p class="muted">Ajoute ici jusqu'à 10 <b>catalogues de jeux</b> secondaires à proposer dans GameDeck. Aucun ajout automatique : le joueur confirme chaque import dans Sources. Ces liens sont publics dans <code>catalogSet.additionalCatalogs</code> des deux JSON ; n'y mets aucun jeton.</p>
+    <label>Un catalogue par ligne : <code>Nom | URL HTTPS | manifest</code> (ou <code>hydra</code>)
+      <textarea id="gamedeck-federation-lines" rows="4" spellcheck="false" placeholder="Catalogue communautaire | https://catalogue.example/games/index.json | manifest"></textarea>
+    </label>
+    <div class="actions"><button class="secondary" type="button" onclick="saveGameDeckFederation()">Enregistrer les catalogues liés</button><button class="secondary" type="button" onclick="loadGameDeckFederation({force:true})">Actualiser</button><button class="secondary" type="button" onclick="testGameDeckDiscovery()">Tester le magasin</button></div>
+    <p class="muted small">Le magasin donne à GameDeck les pages de jeux, fiches et jaquettes sans télécharger tout le catalogue. Pour l’ouvrir derrière HTTPS : <code>GSH_PUBLIC_DISCOVERY=1</code> et <code>GSH_DISCOVERY_PUBLIC_URL=https://ton-domaine</code>. Autorise les images séparément via <code>GSH_PUBLIC_MEDIA=1</code>, puis republie les catalogues.</p>
+    <div id="gamedeck-federation-result" class="info-box compact-info" role="status">Aucun catalogue secondaire chargé.</div>
+    <div id="gamedeck-compatibility" class="muted small" role="status"></div>
+  </div></details>
+  <div class="ux-publish-guide card" id="ux-publish-guide"><div class="ux-publish-head"><div><span class="eyebrow">Assistant de publication</span><h2>Prêt à publier ?</h2><p class="muted small">Ces contrôles sont locaux : ils ne testent pas la connexion. Utilise ensuite « Tester » avant « Publier ».</p></div><button class="secondary" type="button" id="ux-publish-details" aria-expanded="true">Masquer les conseils</button></div><div id="ux-publish-checks" class="ux-publish-checks" aria-live="polite"></div></div>
+  <div class="publish-files" id="pub-exports">
+    <b>Fichiers à publier</b>
+    <label class="check-row"><input class="pub-file" type="checkbox" value="exports/unified/hydra.json" checked><span>Hydra (hydra.json)</span></label>
+    <label class="check-row"><input class="pub-file" type="checkbox" value="exports/unified/catalog.json" checked><span>Catalogue PC complet (catalog.json)</span></label>
+    <label class="check-row"><input class="pub-file" type="checkbox" value="exports/unified/catalog.index.json" checked><span>Index PC pour GameDeck (catalog.index.json)</span></label>
+    <label class="check-row"><input class="pub-file" type="checkbox" value="exports/unified/hydra-enriched.json"><span>Hydra avec étiquettes (hydra-enriched.json)</span></label>
+    <label class="check-row"><input class="pub-file" type="checkbox" value="exports/romdeck/catalog.json" checked><span>Catalogue consoles (romdeck/catalog.json)</span></label>
+    <label class="check-row"><input class="pub-file" type="checkbox" value="exports/romdeck/catalog.index.json" checked><span>Index consoles pour ROMDeck (romdeck/catalog.index.json)</span></label>
+  </div>
+  <div class="actions"><button type="button" class="secondary" id="ux-reload-publisher">Recharger les réglages</button><button onclick="savePublisher()">Enregistrer</button><button class="secondary" onclick="testPublisher()">Tester</button><button class="good" onclick="publishSelected()">Publier les fichiers cochés</button></div>
+  <p id="pub-follow" class="muted small" role="status" hidden></p>
+  <pre id="pub-result">Aucune opération de publication.</pre>
+</div>
+<details class="settings-disclosure update-disclosure" data-settings="self-update" id="self-update"><summary class="settings-summary"><span><b>Mises à jour de GameSourceHub</b><small>Version, téléchargement et retour arrière (avancé)</small></span><span class="settings-chevron" aria-hidden="true">⌄</span></summary><div class="card publisher">
+  <h2>Mises à jour GameSourceHub depuis Gitea</h2>
+  <p class="muted">Configure le dépôt qui publie les ZIP <code>GameSourceHub-v…-source.zip</code>. Les versions qui ne changent que le code se téléchargent, s’activent et s’annulent d’ici. Si <code>requirements.txt</code> change, il faut reconstruire l’image Docker.</p>
+  <label>URL du dépôt Gitea<input id="update-repo-url" placeholder="https://gitea.example.tld/owner/GameSourceHub"></label>
+  <div class="row"><label>Canal<select id="update-channel"><option value="stable">Stable (hors préversions)</option><option value="prerelease">Préversions incluses</option></select></label><label>Jeton Gitea (optionnel)<input id="update-token" type="password" placeholder="Laisser vide pour conserver" aria-describedby="update-token-help"><small class="muted" id="update-token-help">Laisser vide pour conserver</small></label></div>
+  <div class="actions"><button class="secondary" type="button" onclick="usePublisherForUpdates()">Utiliser le dépôt de publication</button><button type="button" onclick="saveUpdateConfig()">Enregistrer</button><button class="secondary" type="button" onclick="checkSelfUpdate()">Vérifier</button><button class="good" type="button" onclick="downloadSelfUpdate()">Télécharger / préparer</button><button class="good" type="button" onclick="applySelfUpdate()">Appliquer + redémarrer</button><button class="danger" type="button" onclick="rollbackSelfUpdate()">Revenir à la version précédente</button></div>
+  <pre id="update-result">État de mise à jour non chargé.</pre>
+</div></details></section>
+</main></div></div><button type="button" class="sidebar-backdrop" id="sidebar-backdrop" aria-label="Fermer la navigation" tabindex="-1" hidden></button>
+<dialog id="command-dialog" class="command-dialog" aria-label="Accès rapide"><div class="command-dialog-head"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg><input id="command-query" type="search" role="combobox" aria-expanded="true" aria-haspopup="listbox" aria-controls="command-results" aria-autocomplete="list" placeholder="Page ou action" autocomplete="off" aria-label="Rechercher une page ou une action"><button type="button" id="command-close" class="command-close" aria-label="Fermer"><svg class="shell-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button></div><div id="command-results" class="command-results" role="listbox" aria-label="Résultats"></div><p id="command-count" class="ops-sr" role="status"></p><div class="command-dialog-footer"><span>↑ ↓ naviguer · Entrée ouvrir</span><span>Échap fermer</span></div></dialog>
+<script src="/static/i18n_en.js?v={{ version }}"></script>
+<script src="/static/i18n.js?v={{ version }}"></script>
+<script src="/static/app.js?v={{ version }}"></script>
+<script src="/static/ops_445.js?v={{ version }}"></script>
+  <script src="/static/catalog_admin.js?v={{ version }}"></script>
+  <script src="/static/console_202.js?v={{ version }}"></script>
+  <script src="/static/console_203.js?v={{ version }}"></script>
+<script src="/static/console_204.js?v={{ version }}"></script>
+<script src="/static/discovery.js?v={{ version }}"></script>
+<script src="/static/rom_system_assets.js?v={{ version }}"></script>
+<script src="/static/ui_polish.js?v={{ version }}"></script>
+</body></html>

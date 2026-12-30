@@ -1,0 +1,50 @@
+{
+  "schema": "gamesourcehub-reviewed-release-identities-v1",
+  "rules": [
+    {
+      "releaseId": "rel:cb86f0bde78614f36e83",
+      "publishedGameId": "pc:steam:2620",
+      "source": "Torrminatorr / LinuxRuleZ",
+      "titleSha256": "560de4d60d1ce2ef5925daa42845b5b1390fcef5aad63342cd0a1e5b3f4e3ab4",
+      "targetGameId": "pc:steam:4435490",
+      "targetTitle": "Call of Duty: Modern Warfare 4",
+      "reason": "reviewed_foreign_franchise_episode",
+      "reference": "https://store.steampowered.com/app/4435490/",
+      "bindingKey": "title:e6043ec36a259d7c4be0be77fa5b82c3908ee37c",
+      "targetExternalIds": {
+        "steam_appid": "4435490",
+        "igdb_id": "403310"
+      }
+    },
+    {
+      "releaseId": "rel:7e4396e6210c1a82218f",
+      "publishedGameId": "pc:steam:2620",
+      "source": "Torrminatorr / LinuxRuleZ",
+      "titleSha256": "f7c981acfde879bf6f8d99517cab8e49cfe49796eeafd037c1202090d06222f8",
+      "targetGameId": "pc:steam:4435490",
+      "targetTitle": "Call of Duty: Modern Warfare 4",
+      "reason": "reviewed_foreign_franchise_episode",
+      "reference": "https://store.steampowered.com/app/4435490/",
+      "bindingKey": "title:47cd59d65c1394f4036a20c8747c9589736da640",
+      "targetExternalIds": {
+        "steam_appid": "4435490",
+        "igdb_id": "403310"
+      }
+    },
+    {
+      "releaseId": "rel:f7bdd0daa2c1ee4c7cc1",
+      "publishedGameId": "pc:steam:2620",
+      "source": "Torrminatorr / LinuxRuleZ",
+      "titleSha256": "8eddc565438bdff17977a968215ad8c1a4f01dc823fa860aec8ea800e265b98a",
+      "targetGameId": "pc:steam:476600",
+      "targetTitle": "Call of Duty: WWII",
+      "reason": "reviewed_foreign_franchise_episode",
+      "reference": "https://store.steampowered.com/app/476600/",
+      "bindingKey": "title:57d5b3dcbe74e62a2a5ea224bd9095a2ec093dc7",
+      "targetExternalIds": {
+        "steam_appid": "476600",
+        "igdb_id": "28204"
+      }
+    }
+  ]
+}

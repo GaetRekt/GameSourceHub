@@ -1,0 +1,47 @@
+{
+  "contractVersion": 1,
+  "manifests": [
+    {
+      "id": "nova-nes-v1.0.5",
+      "title": "Nova the Squirrel",
+      "platform": "nes",
+      "version": "1.0.5",
+      "url": "https://github.com/NovaSquirrel/NovaTheSquirrel/releases/download/v1.0.5/nova.1.0.5.nes",
+      "filename": "nova.nes",
+      "sizeBytes": 262160,
+      "sha256": "46992aef31e7b51104e46d658db7eb73d9c500d91d251f9d1fc1c1ad5565d2e1",
+      "format": "ines_reviewed_header",
+      "headerHex": "4e45531a100013080000900700000000",
+      "license": "GPL-3.0-or-later (code); CC-BY-NC-SA-4.0 (assets)",
+      "licenseUrl": "https://github.com/NovaSquirrel/NovaTheSquirrel/blob/v1.0.6a/README.md#license",
+      "sourceUrl": "https://github.com/NovaSquirrel/NovaTheSquirrel/tree/v1.0.5",
+      "allowedHosts": [
+        "github.com",
+        "release-assets.githubusercontent.com",
+        "objects.githubusercontent.com"
+      ],
+      "publishedAt": "2019-04-07T20:58:44Z"
+    },
+    {
+      "id": "nova-nes-v1.0.6a",
+      "title": "Nova the Squirrel",
+      "platform": "nes",
+      "version": "1.0.6a",
+      "url": "https://github.com/NovaSquirrel/NovaTheSquirrel/releases/download/v1.0.6a/nova.nes",
+      "filename": "nova.nes",
+      "sizeBytes": 262160,
+      "sha256": "e4780e90b9d1587489bfb797d2ca395be21371ea9262fa9f87f99324ec6960ab",
+      "format": "ines_reviewed_header",
+      "headerHex": "4e45531a100013080000900700000000",
+      "license": "GPL-3.0-or-later (code); CC-BY-NC-SA-4.0 (assets)",
+      "licenseUrl": "https://github.com/NovaSquirrel/NovaTheSquirrel/blob/v1.0.6a/README.md#license",
+      "sourceUrl": "https://github.com/NovaSquirrel/NovaTheSquirrel/tree/v1.0.6a",
+      "allowedHosts": [
+        "github.com",
+        "release-assets.githubusercontent.com",
+        "objects.githubusercontent.com"
+      ],
+      "publishedAt": "2019-04-30T01:08:28Z"
+    }
+  ]
+}

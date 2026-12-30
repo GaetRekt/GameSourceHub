@@ -1,0 +1,106 @@
+/* Discover shares the console palette and supports narrow screens. */
+.discover-filters{display:flex;align-items:end;flex-wrap:wrap;gap:14px}
+.discover-filters label{flex:1 1 160px;min-width:0;margin:0}
+.discover-filters label:first-child{flex:2 1 220px}
+.discover-filters .check-row{flex:0 1 auto;align-self:center}
+.discover-toolbar,.discover-pagination{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0}
+.discover-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px}
+.discover-grid[aria-busy="true"]{opacity:.55;pointer-events:none}
+.discover-card{padding:0;text-align:left;overflow:hidden;background:var(--panel,#182131);color:var(--text,#e6edf7);border:1px solid var(--border,#334155);border-radius:14px;min-width:0;display:flex;flex-direction:column}
+.discover-card:hover{border-color:var(--accent,#6ed4c2);transform:translateY(-2px)}
+.discover-cover{display:flex;position:relative;align-items:center;justify-content:center;aspect-ratio:3/4;width:100%;font-size:4rem;background:var(--ds-surface-3,#1b2330);color:var(--ds-muted,#8592a3);overflow:hidden}
+.discover-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.discover-card-body{display:flex;flex-direction:column;gap:8px;padding:14px;overflow-wrap:anywhere}
+.discover-card-body small{opacity:.8;font-weight:400}
+.discover-detail{width:min(960px,calc(100% - 32px));max-height:min(88vh,1040px);overflow:auto;background:var(--panel,#182131);color:var(--text,#e6edf7);border:1px solid var(--border,#334155);border-radius:16px;padding:0!important}
+.discover-detail::backdrop{background:#0009}
+#discover-detail-content{overflow-wrap:anywhere}
+#discover-close{position:absolute;top:16px;right:16px;z-index:3;margin:0}
+.discover-card:focus-visible,.discover-filters :focus-visible,.discover-pagination button:focus-visible{outline:3px solid var(--accent,#6ed4c2);outline-offset:3px}
+@media(max-width:400px){.discover-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.discover-card-body{padding:10px;font-size:.85rem}.discover-filters>button{flex:1}.discover-pagination{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.discover-card:hover{transform:none}*,*::before,*::after{scroll-behavior:auto!important}}
+
+.discover-provider-settings{margin-bottom:20px}.discover-provider-settings summary{cursor:pointer;font-weight:600}.discover-provider-settings>label{max-width:300px}.discover-unavailable{color:#f0c78a}
+.discover-rom-summary{background:var(--ds-surface-2,#151b24);border:1px solid var(--ds-border,#222b37);padding:20px;border-radius:16px;margin-bottom:20px}.discover-rom-summary[hidden],.discover-provider-settings[hidden],.discover-filters label[hidden]{display:none!important}.discover-rom-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.discover-rom-metrics>div{display:grid;gap:5px}.discover-rom-metrics strong{font-size:1.8rem;color:#9de5d7}.discover-rom-metrics span{font-size:.85rem;color:#b4c9d9}.discover-rom-summary p{line-height:1.6;font-size:.9rem}.discover-version-list{display:grid;gap:12px}@media(max-width:550px){.discover-rom-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.discover-rom-summary{padding:15px}}
+
+/* System prerequisites live independently of game cards and PC sources. */
+.rom-system-panel{margin-top:28px;padding:22px;border:1px solid var(--border,#334155);border-radius:16px;background:var(--panel,#151d2c)}
+.rom-system-panel>summary{cursor:pointer;display:flex;flex-direction:column;gap:6px;font-size:1.08rem}
+.rom-system-panel .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:18px 0}
+.system-asset-toolbar{align-items:end;flex-wrap:wrap;gap:16px;margin-top:18px}
+.system-asset-toolbar label{flex:1;min-width:180px}
+.system-asset-card h3,.system-source-card h3{margin:10px 0;overflow-wrap:anywhere}
+.system-asset-card{display:flex;flex-direction:column;gap:8px;min-width:0}
+.system-asset-card p,.system-source-card p{margin:4px 0;line-height:1.55}
+.system-asset-path,.system-asset-hash{display:block;white-space:normal;overflow-wrap:anywhere;user-select:text;font-size:.85rem}
+.system-source-details{margin-top:28px;border-top:1px solid var(--border,#334155);padding-top:18px}
+.rom-system-panel a{color:var(--accent,#91b6ff);overflow-wrap:anywhere}
+
+.system-acquisition-options{display:grid;gap:12px}.system-acquisition-option{padding:12px;border:1px solid var(--border,#334155);border-radius:10px;overflow-wrap:anywhere}.system-acquisition-option a{display:inline-block;margin-top:8px}.rom-enrichment-review-row{display:grid;gap:8px;padding:12px 0;border-bottom:1px solid var(--border,#444)}.rom-enrichment-review-row small{overflow-wrap:anywhere}#discover-rom-enrichment{margin-bottom:18px}#discover-rom-enrichment summary{font-weight:600;cursor:pointer}
+
+/* 0.1.419: catalogue detail, like the back of a game box — the game's art, a spec sheet,
+   then the versions as a ledger (version, size, date aligned in mono). unslop method by
+   Damir Sokolovsky (https://github.com/heydamir/unslop, CC BY 4.0). */
+.dd-loading{padding:32px;margin:0}
+.dd-hero{position:relative;display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;align-items:end;min-height:248px;padding:96px 32px 24px;background:var(--ds-surface-2,#151b24);border-bottom:1px solid var(--ds-border,#222b37);overflow:hidden}
+.dd-hero:not(.has-art){min-height:0;padding-top:64px}
+.dd-hero-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
+.dd-hero.has-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#10151c40 0%,#10151cd9 64%,var(--ds-surface,#10151c) 100%)}
+.dd-cover,.dd-hero-body{position:relative;z-index:1}
+.dd-cover{display:grid;place-items:center;width:160px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--ds-surface-3,#1b2330);border:1px solid #ffffff14;box-shadow:0 12px 32px #0009}
+.dd-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.dd-cover-letter{display:none;font-size:48px;line-height:1;color:var(--ds-muted,#8592a3)}
+.dd-cover.is-empty .dd-cover-letter{display:block}
+.dd-hero-body{min-width:0;padding-right:96px}
+.dd-title{margin:0 0 8px;font-size:28px;line-height:1.15;max-width:40ch}
+.dd-subtitle{margin:0;font-size:15px;line-height:22px;color:var(--ds-text-2,#b7c1ce)}
+.dd-tags{margin:8px 0 0;font-size:13px;line-height:20px;color:var(--ds-muted,#8592a3)}
+.dd-section{padding:24px 32px;border-bottom:1px solid var(--ds-border,#222b37)}
+.dd-section-title{margin:0 0 12px;font-size:13px!important;line-height:20px;font-weight:500!important;color:var(--ds-muted,#8592a3)!important}
+.dd-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px 24px;margin:0}
+.dd-facts>div{min-width:0}
+.dd-facts dt{margin:0 0 4px;font-size:12px;line-height:16px;color:var(--ds-muted,#8592a3)}
+.dd-facts dd{margin:0;font-size:14px;line-height:20px;color:var(--ds-text,#e7ecf2)}
+.dd-description{margin:0;max-width:72ch;line-height:1.65;color:var(--ds-text-2,#b7c1ce);white-space:pre-line}
+.dd-description.is-clamped{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.dd-link{min-height:0!important;margin-top:8px;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;color:var(--ds-accent,#3fd0b6)!important;font-weight:500}
+.dd-hint{margin:12px 0 0;font-size:13px;line-height:20px;color:var(--ds-muted,#8592a3)}
+.dd-shot-strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:12px;overflow-x:auto;padding-bottom:4px}
+.dd-shot{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:var(--ds-surface-3,#1b2330);border:1px solid var(--ds-border,#222b37)}
+.dd-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.dd-videos{display:flex;flex-wrap:wrap;gap:8px 24px}
+.dd-videos .dd-section-title{flex-basis:100%;margin-bottom:4px}
+.dd-edition{display:flex;flex-wrap:wrap;align-items:end;gap:12px}
+.dd-edition label{display:grid;gap:4px;flex:1 1 200px;margin:0}
+.dd-version-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:0 12px 8px;font-size:12px;line-height:16px;color:var(--ds-muted,#8592a3)}
+.dd-version-list{display:grid;gap:0!important;overflow:hidden;border:1px solid var(--ds-border,#222b37);border-radius:12px}
+.dd-version{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px;background:var(--ds-surface,#10151c);border-bottom:1px solid var(--ds-border,#222b37)}
+.dd-version:last-child{border-bottom:0}
+.dd-version:hover{background:var(--ds-surface-2,#151b24)}
+.dd-version-main{display:grid;gap:4px;min-width:0}
+.dd-version-main strong{font-weight:500;color:var(--ds-text,#e7ecf2)}
+.dd-version-source{font-size:13px;line-height:20px;color:var(--ds-text-2,#b7c1ce)}
+.dd-version-notes{font-size:12px;line-height:16px;color:var(--ds-muted,#8592a3)}
+.dd-version-figures{display:grid;grid-template-columns:repeat(3,minmax(96px,auto));gap:16px;align-items:start;text-align:right;font-family:var(--ds-mono,monospace);font-size:12px;line-height:20px;color:var(--ds-text-2,#b7c1ce)}
+.dd-version-state,.dd-files,.dd-files-button{grid-column:1/-1;margin:0}
+.dd-files-button{justify-self:start;margin-top:4px}
+.dd-files p{margin:4px 0;font-size:13px}
+.dd-more{margin-top:12px}
+.dd-foot{display:grid;gap:12px;padding:16px 32px 24px}
+.dd-certified{display:flex;align-items:center;gap:8px;margin:0;color:var(--ds-text-2,#b7c1ce)}
+.dd-certified::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--ds-accent,#3fd0b6)}
+.dd-identity{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+@media(max-width:640px){
+  .dd-hero{grid-template-columns:96px minmax(0,1fr);gap:16px;min-height:0;padding:72px 16px 16px}
+  .dd-cover{width:96px}
+  .dd-hero-body{padding-right:0}
+  .dd-title{font-size:22px}
+  .dd-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .dd-section{padding:20px 16px}
+  .dd-foot{padding:16px}
+  .dd-version{grid-template-columns:minmax(0,1fr)}
+  .dd-version-figures{grid-template-columns:repeat(3,auto);justify-content:start;text-align:left}
+  .dd-version-head{display:none}
+  #discover-close{top:12px;right:12px}
+}
+

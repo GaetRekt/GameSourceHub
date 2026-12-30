@@ -1,0 +1,251 @@
+{
+  "contractVersion": 1,
+  "observedAt": "2026-11-14",
+  "scope": "bounded_http_magic_and_zip_directory_not_payload_verification",
+  "items": [
+    {
+      "artifactId": "689c94173dfb3d7a453e911f",
+      "urlHash": "d6be32d9a6fc1002f94268784387c8b75fbe7a92037ad0388a80fb7551d591f0",
+      "status": 206,
+      "contentType": "application/zip",
+      "kind": "html_response",
+      "evidence": "gamesourcehub_bounded_http_metadata_probe",
+      "payloadVerified": false
+    },
+    {
+      "artifactId": "9fc5a71dec6d38cf5c14b4cf",
+      "urlHash": "3faf8573137e6589d29fb1c15087624dc7119de300e3cc071ab744bd8984bdff",
+      "status": 206,
+      "contentType": "application/octet-stream",
+      "kind": "zip_directory",
+      "memberCount": 1,
+      "memberExtensions": [
+        ".ipf"
+      ],
+      "members": [
+        {
+          "name": "Action Force - International Heroes (Europe).ipf",
+          "size": 236460
+        }
+      ],
+      "evidence": "gamesourcehub_bounded_http_metadata_probe",
+      "payloadVerified": false
+    },
+    {
+      "artifactId": "1789ac77172a84ae6c5a792a",
+      "urlHash": "93ff0dcce295cccb67516ee9dc3410566abebefaea307dc410716f72ec664424",
+      "status": 206,
+      "contentType": "application/zip",
+      "kind": "zip_directory",
+      "memberCount": 1,
+      "memberExtensions": [
+        ".7z"
+      ],
+      "members": [
+        {
+          "name": "32X Sample Program - Celtic - PWM Test (32X).7z",
+          "size": 281391
+        }
+      ],
+      "evidence": "gamesourcehub_bounded_http_metadata_probe",
+      "payloadVerified": false
+    },
+    {
+      "artifactId": "354f617196b79e34712efbb0",
+      "urlHash": "b8ee6414256467fcaa394758bec151524786b6a6eddf17e61ce2dfe500fcdb28",
+      "status": 206,
+      "contentType": "application/octet-stream",
+      "kind": "zip_directory",
+      "memberCount": 1,
+      "memberExtensions": [
+        ".32x"
+      ],
+      "members": [
+        {
+          "name": "32X Sample Program - PWM Sound Demo (Unknown) (SDK Build).32x",
+          "size": 524288
+        }
+      ],
+      "evidence": "gamesourcehub_bounded_http_metadata_probe",
+      "payloadVerified": false
+    },
+    {
+      "artifactId": "7260254bc4b815dc3a547878",
+      "urlHash": "db47833fda482ed114b6a2d0f9b5f91d0781f7dd69c960c68a5b260f5fee6e7b",
+      "status": 206,
+      "contentType": "application/zip",
+      "kind": "zip_directory",
+      "memberCount": 37,
+      "memberExtensions": [
+        ".1024",
+        ".bin",
+        ".c1",
+        ".c2",
+        ".c3",
+        ".c4",
+        ".lo",
+        ".m1",
+        ".p1",
+        ".rom",
+        ".s1",
+        ".sfix",
+        ".sm1",
+        ".sp1",
+        ".v1",
+        ".v2"
+      ],
+      "members": [
+        {
+          "name": "000-lo.lo",
+          "size": 131072
+        },
+        {
+          "name": "097-c1.c1",
+          "size": 4194304
+        },
+        {
+          "name": "097-c2.c2",
+          "size": 4194304
+        },
+        {
+          "name": "097-c3.c3",
+          "size": 2097152
+        },
+        {
+          "name": "097-c4.c4",
+          "size": 2097152
+        },
+        {
+          "name": "097-m1.m1",
+          "size": 131072
+        },
+        {
+          "name": "097-p1.p1",
+          "size": 2097152
+        },
+        {
+          "name": "097-s1.s1",
+          "size": 131072
+        },
+        {
+          "name": "097-v1.v1",
+          "size": 4194304
+        },
+        {
+          "name": "097-v2.v2",
+          "size": 2097152
+        },
+        {
+          "name": "asia-s3.rom",
+          "size": 131072
+        },
+        {
+          "name": "japan-j3.bin",
+          "size": 131072
+        },
+        {
+          "name": "sfix.sfix",
+          "size": 131072
+        },
+        {
+          "name": "sm1.sm1",
+          "size": 131072
+        },
+        {
+          "name": "sp-1v1_3db8c.bin",
+          "size": 131072
+        },
+        {
+          "name": "sp-45.sp1",
+          "size": 524288
+        },
+        {
+          "name": "sp-e.sp1",
+          "size": 131072
+        },
+        {
+          "name": "sp-j2.sp1",
+          "size": 131072
+        },
+        {
+          "name": "sp-s.sp1",
+          "size": 131072
+        },
+        {
+          "name": "sp-s2.sp1",
+          "size": 131072
+        },
+        {
+          "name": "sp-u2.sp1",
+          "size": 131072
+        },
+        {
+          "name": "sp1.jipan.1024",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_1_0.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_1_1.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_1_2.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_1_2o.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_1_3.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_2_0.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_2_1.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_2_2.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_2_3.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_2_3o.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_3_0.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_3_1.rom",
+          "size": 131072
+        },
+        {
+          "name": "uni-bios_3_2.rom",
+          "size": 131072
+        },
+        {
+          "name": "v2.bin",
+          "size": 131072
+        },
+        {
+          "name": "vs-bios.rom",
+          "size": 131072
+        }
+      ],
+      "evidence": "gamesourcehub_bounded_http_metadata_probe",
+      "payloadVerified": false
+    }
+  ]
+}

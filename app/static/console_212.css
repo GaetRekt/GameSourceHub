@@ -1,0 +1,99 @@
+/* v0.1.212 — lisibilité et fluidité : statuts en français, tableau GameDeck compact,
+   sources jamais lancées regroupées, jobs plus denses, état des sources dans leurs cartes. */
+
+/* Statuts : une couleur par famille (le libellé vient de statusPill()). */
+.status-pill{font-weight:650}
+.status-pill.idle{border-color:#3c4d5c;background:#16222d;color:#b3c3d0}
+.status-pill.ok,.status-pill.success{color:#bff3d6}
+.status-pill.warning{background:#3a2c12;color:#ffd99a}
+.status-pill.error,.status-pill.failed{color:#ffc3ca}
+.status-pill.running{background:#132a46;color:#bcd8ff}
+
+/* Jobs : en-tête sur une ligne, durée, journal visible pendant le défilement. */
+.job{display:flex;flex-direction:column;gap:4px;padding:10px 12px}
+.job-head{display:flex;align-items:center;gap:8px;min-width:0}
+.job-head b{white-space:nowrap}
+.job-head .muted{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.job-head .status-pill{flex:none}
+@media (min-width:901px){#jobs .split{align-items:start}#job-log{position:sticky;top:calc(var(--header-h,72px) + 12px);max-height:calc(100vh - var(--header-h,72px) - 36px);min-height:320px}}
+
+/* Santé : les sources jamais lancées tiennent dans une carte. */
+#health .health-grid{align-items:start}
+.health-grid .health-never{grid-column:1/-1;min-height:0}
+.health-never-list{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 4px}
+.chip{display:inline-flex;align-items:center;padding:5px 11px;border:1px solid #2f4b59;border-radius:999px;background:#0f2130;color:#d6e6ee;font-size:12px}
+
+/* GameDeck : tuiles principales puis un panneau par sujet. */
+/* Colonnes équilibrées : le long panneau Images ne laisse plus de trou à côté des petits. */
+.gamedeck-summary{display:block;columns:3 280px;column-gap:12px;margin:14px 0 16px}
+.gamedeck-summary .kpi-group{break-inside:avoid;margin:0 0 12px}
+.kpi-group{padding:13px 15px;border:1px solid #284050;border-radius:14px;background:linear-gradient(160deg,rgba(22,42,55,.75),rgba(14,26,38,.95))}
+.kpi-group h3{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8fb3c3}
+.kpi-group:first-child{column-span:all;padding:0;border:0;background:none}
+.kpi-group:first-child h3{display:none}
+.kpi-group:first-child .kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi-group:first-child .identity-stat{padding:11px 13px;min-height:0}
+.kpi-group:first-child .identity-stat b{font-size:1.25rem;margin-top:2px}
+.kpi-group:not(:first-child) .kpi-row{display:flex;flex-direction:column}
+.kpi-group:not(:first-child) .identity-stat{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border:0;border-top:1px solid #22394a;border-radius:0;background:none;min-height:0}
+.kpi-group:not(:first-child) .identity-stat:first-child{border-top:0}
+.kpi-group:not(:first-child) .identity-stat b{font-size:14px;margin:0;font-variant-numeric:tabular-nums}
+.kpi-group:not(:first-child) .identity-stat .muted{color:#bdd0db}
+.identity-stat.zero b{color:#7f93a3;font-weight:600}
+
+/* GameDeck : une ligne par requête, détail au clic. */
+.gamedeck-activity-list{gap:6px}
+.gamedeck-event.compact{padding:0;contain:content}
+.gamedeck-event.compact>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:52px minmax(96px,auto) minmax(0,1.1fr) minmax(0,1.4fr) 72px auto;align-items:center;gap:10px;padding:9px 12px;border-radius:12px}
+.gamedeck-event.compact>summary::-webkit-details-marker{display:none}
+.gamedeck-event.compact>summary:hover{background:#13283a}
+.gamedeck-event.compact[open]>summary{border-bottom:1px solid #22394a;border-radius:12px 12px 0 0}
+.gamedeck-event.compact .gamedeck-event-meta{margin-top:10px;padding:0 12px 11px}
+.gamedeck-event.compact .gamedeck-detail{padding:0 12px 11px}
+.gamedeck-event.compact[data-severity=ok]{border-left:3px solid #24404f}
+.gamedeck-event.compact[data-severity=warning]{border-left:3px solid #d8a345}
+.gamedeck-event.compact[data-severity=error]{border-left:3px solid var(--bad,#ff7887)}
+.ev-time,.ev-ms{font-variant-numeric:tabular-nums;color:#9fb6c4}
+.ev-ms{text-align:right}
+.ev-client,.ev-game{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ev-client{color:#b9cad6}
+.ev-pills{display:flex;gap:5px;justify-content:flex-end;flex-wrap:wrap}
+.gamedeck-more{justify-self:center;margin-top:6px}
+@media (max-width:900px){
+  .gamedeck-event.compact>summary{grid-template-columns:46px minmax(0,1fr) auto;grid-template-areas:"t a p" "t g m"}
+  .ev-time{grid-area:t}.ev-action{grid-area:a}.ev-client{display:none}.ev-game{grid-area:g;color:#9fb6c4}.ev-ms{grid-area:m}.ev-pills{grid-area:p}
+}
+
+/* Sources : état du dernier scan dans la carte. */
+.source-status{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-2px 0 10px;font-size:12px;color:#a9bfcd}
+.source-status .status-pill{font-size:11px}
+.source-status .warn{color:#ffd99a}
+
+/* Téléphone : tuiles de la vue d'ensemble deux par ligne, plus basses. */
+@media (max-width:620px){
+  #overview .ops-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #overview .ops-stat{min-height:0;padding:12px;gap:4px}
+  #overview .ops-stat strong{font-size:22px}
+  #overview .ops-stat small{font-size:11px}
+  .kpi-group:first-child .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:340px){#overview .ops-stat-grid{grid-template-columns:1fr}}
+
+/* Identités : lignes plus denses, badge sur la ligne d'informations, bouton dans la palette. */
+.gsh-ca-list{gap:8px}
+.gsh-ca-game{grid-template-columns:48px minmax(0,1fr) auto;gap:12px;padding:8px 10px}
+.gsh-ca-cover{width:48px;height:64px;border-radius:7px;box-shadow:none}
+.gsh-ca-title{font-size:.98rem;margin-bottom:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gsh-ca-meta{align-items:center;gap:6px 10px;font-size:.8rem}
+.gsh-ca-meta .gsh-ca-badge{padding:2px 8px;font-size:.72rem}
+.gsh-ca-btn.primary{background:var(--accent-soft,#123c46);border-color:var(--accent,#3dd6c6);color:var(--text,#eaf6f8)}
+.gsh-ca-btn.primary:hover{background:rgba(110,212,194,.26)}
+.gsh-ca-kpis{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.gsh-ca-filter{border-color:#2f4b59;background:#0f2130;color:#d6e6ee}
+.gsh-ca-filter.active{background:rgba(110,212,194,.18);border-color:var(--accent,#6ed4c2);color:#f0fcfa;box-shadow:none}
+.gsh-ca-filter:focus-visible,.gsh-ca-kpi:focus-visible{outline:2px solid var(--accent,#6ed4c2);outline-offset:2px}
+.gsh-ca-kpi{min-height:0;padding:11px 13px}
+@media (max-width:620px){.gsh-ca-game{grid-template-columns:44px minmax(0,1fr)}.gsh-ca-cover{width:44px;height:58px}.gsh-ca-actions{grid-column:1/-1}}
+
+/* Keep a route readable when a journal entry is expanded. */
+.gamedeck-event-meta .gamedeck-route{grid-column:1/-1;min-width:0}.gamedeck-route code{overflow-wrap:anywhere}

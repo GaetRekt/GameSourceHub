@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="bt bd">
+  <title id="bt">GameSourceHub</title>
+  <desc id="bd">Le catalogue commun de GameDeck et ROMDeck : jeux PC, consoles, BIOS et liens résolus.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121c2e"/>
+      <stop offset="1" stop-color="#0a1220"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5ef2c4"/>
+      <stop offset=".55" stop-color="#4aa8ff"/>
+      <stop offset="1" stop-color="#8b7cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="256" cy="256" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4aa8ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4aa8ff" stop-opacity="0"/>
+    </radialGradient>
+  
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1626"/><stop offset="1" stop-color="#070d18"/></linearGradient>
+    <radialGradient id="halo1" cx="210" cy="200" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4aa8ff" stop-opacity=".22"/><stop offset="1" stop-color="#4aa8ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="halo2" cx="1150" cy="40" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8b7cff" stop-opacity=".18"/><stop offset="1" stop-color="#8b7cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5ef2c4"/><stop offset=".6" stop-color="#4aa8ff"/><stop offset="1" stop-color="#8b7cff"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1280" height="400" rx="32" fill="url(#page)"/>
+  <rect width="1280" height="400" rx="32" fill="url(#dots)"/>
+  <rect width="1280" height="400" rx="32" fill="url(#halo1)"/>
+  <rect width="1280" height="400" rx="32" fill="url(#halo2)"/>
+  <g transform="translate(88 96) scale(0.40625)">
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect x="3" y="3" width="506" height="506" rx="113" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="6"/>
+  <circle cx="256" cy="256" r="190" fill="url(#glow)"/>
+  <path d="M363.1 148.9 A151.5 151.5 0 1 0 407.5 256 H262" fill="none" stroke="url(#ring)" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#5ef2c4" stroke-width="12" stroke-linecap="round" opacity=".9">
+    <path d="M412 168 L366 214"/>
+  </g>
+  <circle cx="420" cy="160" r="20" fill="#5ef2c4"/>
+  <circle cx="256" cy="256" r="34" fill="#eaf6ff"/>
+  <circle cx="256" cy="256" r="34" fill="none" stroke="url(#ring)" stroke-width="10"/>
+</g>
+  <g font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <text x="348" y="186" font-size="88" font-weight="800" letter-spacing="-2.5" fill="#f4f8fc">GameSource<tspan fill="url(#word)">Hub</tspan></text>
+    <text x="352" y="250" font-size="30" font-weight="500" fill="#9fb3c8">Le catalogue commun de GameDeck et ROMDeck</text>
+    <g transform="translate(352 300)"><rect width="132" height="46" rx="23" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="66.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#cfe0f2">Jeux PC</text></g><g transform="translate(498 300)"><rect width="212" height="46" rx="23" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="106.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#cfe0f2">Consoles &amp; ROM</text></g><g transform="translate(724 300)"><rect width="228" height="46" rx="23" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="114.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#cfe0f2">BIOS &amp; firmwares</text></g><g transform="translate(966 300)"><rect width="184" height="46" rx="23" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="92.0" y="30" text-anchor="middle" font-size="20" font-weight="600" fill="#cfe0f2">Liens résolus</text></g>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+/* 0.1.203 — readable settings, explicit save state, guided publication */
+.ux-unsaved-button{border:1px solid #bd9363;background:#473523;color:#ffdcaa;white-space:nowrap;font-size:11px;padding:8px 11px}
+.ux-unsaved-button:hover{border-color:#f0c68b;background:#5a412a}
+.source-config-details,.source-advanced{margin-top:15px;border:1px solid #345060;border-radius:11px;background:#0f1e2b;overflow:hidden}
+.source-config-details summary,.source-advanced summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 15px;font-size:13px;color:#cce5e9;font-weight:730;transition:background .14s}
+.source-config-details summary::-webkit-details-marker,.source-advanced summary::-webkit-details-marker{display:none}
+.source-config-details summary:hover,.source-advanced summary:hover{background:#1b3741}
+.source-config-details[open] summary,.source-advanced[open] summary{border-bottom:1px solid #314d5d;background:#18303d}
+.source-config-details summary:focus-visible{outline:2px solid #83e5d4;outline-offset:-3px}
+.source-config-details summary::before,.source-advanced summary::before{content:'▸';color:#91cebb;transform:rotate(0);transition:transform .14s}
+.source-config-details[open] summary::before,.source-advanced[open] summary::before{transform:rotate(90deg)}
+.source-field-count{font-size:11px;color:#a4c0cd;font-weight:520;margin-left:auto}
+.source-config-body{padding:9px 16px 17px}
+.source-config-body .field{margin:15px 0}
+.source-config-body .field small{display:block;margin-top:5px;line-height:1.45}
+.source-save-indicator{margin:10px 0 0;font-size:11px;color:#81c9b7;min-height:16px}
+.card.ux-is-dirty{border-color:#bd8f58!important;box-shadow:inset 0 0 0 1px #bd8f5850}
+.card.ux-is-dirty>.source-save-indicator{color:#f3c38a}
+.source-reset-button[hidden],.ux-unsaved-button[hidden],.ux-publish-checks[hidden]{display:none!important}
+#publisher.ux-is-dirty .publisher:first-of-type{border-color:#bd8f58}
+#gamedeck-federation-settings.ux-is-dirty,#self-update.ux-is-dirty{border-color:#bd8f58}
+#gamedeck-federation-settings.ux-is-dirty>.settings-summary::after,#self-update.ux-is-dirty>.settings-summary::after{content:'Non enregistré';font-size:10px;color:#f5ca91}
+.ux-publish-guide{max-width:1050px;margin:17px 0 22px!important;background:linear-gradient(155deg,#18343b,#132532)!important;border-color:#3b625e!important}
+.ux-publish-head{display:flex;align-items:start;justify-content:space-between;gap:15px}
+.ux-publish-head h2{margin:4px 0 3px}
+.ux-publish-head p{margin:0}
+.ux-publish-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:15px}
+.ux-guide-step{display:flex;gap:10px;align-items:center;border:1px solid #2d4f57;border-radius:11px;background:#132d35;padding:12px}
+.ux-guide-step.needs-attention{background:#302b25;border-color:#715b44}
+.ux-guide-dot{border:1px solid #4a997c;border-radius:100%;display:grid;place-items:center;flex:none;width:25px;height:25px;color:#b4f4d7;background:#214e3f;font-size:13px;font-weight:800}
+.needs-attention .ux-guide-dot{color:#ffdbad;background:#5b442d;border-color:#a78551}
+.ux-guide-step>div{display:grid;gap:3px;min-width:0;flex:1}
+.ux-guide-step strong{font-size:12px;color:#edf9fc}
+.ux-guide-step small{font-size:11px;color:#b0c5ce;line-height:1.45}
+.ux-guide-step button{flex:none;font-size:11px;padding:6px 9px}
+.ux-publish-advice{grid-column:1/-1;color:#a4d8d2;font-size:12px;margin:2px 0 0}
+.ux-toast-stack{position:fixed;right:20px;bottom:20px;z-index:80;display:grid;gap:8px;width:min(390px,calc(100vw - 24px));pointer-events:none}
+.ux-toast{pointer-events:auto;padding:13px 16px;background:#1c3441;border:1px solid #558397;border-radius:11px;color:#ecf8fc;box-shadow:0 11px 38px #0006;font-size:13px;overflow-wrap:anywhere}
+.ux-toast-success{border-color:#4eac83;background:#1a423a}
+.ux-toast-error{border-color:#c87580;background:#542a36}
+@media(max-width:970px){.ux-publish-checks{grid-template-columns:1fr}}
+@media(max-width:750px){.ux-unsaved-button{font-size:0;max-width:37px;width:37px;padding:7px}.ux-unsaved-button::after{content:'!';font-size:15px}.ux-publish-head{flex-direction:column}.ux-publish-head button{align-self:flex-start}.source-config-body{padding:8px 12px 14px}}
+@media(prefers-reduced-motion:reduce){.source-config-details summary,.source-config-details summary::before,.source-advanced summary,.source-advanced summary::before{transition:none}}
+
+.ux-setting-status{margin:4px 0 14px;font-size:11px;color:#85ccb6}
+.ux-reveal-secret{display:inline-flex;align-items:center;justify-content:center;margin:7px 0 0;padding:6px 10px;font-size:11px;background:#213e48;border:1px solid #3e6570;color:#d8f1ec}
+.ux-reveal-secret[aria-pressed="true"]{background:#59412d;border-color:#8c734c;color:#ffdcaa}
+#ux-schedule-status:not(:empty),#ux-maintenance-status:not(:empty){line-height:1.35}

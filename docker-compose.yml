@@ -1,0 +1,95 @@
+services:
+  gamesourcehub:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gamesourcehub
+    restart: unless-stopped
+    init: true
+    working_dir: /app
+    # Container log kept to 3 files of 20 MB (Docker keeps everything by default).
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "3"
+    # Optional memory ceiling for the container, e.g. GSH_MEMORY_LIMIT=5g on a 6 GiB
+    # machine with GSH_MEMORY_SWAP_LIMIT=9g (memory + swap, so 4 GiB of swap). Beyond it
+    # only this container is stopped and restarted; the machine stays reachable.
+    # Leave several GiB of swap: a catalogue rebuild reaches the memory ceiling with its
+    # file cache, and a tight swap allowance turns a slow rebuild into a stopped server.
+    # 0 = no limit.
+    mem_limit: ${GSH_MEMORY_LIMIT:-0}
+    memswap_limit: ${GSH_MEMORY_SWAP_LIMIT:-0}
+    ports:
+      - "8787:8787"
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports
+    environment:
+      TZ: Europe/Paris
+      PYTHONPATH: /app
+      # User the server runs as inside the container (uid:gid). The container starts as
+      # root, gives data/ and exports/ to this user, then switches. 0:0 keeps root.
+      GSH_RUN_AS: ${GSH_RUN_AS:-10001:10001}
+      GSH_SCRAPER_WORKERS: ${GSH_SCRAPER_WORKERS:-4}
+      GSH_ENRICH_IDENTITY_MEDIA: ${GSH_ENRICH_IDENTITY_MEDIA:-1}
+      # Strongly recommended when the port is reachable by anyone else on the network:
+      # browser login = any user name + this token as password.
+      GSH_AUTH_TOKEN: ${GSH_AUTH_TOKEN:-}
+      # Token required to import or remove a source extension from the console
+      # (header X-GSH-Install-Token). Empty: command-line import only, unless the
+      # console is protected by GSH_AUTH_TOKEN.
+      GSH_SOURCE_INSTALL_TOKEN: ${GSH_SOURCE_INSTALL_TOKEN:-}
+      # Public URL(s) when served behind a reverse proxy that rewrites the Host header.
+      GSH_TRUSTED_ORIGINS: ${GSH_TRUSTED_ORIGINS:-}
+      # Let GameDeck call /api/download-resolver/* without the token (opt-in).
+      GSH_PUBLIC_RESOLVER: ${GSH_PUBLIC_RESOLVER:-}
+      # Let GameDeck read /download/exports/... (catalog.json) without the token (opt-in).
+      GSH_PUBLIC_DOWNLOADS: ${GSH_PUBLIC_DOWNLOADS:-}
+      # Public HTTPS URL announced to GameDeck in catalog.json (runtimeResolver).
+      # Overrides the Publication setting. GameDeck ignores http:// resolvers.
+      GSH_RESOLVER_PUBLIC_URL: ${GSH_RESOLVER_PUBLIC_URL:-}
+      # Public media API advertised in catalog.json for GameDeck artwork caching.
+      GSH_MEDIA_PUBLIC_URL: ${GSH_MEDIA_PUBLIC_URL:-}
+      # Allow anonymous GET/HEAD on /api/media/* when GameDeck accesses the cache.
+      GSH_PUBLIC_MEDIA: ${GSH_PUBLIC_MEDIA:-}
+      # Expose only read-only discovery API when access is needed without a login.
+      GSH_PUBLIC_DISCOVERY: ${GSH_PUBLIC_DISCOVERY:-}
+      # HTTPS GameSourceHub origin announced in the catalogue for future GameDeck clients.
+      GSH_DISCOVERY_PUBLIC_URL: ${GSH_DISCOVERY_PUBLIC_URL:-}
+      # Smart media cache: physical quota, automatic WebP/downscale and bounded prefetch.
+      # Defaults are architecture-aware (20 GiB / 4 workers desktop, 8 GiB / 2 workers ARM64).
+      GSH_MEDIA_CACHE_MAX_GIB: ${GSH_MEDIA_CACHE_MAX_GIB:-}
+      GSH_MEDIA_PREFETCH_WORKERS: ${GSH_MEDIA_PREFETCH_WORKERS:-}
+      # Time budget for the complete interactive media request, including fallback.
+      GSH_MEDIA_INTERACTIVE_FETCH_SECONDS: ${GSH_MEDIA_INTERACTIVE_FETCH_SECONDS:-8}
+      GSH_MEDIA_OPTIMIZE: ${GSH_MEDIA_OPTIMIZE:-}
+      GSH_MEDIA_WEBP_QUALITY: ${GSH_MEDIA_WEBP_QUALITY:-}
+      # Opt-in code updates from the authenticated console: code-only releases are
+      # staged in data/self-update and activated by the bootstrap. 0 = off.
+      GSH_SELF_UPDATE_ENABLED: ${GSH_SELF_UPDATE_ENABLED:-0}
+      # Large unified libraries: stream final catalog/index/Hydra exports instead of
+      # materialising several complete representations in RAM at once. Set 0 to force.
+      GSH_LOW_MEMORY_EXPORT_MIN_ITEMS: ${GSH_LOW_MEMORY_EXPORT_MIN_ITEMS:-8000}
+      # Stop automatic startup identity recovery after repeated interrupted restarts.
+      # Manual reindex remains available from the UI.
+      GSH_IDENTITY_STARTUP_RECOVERY_MAX_FAILURES: ${GSH_IDENTITY_STARTUP_RECOVERY_MAX_FAILURES:-2}
+      # Large result-backup migration limits. Defaults: 8 GiB compressed / 32 GiB extracted.
+      # Raise only if your data volume has enough free space; import remains streamed to disk.
+      GSH_STATE_BACKUP_MAX_ARCHIVE_MIB: ${GSH_STATE_BACKUP_MAX_ARCHIVE_MIB:-8192}
+      GSH_STATE_BACKUP_MAX_UNCOMPRESSED_MIB: ${GSH_STATE_BACKUP_MAX_UNCOMPRESSED_MIB:-32768}
+      GSH_STATE_BACKUP_MAX_MEMBERS: ${GSH_STATE_BACKUP_MAX_MEMBERS:-250000}
+      GSH_STATE_BACKUP_MAX_RATIO: ${GSH_STATE_BACKUP_MAX_RATIO:-1000}
+      GSH_STATE_BACKUP_MIN_FREE_MIB: ${GSH_STATE_BACKUP_MIN_FREE_MIB:-1024}
+      # Behind a reverse proxy: IP(s) of the proxy allowed to set X-Forwarded-For,
+      # otherwise the GameDeck activity tab shows the proxy IP. Never use "*" if the
+      # port is reachable without the proxy.
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-127.0.0.1}
+      # Optional server-side aria2 dry-run verifier. Keep 0 when the resolver is public.
+      # GameDeck's aria2 remains the normal download engine.
+      GSH_ARIA2_SERVER_PROBE: ${GSH_ARIA2_SERVER_PROBE:-0}
+      # Large Gitea publications use native Git above this size (MiB).
+      # For an organisation repository, set your Gitea user name.
+      GSH_PUBLISH_GIT_USERNAME: ${GSH_PUBLISH_GIT_USERNAME:-}
+      GSH_PUBLISH_GIT_THRESHOLD_MIB: ${GSH_PUBLISH_GIT_THRESHOLD_MIB:-64}
