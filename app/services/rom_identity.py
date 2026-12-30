@@ -13,7 +13,9 @@ import sqlite3
 import threading
 import time
 import unicodedata
+
 from app.paths import state_root
+from app.services.rom_merge import SONY_SERIAL as _SONY_SERIAL
 
 # Exact IGDB platform names, resolved/checked against /platforms at refresh time.
 # No family fallback: GB != GBC, PS1 != PS2, MSX != MSX2, Switch != Switch 2.
@@ -171,7 +173,7 @@ def _lookup(index,title,exact_only):
 def _packaging_title(title):
  value=str(title).strip()
  value=re.sub(r'\.(?:dsk|iso|bin|cue|chd|rom|nes|fds|sfc|smc|gb|gbc|gba|n64|z64|v64|nds|3ds|nsp|xci|adf|tap|tzx|sna|z80|d64|d81|t64|prg|a26|a52|a78|lnx|j64)$','',value,flags=re.I)
- serial=r'(?:SCUS|SLUS|SCES|SLES|SLPS|SLPM|SIPS|SCPS)-?\d{5}'
+ serial=_SONY_SERIAL
  disc=r'(?:dis[ck]\s*\d+(?:\s*(?:of|/)\s*\d+)?(?:\s*side\s*[AB])?|side\s*[AB])'
  marker=r'(?:'+serial+r'|NTSC[- ][UJ]|PAL|'+disc+r')'
  if re.search(r'[\[(](?:'+marker+r')[\])]',value.replace('_',' '),re.I):value=value.replace('_',' ')
@@ -226,7 +228,7 @@ def same_company(company,meta):
 def tosec_candidate(title,index):
     """The one IGDB row a TOSEC title names on the platform, whose year and company still
     need checking (0.1.455), or None."""
-    lookup=re.sub(r'(?i)\s*\[(?:SCUS|SLUS|SCES|SLES|SLPS|SLPM|SIPS|SCPS)-?\d{5}\]\s*$','',str(title or '')).strip()
+    lookup=re.sub(r'(?i)\s*\['+_SONY_SERIAL+r'\]\s*$','',str(title or '')).strip()
     parsed=_tosec_identity(_packaging_title(lookup))
     if not parsed:return None
     found=_lookup(index,parsed[0],True)
@@ -311,7 +313,7 @@ def file_name_title(title):
 
 def match_title(title,index,*,metadata=None,platform_id=None):
     found={}
-    lookup=re.sub(r'(?i)\s*\[(?:SCUS|SLUS|SCES|SLES|SLPS|SLPM|SIPS|SCPS)-?\d{5}\]\s*$','',str(title or '')).strip()
+    lookup=re.sub(r'(?i)\s*\['+_SONY_SERIAL+r'\]\s*$','',str(title or '')).strip()
     # 0.1.316: spelling variants (numerals, licensor prefix) only when the title as
     # written finds nothing, so « Kane II » never collides with a distinct « Kane 2 ».
     for exact_only in (True,False):

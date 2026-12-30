@@ -252,6 +252,57 @@ _LOOKUP_INCLUDED_CONTENT_TAIL = re.compile(
     re.I,
 )
 
+# 0.1.461 (Hydra comparison): release tags of disc images and regional dumps. Matching keys
+# only: published titles stay as the source gives them.
+# Whole bracket/parenthesis groups that hold only regions, media or a disc number.
+_LOOKUP_REGION_WORD = (
+    r"(?:PAL|NTSC(?:[-/ ]?(?:U|J|UC|E))?|USA|EUR|EU|Europe|Asia|AUS|Australia|BR|Brazil|"
+    r"Germany|Italy|Japan|JP|RUS)"
+)
+_LOOKUP_REGION_MEDIA_GROUP = re.compile(
+    r"\s*[\[(]\s*(?:" + _LOOKUP_REGION_WORD + r"(?:\s*[,/+&]\s*" + _LOOKUP_REGION_WORD + r")*"
+    r"|DVD[59]|(?:Disc|Disk)\s*\d{1,2}(?:\s*(?:of|/)\s*\d{1,2})?)\s*[\])]\s*",
+    re.I,
+)
+# Trailing unbracketed tag form. Case-sensitive: scene names write these in capitals, while
+# « Zombieville USA » or « World Quest 4: USA Trip » are names, so plain region words are
+# only removed inside brackets.
+_LOOKUP_REGION_MEDIA_TAIL = re.compile(
+    r"(?<=\S)\s+(?:PAL|NTSC(?:-[UJ])?|DVD[59]|FULL)\s*$"
+)
+_LOOKUP_DANGLING_REGION_GROUP = re.compile(
+    r"\s*[\[(]\s*" + _LOOKUP_REGION_WORD + r"(?:\s*[,/+&]\s*" + _LOOKUP_REGION_WORD + r")*\s*$", re.I,
+)
+_LOOKUP_DISC_TAIL = re.compile(r"(?<=\S)\s+(?:Disc|Disk)\s*\d{1,2}\s*(?:of|/)\s*\d{1,2}\s*$", re.I)
+# « + 2 OSTs », « + 5 Bonuses », « + 3 content », « + Crackfix », trailing « Bonuses ».
+_LOOKUP_PLUS_EXTRAS_TAIL = re.compile(
+    r"\s*\+\s*(?:\d{1,3}\s+(?:bonus(?:es)?|osts?|soundtracks?|contents?|extras?)|osts|bonuses|crack\s*fix)\s*$",
+    re.I,
+)
+_LOOKUP_BARE_EXTRAS_TAIL = re.compile(r"(?<=\S)\s+(?:Bonuses|Crack\s*fix)\s*$", re.I)
+# « Witcher, The » is how some catalogues sort; providers list « The Witcher ».
+_LOOKUP_TRAILING_ARTICLE = re.compile(r"^(?P<title>.+?\S)\s*,\s*(?P<article>The|A|An)\s*$", re.I)
+# RuTracker Russian « Коллекция » (collection) as a word.
+_LOOKUP_RUSSIAN_COLLECTION = re.compile(r"(?<!\w)([Кк])оллекция(?!\w)")
+
+# 0.1.461: ``str.strip`` with bracket characters cuts only one side of a balanced group, so
+# ``Hades (USA)`` reached providers as the half-open ``Hades (USA`` and ``[3 in 1] Doom, Quake``
+# as ``3 in 1] Doom, Quake``. The historical strip is kept (later rules expect its dangling
+# forms), and the partner it cut is put back when the original text has it right there.
+# Punctuation-folded keys (``normalized_title``, ``lookup_normalized_title``) ignore brackets,
+# so binding keys do not change.
+def _edge_strip(value: str, chars: str) -> str:
+    original = str(value or "")
+    s = original.strip(chars)
+    if not s:
+        return s
+    for opener, closer in (("(", ")"), ("[", "]")):
+        if s.count(opener) > s.count(closer) and (s + closer) in original:
+            s = s + closer
+        if s.count(closer) > s.count(opener) and (opener + s) in original:
+            s = opener + s
+    return s
+
 
 @memoize()
 def canonical_title(title: str) -> str:
@@ -265,7 +316,7 @@ def canonical_title(title: str) -> str:
     s = _EDITION_TAIL.sub("", s)
     s = _TRAILING_VERSION.sub("", s)
     s = re.sub(r"\s*\[(?:UPDATE ONLY|UPDATE|HOTFIX)\]\s*", " ", s, flags=re.I)
-    s = _SPACE.sub(" ", s).strip(" -_|[]()")
+    s = _edge_strip(_SPACE.sub(" ", s), " -_|[]()")
     return s or clean_base_title(title)
 
 
@@ -1142,6 +1193,12 @@ def lookup_title(title: str) -> str:
         s = _LOOKUP_INCLUDED_CONTENT_TAIL.sub("", s)
         s = _LOOKUP_SPLIT_VERSION_LETTER_TAIL.sub("", s)
         s = _LOOKUP_SCENE_RELEASE_TAG_TAIL.sub("", s)
+        s = _LOOKUP_REGION_MEDIA_GROUP.sub(" ", s)
+        s = _LOOKUP_REGION_MEDIA_TAIL.sub("", s)
+        s = _LOOKUP_DANGLING_REGION_GROUP.sub("", s)
+        s = _LOOKUP_DISC_TAIL.sub("", s)
+        s = _LOOKUP_PLUS_EXTRAS_TAIL.sub("", s)
+        s = _LOOKUP_BARE_EXTRAS_TAIL.sub("", s)
         s = _strip_trailing_orphan_delimiters(s)
         s = re.sub(r"\s*\[(?:UPDATE ONLY|UPDATE|HOTFIX)\]\s*", " ", s, flags=re.I)
         s = _SPACE.sub(" ", s).strip(" -–—_|[],;/")
@@ -1159,8 +1216,18 @@ def lookup_title(title: str) -> str:
     m = _LOOKUP_AOE3_BUNDLE.match(s)
     if m:
         s = m.group(1)
+    s = _LOOKUP_RUSSIAN_COLLECTION.sub(lambda m: "Collection" if m.group(1) == "К" else "collection", s)
+    m = _LOOKUP_TRAILING_ARTICLE.match(s)
+    if m and not re.search(r"[,(\[]", m.group("title")):
+        s = f"{m.group('article').capitalize()} {m.group('title')}"
     if linuxrulez_bare_adult_18:
         s = re.sub(r"\s+18\s*$", "", s).strip(" -–—_|[],;/")
+    s = _edge_strip(s, " ")
+    for opener, closer in (("(", ")"), ("[", "]")):
+        if s.count(opener) > s.count(closer) and (s + closer) in original:
+            s = s + closer
+        if s.count(closer) > s.count(opener) and (opener + s) in original:
+            s = opener + s
     return s or original
 
 
@@ -1186,7 +1253,7 @@ def lookup_title_variants(title: str, source: str | None = None) -> list[str]:
     out: list[str] = []
 
     def add(value: str) -> None:
-        value = _SPACE.sub(" ", str(value or "")).strip(" -–—_|[],;/")
+        value = _edge_strip(_SPACE.sub(" ", str(value or "")), " -–—_|[],;/")
         if value and value not in out:
             out.append(value)
 
@@ -1938,7 +2005,7 @@ def _local_identity_variants(title: str, source: str | None = None) -> list[str]
     out: list[str] = []
 
     def add(value: str) -> None:
-        value = _SPACE.sub(" ", str(value or "")).strip(" -–—_|[],;/")
+        value = _edge_strip(_SPACE.sub(" ", str(value or "")), " -–—_|[],;/")
         if value and value not in out:
             out.append(value)
 

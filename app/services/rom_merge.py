@@ -27,6 +27,40 @@ from __future__ import annotations
 
 import re
 
+# 0.1.461: Sony product codes, four letters then five digits (« SLUS-01234 », « BLES01234 »).
+# The letters name the machine, the disc or download form and the sales region. Written
+# from the public numbering scheme; only codes whose region letter is unambiguous are here.
+# A PS4/PS5 « CUSA »/« PPSA » number carries no region (the region is the first letter of the
+# content ID, see ``CONTENT_ID_REGIONS``) and is therefore absent. Region values use the
+# system-asset vocabulary (``north-america``, ``europe``, ``japan``) plus ``korea``/``asia``.
+_NA, _EU, _JP, _KR, _AS = 'north-america', 'europe', 'japan', 'korea', 'asia'
+SONY_SERIAL_REGIONS = {
+    # PlayStation and PlayStation 2 discs: SC = Sony first party, SL = licensed, SI = internal.
+    'SCUS': _NA, 'SLUS': _NA, 'SIUS': _NA, 'SCES': _EU, 'SLES': _EU, 'SIES': _EU,
+    'SCPS': _JP, 'SLPS': _JP, 'SLPM': _JP, 'SCPM': _JP, 'SIPS': _JP, 'SIPM': _JP,
+    'SCAJ': _AS, 'SLAJ': _AS, 'SCKA': _KR, 'SLKA': _KR,
+    # Demo, promotional and Sony Music discs.
+    'SCED': _EU, 'SLED': _EU, 'SCUD': _NA, 'SLUD': _NA, 'PAPX': _JP, 'PCPX': _JP, 'SRPM': _JP,
+    # PlayStation 3 Blu-ray discs: BC = first party, BL = licensed.
+    'BCUS': _NA, 'BLUS': _NA, 'BCES': _EU, 'BLES': _EU, 'BCJS': _JP, 'BLJS': _JP, 'BLJM': _JP,
+    'BCJM': _JP, 'BCKS': _KR, 'BLKS': _KR, 'BCAS': _AS, 'BLAS': _AS,
+    # PlayStation Network downloads (PS3 A/B, PSP G/H).
+    'NPUA': _NA, 'NPUB': _NA, 'NPEA': _EU, 'NPEB': _EU, 'NPJA': _JP, 'NPJB': _JP,
+    'NPHA': _AS, 'NPHB': _AS, 'NPKA': _KR, 'NPKB': _KR,
+    'NPUG': _NA, 'NPUH': _NA, 'NPEG': _EU, 'NPEH': _EU, 'NPJG': _JP, 'NPJH': _JP,
+    'NPHG': _AS, 'NPHH': _AS,
+    # PSP UMD discs: UC = first party, UL = licensed.
+    'UCUS': _NA, 'ULUS': _NA, 'UCES': _EU, 'ULES': _EU, 'UCJS': _JP, 'ULJS': _JP, 'ULJM': _JP,
+    'UCJM': _JP, 'UCKS': _KR, 'ULKS': _KR, 'UCAS': _AS, 'ULAS': _AS,
+    # PS Vita cards and downloads.
+    'PCSA': _NA, 'PCSE': _NA, 'PCSB': _EU, 'PCSF': _EU, 'PCSC': _JP, 'PCSG': _JP,
+    'PCSD': _AS, 'PCSH': _AS,
+}
+# Content ID (« UP0001-CUSA00001_00-ABCDEFGHIJKLMNOP »): its first letter is the store region.
+CONTENT_ID_REGIONS = {'U': _NA, 'E': _EU, 'J': _JP, 'H': _AS, 'K': _KR}
+# The product code as written in DAT names and tags, for title cleaning and copy tags.
+SONY_SERIAL = r'(?:' + '|'.join(sorted(SONY_SERIAL_REGIONS)) + r')-?\d{5}'
+
 # One copy of a game, never another game.
 _COPY_TAG = re.compile(
     r'(?i)^(?:'
@@ -41,7 +75,7 @@ _COPY_TAG = re.compile(
     r'|\d+(?:-\d+)?\s*K'                                # memory model, « [48-128K] »
     r'|(?:SGB|NDSi) Enhanced|GB Compatible|Rumble Version|RE-?\d+|NP|Sega Channel|Sega Reactor'
     r'|(?:Mega Drive|Genesis) Mini(?: 2)?|Latin America|Hong Kong|Taiwan|Korea|Asia|China|Russia|Brazil|Australia|Canada'
-    r'|(?:SCUS|SLUS|SCES|SLES|SLPS|SLPM|SIPS|SCPS)-?\d{5}'   # disc serial
+    r'|(?:SCUS|SLUS|SCES|SLES|SLPS|SLPM|SIPS|SCPS)-?\d{5}'   # disc serial (0.1.461: wider table kept out of merging until simulated)
     r'|Arcade Audio|Single Sided|Double Sided|DSi?'
     r'|Floppy|Harddisk|Hard Disk|HDD|CD|CD image|CD version'
     r')$')

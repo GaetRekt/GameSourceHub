@@ -139,6 +139,25 @@ memory. A source that opens the server's browser also waits for a free slot; one
 reserved for client requests. In both cases, `check_cancelled()` lets the job be cancelled while it
 waits.
 
+### Reporting how a full scan went (`scan_metrics`)
+
+At the end of a scan, the source can fill `self.scan_metrics` (a dictionary); the server reads it
+to decide whether a full scan is published. Recognised keys:
+
+| Key | Meaning |
+|---|---|
+| `scan_exhaustive` | `True` when every page was read, `False` otherwise |
+| `pages_scanned` | number of pages read |
+| `failed_pages` | pages still failing after the network retries |
+| `budget_exhausted` | the scan stopped on its page ceiling |
+
+For a console source, a full scan with `scan_exhaustive=False` is refused (the previous catalogue
+stays served), unless the ceiling was not reached and the failed pages stay few: 3 at most, or
+0.2 % of the pages read. Those pages are read again by the next scan. A `resumable_full` source
+can also publish what it read, when it saved a resume point with no failed page
+(`checkpoint_saved`, `continuation_required`, `checkpoint_generation`, `queued_pages` or
+`unexported_items`). Other keys show up in the job's log.
+
 ## What a scan returns
 
 A list of `app.catalog.CatalogItem` for PC games, or of `app.rom_catalog.RomCatalogItem` for
@@ -162,6 +181,10 @@ system the release's files are for, when the source knows it (a Linux section of
 Windows installer). This is what GameDeck reads to offer the release; `platforms` remains the list
 of the game's platforms.
 
+Two releases with the same title and version (a GOG edition and a portable one, two topics of a
+forum) are joined by deduplication. To keep them apart, give each one its own `release_variant`
+(for example `'gog'`, `'portable'` or the topic id): it is part of the release's identity.
+
 ## Tools provided by the core (SDK)
 
 | Module | Content |
@@ -178,6 +201,14 @@ of the game's platforms.
 
 Only the libraries already installed in the server's image are available (see
 `requirements.txt`): an extension does not install dependencies.
+
+**Sites behind Cloudflare.** `self.solve_cloudflare(url)` reads a page through the installation's
+Cloudflare solver, when there is one (the source's `cloudflare_solver_url` setting, the console's
+global setting, or detection on the network). It returns `{"url", "status", "html", "cookies",
+"user_agent"}`, or `None` without a solver: the source then keeps its usual path. The cookies and
+user agent serve the next pages of the same site; ask again when a page comes back challenged.
+`CommunitySource` already does this on its own. Only for pages the source reads: never a file
+meant for a client, link resolution at click time or the CAPTCHA of a sign-in.
 
 ## Shared code: libraries
 

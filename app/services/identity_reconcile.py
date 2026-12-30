@@ -2218,12 +2218,53 @@ _EXPLICIT_COMPOSITE_PATTERNS = (
     ("motherless_three_seasons_bundle", re.compile(r"^Motherless\s+Seasons?\s+1\s*,\s*2\s*(?:&|and|\+)\s*3$", re.I)),
     ("sunshine_love_chapters_1_3_bundle", re.compile(r"^Sunshine\s+Love\s+Bundle\s*\(\s*Chapters?\s+1\s*[-–—]\s*3\s*\)$", re.I)),
     ("under_the_witch_hero_journey_pair", re.compile(r"^Under\s+the\s+Witch\s*/\s*Hero[’']s\s+Journey$", re.I)),
+    # 0.1.461: « [3 in 1] Doom, Quake, Hexen » — a leading pack counter names several games.
+    # Only the leading tag form: « Halo: The Master Chief Collection - (6 in 1) » is one
+    # official product and keeps its own binding.
+    ("leading_n_in_1_pack", re.compile(r"^\s*[\[(]\s*(?:[2-9]|[1-9]\d{1,2})\s*in\s*1\s*[\])]", re.I)),
 )
 _EXPLICIT_AUXILIARY = re.compile(
     r"\b(?:dedicated\s+server|server\s+tool|toolkit|redkit|digital\s+(?:art\s*book|artbook)|"
     r"original\s+soundtrack(?:\s+bundle)?|soundtrack\s+bundle|bonus\s+ost|digital\s+deluxe\s+upgrade|"
     r"mod\s+manager|language\s+pack)\b", re.I,
 )
+# 0.1.461 (Hydra comparison): a trainer or a cheat edition is not the game, and a demo or a
+# trial is not the full game. Only release tags count: a whole bracket group
+# (« Elden Ring [Cheat Edition] », « Hogwarts Legacy (Trainer) », « Hades [Trial] »,
+# « Hollow Knight (Demo) ») or a closing « + Trainer ». Names such as « Space Pirate Trainer »,
+# « Animal Trainer Simulator », « Screen Cheat », « Asura's Trial » or « Demolish & Build »
+# are games. A repack line listing « + Trainer » among its contents (« (Build … + Trainer +
+# MULTi13) [DODI Repack] ») is the game with a trainer, kept by the full-game bundle check.
+_EXPLICIT_CHEAT_TAG = re.compile(
+    r"[\[(]\s*(?:\+\s*\d{1,3}\s*)?(?:(?:mega\s+)?trainers?(?:\s*\+\s*\d{1,3})?|cheats?|"
+    r"cheat\s+(?:edition|table|engine(?:\s+table)?|menu|codes?))\s*[\])]",
+    re.I,
+)
+_EXPLICIT_CHEAT_PLUS_TAIL = re.compile(
+    r"\s\+\s*(?:\d{1,3}\s*)?(?:trainers?|cheats?|cheat\s+(?:table|engine(?:\s+table)?|codes?))\s*$",
+    re.I,
+)
+_EXPLICIT_DEMO_TAG = re.compile(
+    r"[\[(]\s*(?:(?:free|playable|public|steam\s+next\s+fest)\s+)?(?:demo|trial)"
+    r"(?:[\s-]+(?:version|prototype|build|edition))?\s*[\])]",
+    re.I,
+)
+# « Hollow Knight Demo »: a final « Demo » word once versions/repack tags are cut. « Trial » is
+# left alone in that position (« Urban Trial », « Asura's Trial »).
+_EXPLICIT_DEMO_TAIL = re.compile(r"(?<=\S)\s+demo(?:\s+version)?\s*$", re.I)
+
+
+def _explicit_demo_or_cheat_class(text: str) -> tuple[str | None, str | None]:
+    if _EXPLICIT_CHEAT_TAG.search(text) or _EXPLICIT_CHEAT_PLUS_TAIL.search(text):
+        return "auxiliary", "cheat_or_trainer_release"
+    if _EXPLICIT_DEMO_TAG.search(text) or _EXPLICIT_DEMO_TAIL.search(lookup_title(text)):
+        return "auxiliary", "demo_release"
+    return None, None
+
+
+_RELEASE_TAG_ROLES = {"cheat_or_trainer_release": "trainer", "demo_release": "demo"}
+
+
 _EXPLICIT_NON_GAME_SOFTWARE = re.compile(
     r"^(?:Arena\s+Chess\s+GUI|Crosshair\s+X|dtSearch\s+Engine|FaceRig\s+Pro|"
     r"Foundry\s+Virtual\s+Tabletop|Guitar\s+Pro\s+6|IBM\s+(?:MQ\s+Server|SPSS\s+Statistics)|"
@@ -2350,6 +2391,9 @@ def _explicit_unresolved_identity_class(title: str) -> tuple[str | None, str | N
         )
         if not bundled_sidecar:
             return "auxiliary", "explicit_auxiliary_content"
+    tag_cls, tag_reason = _explicit_demo_or_cheat_class(text)
+    if tag_cls:
+        return tag_cls, tag_reason
     return None, None
 
 
@@ -2429,9 +2473,12 @@ def _semantic_release_class(item: CatalogItem) -> tuple[str | None, str | None, 
     if cls == "auxiliary":
         if reason == "update_only_payload":
             return None, None, role or "update"
+        explicit_cls, explicit_reason = _explicit_unresolved_identity_class(title)
+        if explicit_reason == "demo_release":
+            # A repacked demo is still a demo, not the full game.
+            return "auxiliary", explicit_reason, "demo"
         if _full_game_bundle_title_hint(title):
             return None, None, "full_game_bundle"
-        explicit_cls, explicit_reason = _explicit_unresolved_identity_class(title)
         if explicit_cls == "auxiliary" or reason in {"official_media_dlc", "explicit_non_game_software", "explicit_auxiliary_content"}:
             return "auxiliary", reason or explicit_reason, role or "auxiliary"
         # URI-only sidecar evidence is kept only when the title does not explicitly say
@@ -2450,6 +2497,8 @@ def _semantic_release_class(item: CatalogItem) -> tuple[str | None, str | None, 
             return None, None, "official_collection"
         return "composite", reason, role or "composite"
     explicit_cls, explicit_reason = _explicit_unresolved_identity_class(title)
+    if explicit_reason == "demo_release":
+        return "auxiliary", explicit_reason, "demo"
     if explicit_cls == "auxiliary" and _full_game_bundle_title_hint(title):
         # ``Game (v1.2 + Bonus OST, MULTi8) [FitGirl Repack]`` is the complete game
         # with a soundtrack, not a soundtrack package (v0.1.136 exports: 25 bound
@@ -2460,7 +2509,7 @@ def _semantic_release_class(item: CatalogItem) -> tuple[str | None, str | None, 
             ids = strong_ids(item)
             if ids.get("steam_appid") or ids.get("igdb_id"):
                 return None, None, "official_collection"
-        return explicit_cls, explicit_reason, {"mod":"community_mod","auxiliary":"auxiliary","composite":"composite"}.get(explicit_cls)
+        return explicit_cls, explicit_reason, _RELEASE_TAG_ROLES.get(str(explicit_reason or "")) or {"mod":"community_mod","auxiliary":"auxiliary","composite":"composite"}.get(explicit_cls)
     return None, None, None
 
 def reconcile_full_game_bundle_parent_content(items: list[CatalogItem], *, diagnostics=None) -> dict[str, Any]:

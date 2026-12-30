@@ -139,6 +139,25 @@ occupe déjà la mémoire. Une source qui ouvre le navigateur du serveur attend 
 une place reste toujours réservée aux demandes des clients. Dans les deux cas, `check_cancelled()`
 permet d’annuler pendant l’attente.
 
+### Dire comment s’est passé un scan complet (`scan_metrics`)
+
+En fin de scan, la source peut remplir `self.scan_metrics` (un dictionnaire) ; le serveur le lit
+pour décider s’il publie un scan complet. Clés reconnues :
+
+| Clé | Sens |
+|---|---|
+| `scan_exhaustive` | `True` si toutes les pages ont été lues, `False` sinon |
+| `pages_scanned` | nombre de pages lues |
+| `failed_pages` | pages restées en échec après les nouvelles tentatives réseau |
+| `budget_exhausted` | le scan s’est arrêté sur son plafond de pages |
+
+Pour une source console, un scan complet avec `scan_exhaustive=False` est refusé (le catalogue
+précédent reste servi), sauf si le plafond n’a pas été atteint et que les pages en échec restent
+peu nombreuses : 3 au plus, ou 0,2 % des pages lues. Ces pages sont relues au scan suivant. Une
+source `resumable_full` peut aussi publier ce qu’elle a lu, si elle a enregistré un point de
+reprise sans page en échec (`checkpoint_saved`, `continuation_required`, `checkpoint_generation`,
+`queued_pages` ou `unexported_items`). Les autres clés apparaissent dans le journal du job.
+
 ## Ce que rend un scan
 
 Une liste de `app.catalog.CatalogItem` pour les jeux PC, ou de `app.rom_catalog.RomCatalogItem`
@@ -163,6 +182,11 @@ système sont les fichiers de la sortie, quand la source le sait (une section Li
 installeur Windows). C’est ce que GameDeck lit pour proposer la sortie ; `platforms` reste la liste
 des plateformes du jeu.
 
+Deux sorties de même titre et même version (une édition GOG et une portable, deux sujets d’un
+forum) sont réunies par le dédoublonnage. Pour les garder distinctes, donnez à chacune un
+`release_variant` propre (par exemple `'gog'`, `'portable'` ou l’identifiant du sujet) : il fait
+partie de l’identité de la sortie.
+
 ## Outils fournis par le cœur (SDK)
 
 | Module | Contenu |
@@ -179,6 +203,14 @@ des plateformes du jeu.
 
 Seules les bibliothèques déjà installées dans l’image du serveur sont disponibles (voir
 `requirements.txt`) : une extension n’installe pas de dépendance.
+
+**Site derrière Cloudflare.** `self.solve_cloudflare(url)` lit une page par le solveur Cloudflare
+de l’installation, s’il y en a un (réglage de la source `cloudflare_solver_url`, réglage global de
+la console, ou détection sur le réseau). Il rend `{"url", "status", "html", "cookies",
+"user_agent"}`, ou `None` sans solveur : la source garde alors son chemin habituel. Les cookies et
+l’agent servent aux pages suivantes du même site ; redemander quand une page revient avec un défi.
+`CommunitySource` le fait déjà de lui-même. Réservé aux pages que la source lit : jamais un
+fichier destiné à un client, la résolution d’un lien au clic ou le CAPTCHA d’une connexion.
 
 ## Code partagé : les bibliothèques
 

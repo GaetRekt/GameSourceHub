@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GaetRekt/GameSourceHub/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.460-4aa8ff?style=flat-square"></a>
+  <a href="https://github.com/GaetRekt/GameSourceHub/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.461-4aa8ff?style=flat-square"></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-5ef2c4?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-SQLite-8b7cff?style=flat-square&logo=fastapi&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/docker-amd64%20%7C%20arm64-4aa8ff?style=flat-square&logo=docker&logoColor=white">

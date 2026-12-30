@@ -21,12 +21,14 @@ TARGETS = {'fr': ROOT / 'docs' / 'HEBERGEURS.md', 'en': ROOT / 'docs' / 'HEBERGE
 OWNERS = {
     'fr': {
         'gamesourcehub': ('Résolu par GameSourceHub', 'Le serveur suit le parcours public et rend un lien de téléchargement direct (`/api/download-resolver/resolve`).'),
+        'gamesourcehub_attempt': ('Tenté par GameSourceHub', 'Le serveur lit la page mais aucun parcours propre à l’hébergeur n’est vérifié : il rend un lien seulement s’il en trouve un, sans le promettre.'),
         'client': ('Résolu par le client', 'Parcours public sans CAPTCHA, mais lié au client (attente, bouton, visite depuis le site de la source) : GameDeck ou ROMDeck le fait lui-même.'),
         'human': ('Étape humaine', 'Une personne doit agir (CAPTCHA, case à cocher, vérification du site) dans un navigateur ; GameSourceHub ne la contourne pas.'),
         'client_debrid': ('Non géré', 'Pas de parcours gratuit automatisable (compte premium, téléchargement chiffré, API privée). GameSourceHub ne s’en charge pas : ces liens ne fonctionnent qu’avec un compte de l’hébergeur ou un service tiers configuré dans le client.'),
     },
     'en': {
         'gamesourcehub': ('Resolved by GameSourceHub', 'The server follows the public path and returns a direct download link (`/api/download-resolver/resolve`).'),
+        'gamesourcehub_attempt': ('Attempted by GameSourceHub', 'The server reads the page but no path specific to the host is checked: it returns a link only when it finds one, without promising it.'),
         'client': ('Resolved by the client', 'Public path without CAPTCHA, but tied to the client (wait, button, visit from the source’s site): GameDeck or ROMDeck does it.'),
         'human': ('Human step', 'A person must act (CAPTCHA, checkbox, site check) in a browser; GameSourceHub does not get around it.'),
         'client_debrid': ('Not handled', 'No free path that can be automated (premium account, encrypted download, private API). GameSourceHub does not handle it: these links only work with a host account or a third-party service set up in the client.'),
@@ -58,6 +60,11 @@ STRATEGIES = {
         'download_step_challenge': 'page publique, mais l’étape de téléchargement est derrière une vérification Cloudflare',
         'retired_domain': 'domaine retiré (expiré, parqué) : le lien est annoncé indisponible, sans aucune requête',
         'public_share_browser_fallback': 'redirige vers un partage public lu par son API ; une liste illisible reste une étape dans un navigateur',
+        'countdown_form': 'attente publique de la page (30 s au plus), puis son formulaire gratuit ; un CAPTCHA ou un mot de passe arrête le parcours',
+        'free_browser_countdown': 'le navigateur du serveur attend le compte à rebours public et clique sur « Free Download » ; un CAPTCHA arrête le parcours',
+        'generic_html_unverified': 'page lue une fois à la recherche d’un lien d’archive ou de téléchargement ; aucun parcours propre à cet hébergeur n’est vérifié',
+        'unverified_alias': 'autre domaine de l’hébergeur, que le serveur ne suit pas (l’hébergeur renvoie aussi les fichiers supprimés vers des domaines semblables)',
+        'no_server_flow': 'page de partage reconnue, sans parcours côté serveur : elle s’ouvre dans un navigateur',
     },
     'en': {
         'container_human_or_dlc': 'container: DLC file decrypted when the container offers it, otherwise a human step',
@@ -84,6 +91,11 @@ STRATEGIES = {
         'download_step_challenge': 'public page, but the download step sits behind a Cloudflare check',
         'retired_domain': 'retired domain (expired, parked): the link is reported unavailable, without any request',
         'public_share_browser_fallback': 'redirects to a public share read through its API; an unreadable listing stays a browser step',
+        'countdown_form': 'the page’s public wait (30 s at most), then its free form; a CAPTCHA or a password stops the path',
+        'free_browser_countdown': 'the server’s browser waits for the public countdown and clicks "Free Download"; a CAPTCHA stops the path',
+        'generic_html_unverified': 'page read once for an archive or download link; no path specific to this host is checked',
+        'unverified_alias': 'another domain of the host, not followed by the server (the host also sends removed files to look-alike domains)',
+        'no_server_flow': 'recognised share page, no server-side path: it opens in a browser',
     },
 }
 FAMILIES = {
@@ -132,15 +144,22 @@ TEXT = {
 }
 
 
+def _bucket(row: dict) -> str:
+    """Owner shown in the pages; « attempted » hosts get their own section."""
+    if row['owner'] == 'gamesourcehub' and row['strategy'] == 'generic_html_unverified':
+        return 'gamesourcehub_attempt'
+    return row['owner']
+
+
 def render(lang: str = 'fr') -> str:
     rows = hoster_registry.registry()['domains']
     text, owners = TEXT[lang], OWNERS[lang]
     lines = [text['title'], '', text['nav'], '', *text['intro'], '',
              text['who'], '', text['summary_head'], '|---|---|---|']
     for owner, (label, meaning) in owners.items():
-        lines.append(f'| {label} | {meaning} | {sum(1 for r in rows if r["owner"] == owner)} |')
+        lines.append(f'| {label} | {meaning} | {sum(1 for r in rows if _bucket(r) == owner)} |')
     for owner, (label, meaning) in owners.items():
-        selected = [r for r in rows if r['owner'] == owner]
+        selected = [r for r in rows if _bucket(r) == owner]
         if not selected:
             continue
         lines += ['', f'## {label}', '', meaning, '', text['table_head'], '|---|---|---|']

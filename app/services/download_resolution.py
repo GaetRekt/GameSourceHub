@@ -3,6 +3,7 @@ from __future__ import annotations
 import base64
 import copy
 import email.utils
+import hashlib
 import html
 import json
 import ipaddress
@@ -804,7 +805,38 @@ def _sample_payload(session: Any, url: str, headers: dict[str, str], *, deadline
     return {**info, "reason": "too_many_redirects", "final_url": current}
 
 
+# 0.1.461: the reachability probe retries a transient answer twice (1 s, then 2 s, or the
+# host's Retry-After when it is 5 s or less; a longer one is reported as it is) instead of
+# giving up on one 503. Only this probe retries.
+_PROBE_RETRY_STATUSES = frozenset({408, 429, 500, 502, 503, 504})
+_PROBE_EXTRA_ATTEMPTS = 2
+_PROBE_RETRY_AFTER_CAP_SECONDS = 5.0
+_PROBE_SLEEP = time.sleep  # replaced by a fake in tests: no real sleeping
+
+
 def _probe(session: Any, url: str, headers: dict[str, str], *, deadline: float | None = None) -> dict[str, Any]:
+    """Reachability probe with bounded retries on transient HTTP answers."""
+    info = _probe_once(session, url, headers, deadline=deadline)
+    attempts = 1
+    while (attempts <= _PROBE_EXTRA_ATTEMPTS and not info.get("ok")
+           and info.get("status_code") in _PROBE_RETRY_STATUSES):
+        wait = float(attempts)
+        observed = info.get("retry_after_seconds")
+        if isinstance(observed, (int, float)) and not isinstance(observed, bool) and observed > 0:
+            if observed > _PROBE_RETRY_AFTER_CAP_SECONDS:
+                break  # the host asks for a longer pause: report it, never hammer it
+            wait = float(observed)
+        if deadline is not None and time.monotonic() + wait + 0.5 >= deadline:
+            break  # no time left for another attempt: keep the last answer
+        _PROBE_SLEEP(wait)
+        info = _probe_once(session, url, headers, deadline=deadline)
+        attempts += 1
+    if attempts > 1:
+        info["attempts"] = attempts
+    return info
+
+
+def _probe_once(session: Any, url: str, headers: dict[str, str], *, deadline: float | None = None) -> dict[str, Any]:
     """HEAD-only probe: never downloads the payload body.
 
     Redirects are followed manually so that *every* hop is re-validated (scheme, host
@@ -1474,8 +1506,31 @@ def _gofile_status_result(code: int, payload: dict[str, Any], *, context: str) -
     return None
 
 
+_SHA256_HEX = re.compile(r"[0-9a-fA-F]{64}")
+
+
+def _gofile_link_password(url: str) -> str | None:
+    """Password published in a GoFile share link (``?password=``), as the contents API wants it.
+
+    GoFile's web client sends the SHA-256 hex of the typed password; a link may already
+    carry that hash (64 hex characters), which is passed through. Only a password present
+    in the link is used: none is ever guessed.
+    """
+    try:
+        values = parse_qs(urlparse(str(url or "")).query, keep_blank_values=False).get("password") or []
+    except Exception:
+        return None
+    raw = str(values[0]) if values else ""
+    if not raw or len(raw) > 1024:
+        return None
+    if _SHA256_HEX.fullmatch(raw):
+        return raw.lower()
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
 def _gofile_content_page(
     session: Any, content_id: str, token: str, headers: dict[str, str], *, page: int, deadline: float,
+    password_hash: str | None = None,
 ) -> tuple[int, dict[str, Any]]:
     get = getattr(session, "get", None)
     if not callable(get) or time.monotonic() >= deadline:
@@ -1485,6 +1540,8 @@ def _gofile_content_page(
         f"https://api.gofile.io/contents/{content_id}"
         f"?cache=true&page={page}&pageSize=1000&sortField=createTime&sortDirection=-1"
     )
+    if password_hash and _SHA256_HEX.fullmatch(password_hash):
+        api_url += "&password=" + password_hash
     timeout = max(0.5, min(20.0, deadline - time.monotonic()))
     try:
         res = get(api_url, headers=api_headers, timeout=timeout, impersonate="chrome")
@@ -1519,6 +1576,10 @@ def _resolve_gofile_details(session: Any, url: str, headers: dict[str, str]) -> 
             return {"status": "unresolved", "urls": []}
 
         deadline = time.monotonic() + _GOFILE_RESOLVE_BUDGET_SECONDS
+        # 0.1.461: a share link may publish its password (``?password=``); it is sent the way
+        # GoFile's own client does (SHA-256 hex). Without one, a protected share stays
+        # « password_required ».
+        password_hash = _gofile_link_password(url)
         for attempt in range(2):
             _GOFILE_GUEST_TOKEN["last_status"] = None
             token = _gofile_guest_token(session, headers, force_refresh=attempt > 0)
@@ -1555,9 +1616,13 @@ def _resolve_gofile_details(session: Any, url: str, headers: dict[str, str]) -> 
                         break
                     code, payload = _gofile_content_page(
                         session, folder_id, token, headers, page=page, deadline=deadline,
+                        password_hash=password_hash,
                     )
                     pages_read += 1
                     failure = _gofile_status_result(code, payload, context=folder_id)
+                    if failure and password_hash and failure.get("password_required"):
+                        failure["reason"] = "password_rejected"
+                        failure["link_password_sent"] = True
                     if failure:
                         if failure.pop("auth_error", False) and attempt == 0:
                             auth_retry = True

@@ -39,15 +39,39 @@ def documented_condition(requirement):
     return requirement.get('requiredWhen') or _REVIEWED_CONDITIONS.get((profile,requirement.get('expectedPath')))
 
 
-_SERIAL_REGIONS={'US':'north-america','ES':'europe','PS':'japan','PM':'japan'}
+# 0.1.461: the Sony product-code table lives in ``rom_merge`` (also used to clean titles);
+# GameCube/Wii game IDs are read only for those two consoles and only inside a tag.
+from app.services.rom_merge import SONY_SERIAL_REGIONS as _SONY_SERIAL_REGIONS, CONTENT_ID_REGIONS as _CONTENT_ID_REGIONS
+
+# Four letters then five digits, written « SLUS-01234 », « SLUS_012.34 » (PS2 disc file) or
+# « BLES01234 ». The letters before must not be glued to another word (« ESCUS-12345 »).
+_SONY_CODE=re.compile(r'(?<![A-Za-z0-9])([A-Za-z]{4})[-_ ]?(\d{3})\.?(\d{2})(?!\d)')
+_CONTENT_ID=re.compile(r'(?<![A-Za-z0-9])([UEJHK])P\d{4}-[A-Z]{4}\d{5}_\d{2}-[A-Z0-9]{16}(?![A-Za-z0-9])')
+# Nintendo GameCube/Wii disc ID: system letter (G GameCube, R/S Wii, D demo, P promotional),
+# two game letters, the region letter, then the two-character publisher code (« GALE01 »).
+# Upper case, in a tag, with at least one digit: an all-letter tag like « (SAMPLE) » is a word,
+# not an ID, so IDs whose code is all letters stay without a region rather than a guessed one.
+_NINTENDO_DISC_ID=re.compile(r'[\[(]([GRSDP][A-Z0-9]{2}([A-Z])[A-Z0-9]{2})[\])]')
+_NINTENDO_DISC_REGIONS={'E':'north-america','N':'north-america','J':'japan','K':'korea','Q':'korea','T':'korea',
+    'W':'asia',**{c:'europe' for c in 'PDFHILMSUVXYZR'}}
+_NINTENDO_DISC_PLATFORMS=('gamecube','wii')
 
 
-def serial_regions(title):
-    """Sony disc serial prefixes (SCUS/SLES/SLPS…), for BIOS region matching only."""
-    found=[]
-    for code in re.findall(r'\b(?:SC|SL|SI)(US|ES|PS|PM)-?\d{5}\b',str(title or ''),re.I):
-        region=_SERIAL_REGIONS[code.upper()]
-        if region not in found:found.append(region)
+def serial_regions(title, platform=None):
+    """Regions named by a disc or download product code in the title, for BIOS region
+    matching only: Sony codes (SCUS/SLES/SLPS, BLUS, ULES, NPEB, PCSB…), a PlayStation Store
+    content ID, and for GameCube/Wii the bracketed six-character game ID. A bare PS4/PS5
+    « CUSA » number names no region."""
+    text=str(title or '');found=[]
+    def add(region):
+        if region and region not in found:found.append(region)
+    for match in _SONY_CODE.finditer(text):
+        add(_SONY_SERIAL_REGIONS.get(match[1].upper()))
+    for match in _CONTENT_ID.finditer(text):
+        add(_CONTENT_ID_REGIONS.get(match[1]))
+    if platform in _NINTENDO_DISC_PLATFORMS:
+        for match in _NINTENDO_DISC_ID.finditer(text):
+            if any(c.isdigit() for c in match[1]):add(_NINTENDO_DISC_REGIONS.get(match[2]))
     return found
 
 
@@ -168,7 +192,7 @@ def describe(platform, *, emulator='', emulator_version='', adapter_id='', packa
     selected=region_bios_groups(platform,profile,drop_generic_duplicates([hucard_cd_card(platform,r) for r in selected]))
     regions=[x for x in (regions or []) if isinstance(x,str) and len(x)<=64][:16]
     region_source='release_regions' if regions else None
-    if not regions and (derived:=serial_regions(title)):regions,region_source=derived,'disc_serial_prefix'
+    if not regions and (derived:=serial_regions(title,platform)):regions,region_source=derived,'disc_serial_prefix'
     status='adapter_context_required' if not emulator else 'metadata_only' if selected else 'no_contract_for_context'
     from app.services.system_asset_versions import game_version_contract,version_match
     version_requirements=game_version_contract(game_requirements or [])

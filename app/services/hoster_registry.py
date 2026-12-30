@@ -28,6 +28,11 @@ VERSION = 1
 #   premium_or_debrid       free mode requires CAPTCHA/wait/account; debrid recommended
 #   private_unlock_api      only a vendor-private API exists (Hydra's own server)
 #   client_decrypt          download is encrypted client-side (MEGA)
+#   countdown_form          public countdown waited, then the page's free form (FileKeeper)
+#   free_browser_countdown  server browser waits the countdown, presses « Free Download »
+#   generic_html_unverified page read for an archive/download link; no host-specific flow
+#   unverified_alias        alternative domain the server does not follow
+#   no_server_flow          recognised share page, no server flow implemented
 _ENTRIES = [
     # Link containers
     # FileCrypt: DLC decrypt when offered, else a challenge. Since 17 November 2026 the
@@ -159,6 +164,51 @@ _ENTRIES = [
     # November 2026: a browser that passes the managed challenge itself reads the list.
     ("downloadgameps3.net", "container", "challenge_protected", "human", False),
     ("mega.nz", "hoster", "client_decrypt", "client_debrid", False),
+    # 0.1.461: hosts the resolver already knows (catalogue hoster map and HOSTER_ADAPTERS)
+    # but the registry did not list, so they showed as « other domains ». Each label below
+    # follows the code path actually run for that host; nothing is newly resolved.
+    # Pixeldrain's other official domains: same public API flow as pixeldrain.com.
+    ("pixeldrain.net", "hoster", "public_api", "gamesourcehub", True),
+    ("pixeldrain.nl", "hoster", "public_api", "gamesourcehub", True),
+    ("pixeldrain.biz", "hoster", "public_api", "gamesourcehub", True),
+    ("pixeldrain.tech", "hoster", "public_api", "gamesourcehub", True),
+    ("pixeldrain.dev", "hoster", "public_api", "gamesourcehub", True),
+    ("pixeldra.in", "hoster", "public_api", "gamesourcehub", True),
+    # Google Drive's other public file addresses (same file id, same flow).
+    ("docs.google.com", "hoster", "public_form", "gamesourcehub", True),
+    ("drive.usercontent.google.com", "hoster", "public_form", "gamesourcehub", True),
+    # FileKeeper (XFileSharing): the page's countdown (at most 30 s) is waited, then its
+    # free form is posted (hoster_flows.resolve_filekeeper). A page asking for a CAPTCHA or
+    # a password stops the flow as a human step; nothing is answered.
+    ("filekeeper.net", "hoster", "countdown_form", "gamesourcehub", True),
+    # Mocha (PearCrypt's target): the share's public JSON API. Folders are not expanded and
+    # a password-protected share is reported, never guessed.
+    ("mocha.my", "hoster", "public_api", "gamesourcehub", True),
+    # Free tiers DODI reaches after Zovo: a cheap page read, then, when it finds nothing,
+    # the server's browser waits for the public countdown and presses « Free Download »
+    # (free_hoster.FreeDownloadBrowser). A CAPTCHA stops it as a human step. Zovo itself
+    # does not forward to file-me.top (plain HTTP, no valid HTTPS certificate, 0.1.403);
+    # a link that names it directly goes through the same flow.
+    ("swiftuploads.com", "hoster", "free_browser_countdown", "gamesourcehub", True),
+    ("up-4ever.net", "hoster", "free_browser_countdown", "gamesourcehub", True),
+    ("file-me.top", "hoster", "free_browser_countdown", "gamesourcehub", True),
+    # Known hosts without a dedicated flow: the server reads the page once and keeps only an
+    # archive-looking or explicit download link (_extract_generic_hoster_candidates). No path
+    # specific to these hosts has been checked, so nothing is promised (serverResolves False).
+    ("workupload.com", "hoster", "generic_html_unverified", "gamesourcehub", False),
+    ("krakenfiles.com", "hoster", "generic_html_unverified", "gamesourcehub", False),
+    ("qiwi.gg", "hoster", "generic_html_unverified", "gamesourcehub", False),
+    # FileDitch's former domain: page read the same way; links to fileditchfiles.* found on
+    # it are kept and then need the client's button step (see fileditchfiles.me).
+    ("fileditch.com", "hoster", "generic_html_unverified", "gamesourcehub", False),
+    # VikingFile's alternative domain as Hydra lists it. GameSourceHub follows redirects on
+    # vikingfile.com only: VikingFile also sends removed files to look-alike domains, so this
+    # one is not followed by the server.
+    ("vik1ngfile.site", "hoster", "unverified_alias", "human", False),
+    # Yandex Disk public shares: recognised as share pages, but no server flow is
+    # implemented; the page is for a person in a browser.
+    ("disk.yandex.ru", "hoster", "no_server_flow", "human", False),
+    ("yadi.sk", "hoster", "no_server_flow", "human", False),
 ]
 
 DEBRID_SERVICES = {
